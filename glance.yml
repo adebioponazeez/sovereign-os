@@ -399,18 +399,32 @@ pages:
 
       - size: small
         widgets:
-          - type: reddit
-            subreddit: SaaS
-            limit: 8
-            collapse-after: 5
-          - type: reddit
-            subreddit: entrepreneur
-            limit: 8
-            collapse-after: 5
-          - type: reddit
-            subreddit: Nigeria
-            limit: 8
-            collapse-after: 5
+          - type: custom-api
+            title: 'Live HN Pain -- "Alternative To" (pts>=15)'
+            cache: 45m
+            url: https://hn.algolia.com/api/v1/search_by_date?query=%22alternative+to%22&tags=(story,ask_hn)&numericFilters=points>=15&hitsPerPage=10
+            template: |
+              <ul class="list list-gap-8 collapsible-container" data-collapse-after="6">
+              {{ range .JSON.Array "hits" }}
+                <li>
+                  <a class="size-h5 color-highlight block text-truncate" href="https://news.ycombinator.com/item?id={{ .String "objectID" }}" target="_blank" rel="noreferrer">{{ .String "title" }}</a>
+                  <div class="size-h6 color-subdue">{{ .Int "points" }} pts | {{ .Int "num_comments" }} comments</div>
+                </li>
+              {{ end }}
+              </ul>
+          - type: custom-api
+            title: 'Live HN WTP -- "Would Pay" (pts>=15)'
+            cache: 1h
+            url: https://hn.algolia.com/api/v1/search_by_date?query=%22would+pay%22&tags=(story,ask_hn)&numericFilters=points>=15&hitsPerPage=10
+            template: |
+              <ul class="list list-gap-8 collapsible-container" data-collapse-after="6">
+              {{ range .JSON.Array "hits" }}
+                <li>
+                  <a class="size-h5 color-highlight block text-truncate" href="https://news.ycombinator.com/item?id={{ .String "objectID" }}" target="_blank" rel="noreferrer">{{ .String "title" }}</a>
+                  <div class="size-h6 color-subdue">{{ .Int "points" }} pts | {{ .Int "num_comments" }} comments</div>
+                </li>
+              {{ end }}
+              </ul>
 
   - name: Hyperscaler, Energy & Space
     columns:
@@ -557,14 +571,37 @@ pages:
 
       - size: small
         widgets:
-          - type: reddit
-            subreddit: LocalLLaMA
-            limit: 8
-            collapse-after: 5
-          - type: reddit
-            subreddit: MachineLearning
-            limit: 8
-            collapse-after: 5
+          - type: bookmarks
+            title: 'Frontier Lab Benchmarks (Dec 2026)'
+            groups:
+              - title: 'Real Autonomy & Fluid Intelligence'
+                links:
+                  - title: 'METR Time Horizons (TH 1.1 / RE-Bench)'
+                    url: https://metr.org/time-horizons/
+                  - title: 'ARC-AGI-2 & ARC-AGI-3 Leaderboard'
+                    url: https://arcprize.org/leaderboard
+                  - title: 'LiveBench 2.0 (Score vs Cost Frontier)'
+                    url: https://livebench.ai/
+                  - title: 'Epoch AI Benchmarks & Compute'
+                    url: https://epoch.ai/benchmarks/metr-time-horizons
+                  - title: 'SWE-Bench Pro / Terminal-Bench / MCP-Atlas'
+                    url: https://www.fullai.com/benchmarks
+                  - title: 'Artificial Analysis (Speed / Cost)'
+                    url: https://artificialanalysis.ai/
+          - type: rss
+            title: 'Operator Signal (Import AI / Raschka / Interconnects)'
+            limit: 12
+            collapse-after: 6
+            cache: 1h
+            feeds:
+              - url: https://importai.substack.com/feed
+                title: Import AI (Jack Clark)
+              - url: https://magazine.sebastianraschka.com/feed
+                title: Ahead of AI (Raschka)
+              - url: https://www.interconnects.ai/feed
+                title: Interconnects (N. Lambert)
+              - url: https://karpathy.github.io/feed.xml
+                title: Andrej Karpathy
 
   - name: Global TV & Sports
     columns:
@@ -801,3 +838,4 @@ pages:
   - $include: radar-tabs/tab-10-mesh-energy-commerce.yml
   - $include: radar-tabs/tab-11-desci-bio-robotics-worlds.yml
   - $include: radar-tabs/tab-12-elite-discords-osint-hub.yml
+  - $include: radar-tabs/tab-13-frontier-evals-operators.yml

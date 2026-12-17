@@ -1,0 +1,106 @@
+- name: 13 Frontier Evals & Operators
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: 'Behind-the-Scenes Lab Benchmarks'
+          groups:
+            - title: 'Autonomy, Safety & World Modeling'
+              links:
+                - title: 'METR Time Horizons (50%/80% Horizon)'
+                  url: https://metr.org/time-horizons/
+                - title: 'METR Research & Risk Reports'
+                  url: https://metr.org/blog/
+                - title: 'ARC-AGI-2 & ARC-AGI-3 Leaderboard'
+                  url: https://arcprize.org/leaderboard
+                - title: 'LiveBench 2.0 (Long-Horizon Value)'
+                  url: https://livebench.ai/
+                - title: 'Epoch AI (FrontierMath & Scaling)'
+                  url: https://epoch.ai/benchmarks/metr-time-horizons
+                - title: 'FullAI Frontier Index (SWE-Pro/MCP-Atlas)'
+                  url: https://www.fullai.com/benchmarks
+                - title: 'Terminal-Bench (Harbor Framework)'
+                  url: https://github.com/harbor-framework/terminal-bench
+                - title: 'Karpathy Knowledge Vault (Burn 451)'
+                  url: https://www.burn451.cloud/vault/karpathy
+            - title: 'Executive Macro & Silicon Lens'
+              links:
+                - title: 'SemiAnalysis (GPUs / Foundries / Power)'
+                  url: https://www.semianalysis.com/
+                - title: 'Epoch AI Data Centers & Chip Sales'
+                  url: https://epoch.ai/
+                - title: 'Stratechery (Platform Strategy)'
+                  url: https://stratechery.com/
+                - title: 'US Federal Register (Trade & Export Rules)'
+                  url: https://www.federalregister.gov/
+    - size: full
+      widgets:
+        - type: html
+          title: 'Operator Evaluation Standard -- METR Horizon + Karpathy 3-Folder Loop'
+          source: |
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;font-size:12.5px;line-height:1.45;">
+              <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">01 // METR TIME HORIZON</div>
+                <div>Measure autonomy by human-equivalent task length (RE-Bench / HCAST) and monitorability, never single-turn trivia.</div>
+              </div>
+              <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">02 // ARC-AGI-3 & COST FRONTIER</div>
+                <div>Track symbolic world-modeling in novel environments (ARC-AGI-3) and LiveBench 2.0 score-per-dollar kill zones.</div>
+              </div>
+              <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">03 // KARPATHY 3-FOLDER WIKI</div>
+                <div>Pipeline: <b>Raw</b> (append-only deltas) -> <b>Wiki</b> (living topic/thesis files) -> <b>Outputs</b> (AAIF skills & shipped assets).</div>
+              </div>
+            </div>
+        - type: rss
+          title: 'Frontier Lab & Architecture Dispatch (Import AI / Raschka / Interconnects / Karpathy)'
+          limit: 18
+          collapse-after: 8
+          cache: 1h
+          feeds:
+            - url: https://importai.substack.com/feed
+              title: Import AI (Jack Clark / Anthropic)
+            - url: https://magazine.sebastianraschka.com/feed
+              title: Ahead of AI (Sebastian Raschka)
+            - url: https://www.interconnects.ai/feed
+              title: Interconnects (Nathan Lambert)
+            - url: https://karpathy.github.io/feed.xml
+              title: Andrej Karpathy
+            - url: https://www.latent.space/feed
+              title: Latent Space
+            - url: https://simonwillison.net/atom/entries/
+              title: Simon Willison
+        - type: rss
+          title: 'Executive Silicon, Energy, Space & Geopolitics (Jensen / Elon / Sam / Dario Lens)'
+          limit: 18
+          collapse-after: 8
+          cache: 30m
+          feeds:
+            - url: https://www.semianalysis.com/feed
+              title: SemiAnalysis
+            - url: https://www.datacenterdynamics.com/en/rss/
+              title: Data Center Dynamics
+            - url: https://www.world-nuclear-news.org/rss
+              title: World Nuclear News
+            - url: https://spacenews.com/feed/
+              title: SpaceNews
+            - url: https://stratechery.com/feed/
+              title: Stratechery
+            - url: https://www.techmeme.com/feed.xml
+              title: Techmeme
+    - size: small
+      widgets:
+        - type: rss
+          title: 'High-Signal Engineering & Research'
+          limit: 14
+          collapse-after: 7
+          cache: 45m
+          feeds:
+            - url: https://lobste.rs/rss
+              title: Lobsters (Systems Eng)
+            - url: https://hnrss.org/newest?points=150
+              title: HN 150+ Points Only
+            - url: https://deepmind.google/blog/rss.xml
+              title: Google DeepMind
+            - url: https://openai.com/news/rss.xml
+              title: OpenAI News
