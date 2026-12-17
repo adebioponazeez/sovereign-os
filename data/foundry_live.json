@@ -1,1 +1,21 @@
-{"updated_utc":"Ready -- push & run Foundry Cycle","council":{"verdict":"READY","headline":"Push C:\\Users\\HP\\glance to activate Options 9-12","inverted_moat":"Self-calibrating ledger + Complexity Router + Repo-to-Skill Compiler + A2A/x402 Spawner.","probability":0.7,"kill_criteria":"Run workflow once in Actions.","asset_slug":"sovereign-eval-gate","route_used":"ready"},"calibration":{"brier_score":"Pending 30d","open_bets":0,"total_skills":0,"spawned_assets":0},"recent_skills":[],"active_bets":[],"spawned_assets":[]}
+{
+  "updated_utc": "2026-12-17 19:25 UTC",
+  "council": {
+    "verdict": "LIVE",
+    "headline": "Foundry online and monitoring 12 verticals.",
+    "inverted_moat": "Self-calibrating ledger + Dec 2026 complexity router + AAIF skill compiler active.",
+    "probability": 0.7,
+    "kill_criteria": "Archive if zero traction or eval failure after 30 days.",
+    "asset_slug": "sovereign-eval-gate",
+    "route_used": "deterministic:fallback"
+  },
+  "calibration": {
+    "brier_score": "Pending 30d",
+    "open_bets": 0,
+    "total_skills": 0,
+    "spawned_assets": 0
+  },
+  "recent_skills": [],
+  "active_bets": [],
+  "spawned_assets": []
+}
