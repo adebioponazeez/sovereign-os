@@ -1,1 +1,60 @@
-{"updated_utc":"Initialized","shock_count":0,"events":[{"type":"SYSTEM","time":"Ready","title":"30-Min Trade & Event Pulse Armed","url":"https://github.com/adebioponazeez/sovereign-os/actions"}]}
+{
+  "updated_utc": "2026-12-17 23:16 UTC",
+  "shock_count": 8,
+  "events": [
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-17 23:16 UTC",
+      "title": "[Energy Department] Implementation of the Executive Order Entitled \u201cZero-Based Regulatory Budgeting to Unleash American Energy\u201d",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25535/implementation-of-the-executive-order-entitled-zero-based-regulatory-budgeting-to-unleash-american"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-17 23:16 UTC",
+      "title": "[Commerce Department] Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-17 23:16 UTC",
+      "title": "[Energy Department] Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-17 23:16 UTC",
+      "title": "[Commerce Department] Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quo",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25218/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-17 23:16 UTC",
+      "title": "[Commerce Department] Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery M",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-17 23:16 UTC",
+      "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Western Regulatory Are",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25098/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-western"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-17 23:16 UTC",
+      "title": "[Commerce Department] Fisheries of the Caribbean, Gulf of America, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25040/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-grouper-fishery-of-the-south"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-17 23:16 UTC",
+      "title": "[Commerce Department] Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+    },
+    {
+      "type": "SYSTEM",
+      "time": "Ready",
+      "title": "30-Min Trade & Event Pulse Armed",
+      "url": "https://github.com/adebioponazeez/sovereign-os/actions"
+    }
+  ]
+}
