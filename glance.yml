@@ -9,6 +9,7 @@ theme:
   negative-color: 0 84 60
 
 pages:
+  - $include: radar-tabs/tab-00-foundry-command.yml
   - name: Planetary Command
     columns:
       - size: small

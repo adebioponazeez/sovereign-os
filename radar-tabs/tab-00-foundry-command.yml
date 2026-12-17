@@ -1,0 +1,63 @@
+- name: 00 Foundry Command
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: 'Option 9-12 Executive Controls'
+          groups:
+            - title: '1-Click Foundry Triggers'
+              links:
+                - title: 'Run 4h Foundry Cycle (Actions)'
+                  url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_cycle.yml
+                - title: 'Option 12: Spawn A2A + x402 Asset'
+                  url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_spawn.yml
+                - title: '24/7 Cloud Hub (Phone & Projector)'
+                  url: https://adebioponazeez.github.io/sovereign-os/
+                - title: '12-Vertical Master SOT Table'
+                  url: https://adebioponazeez.github.io/sovereign-os/sovereign_master_sot.html
+                - title: 'Browse Compiled AAIF Skills'
+                  url: https://github.com/adebioponazeez/sovereign-os/tree/main/skills
+                - title: 'Browse Spawned Assets'
+                  url: https://github.com/adebioponazeez/sovereign-os/tree/main/foundry/assets
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Options 9-12 Live Bus -- Inversion Verdict, Router & Compiled Skills'
+          cache: 15m
+          url: https://adebioponazeez.github.io/sovereign-os/data/foundry_live.json
+          template: |
+            <div style="padding:12px;border:1px solid rgba(245,158,11,0.45);border-radius:8px;margin-bottom:14px;">
+              <div class="size-h6 color-subdue">SYNCED: {{ .JSON.String "updated_utc" }} | ROUTE: {{ .JSON.String "council.route_used" }}</div>
+              <div class="size-h3 color-highlight" style="margin:6px 0;">[{{ .JSON.String "council.verdict" }}] {{ .JSON.String "council.headline" }}</div>
+              <p class="size-h5" style="margin-bottom:6px;"><b>Inverted Moat:</b> {{ .JSON.String "council.inverted_moat" }}</p>
+              <div class="size-h6 color-subdue"><b>Kill Criteria:</b> {{ .JSON.String "council.kill_criteria" }} | <b>Spawn Slug:</b> {{ .JSON.String "council.asset_slug" }}</div>
+            </div>
+            <div class="size-h5 color-highlight" style="margin-bottom:6px;">Option 11 -- Compiled Repo-to-Skill Playbooks (AAIF SKILL.md)</div>
+            <ul class="list list-gap-8" style="margin-bottom:14px;">
+            {{ range .JSON.Array "recent_skills" }}
+              <li><a class="size-h5 color-base" href="https://github.com/adebioponazeez/sovereign-os/blob/main/skills/{{ .String "slug" }}/SKILL.md" target="_blank" rel="noreferrer">{{ .String "slug" }}</a> <span class="size-h6 color-subdue">({{ .String "vertical" }})</span></li>
+            {{ end }}
+            </ul>
+            <div class="size-h5 color-highlight" style="margin-bottom:6px;">Option 9 -- Active Calibration Bet Ledger</div>
+            <ul class="list list-gap-8">
+            {{ range .JSON.Array "active_bets" }}
+              <li><span class="size-h5 color-base">[{{ .String "status" }}] {{ .String "headline" }}</span> <span class="size-h6 color-subdue">(Due {{ .String "due_date" }})</span></li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: custom-api
+          title: 'Foundry Telemetry & Spawned Assets'
+          cache: 15m
+          url: https://adebioponazeez.github.io/sovereign-os/data/foundry_live.json
+          template: |
+            <div class="size-h5 color-base" style="margin-bottom:6px;"><b>Brier Score:</b> {{ .JSON.String "calibration.brier_score" }}</div>
+            <div class="size-h5 color-base" style="margin-bottom:6px;"><b>Open Bets:</b> {{ .JSON.Int "calibration.open_bets" }}</div>
+            <div class="size-h5 color-base" style="margin-bottom:6px;"><b>Compiled Skills:</b> {{ .JSON.Int "calibration.total_skills" }}</div>
+            <div class="size-h5 color-base" style="margin-bottom:12px;"><b>Spawned Assets:</b> {{ .JSON.Int "calibration.spawned_assets" }}</div>
+            <div class="size-h6 color-highlight" style="margin-bottom:6px;">SPAWNED A2A + x402 ASSETS</div>
+            <ul class="list list-gap-6">
+            {{ range .JSON.Array "spawned_assets" }}
+              <li class="size-h5 color-base">{{ .String "" }}</li>
+            {{ end }}
+            </ul>
