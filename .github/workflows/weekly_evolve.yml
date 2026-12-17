@@ -1,0 +1,30 @@
+name: Tier 3 -- Weekly Trajectory Rollup & Evolution (Mondays 06:00 UTC)
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+jobs:
+  evolve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate Weekly Compounding Rollup
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python3 engine/weekly_evolve.py
+      - name: Commit Weekly Rollup
+        run: |
+          git config user.name "Sovereign Evolution Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add dossiers/
+          git diff --staged --quiet || git commit -m "Weekly trajectory rollup"
+          git push

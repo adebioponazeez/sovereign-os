@@ -7,32 +7,22 @@ DATA_DIR = ROOT / "data"
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
-PAGES_PER_VERTICAL = 5 if TOKEN else 1  # 5 pages deep in GitHub Actions (5,000 req/hr)
-CUTOFF = datetime.fromtimestamp(time.time() - 180 * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
+PAGES_PER_VERTICAL = 5 if TOKEN else 1
 
-VERTICALS = [
-    ("v01", "01_Dark_Factories_Vibe", f'("dark software factory" OR "holdout scenarios" OR "AGENTS.MD") pushed:>{CUTOFF}'),
-    ("v02", "02_AI_Native_OS", f'(topic:agentic-os OR "AI-native OS" OR "personal AI OS") pushed:>{CUTOFF}'),
-    ("v03", "03_Scratch_Kernels", f'("framekernel" OR "limine" OR "microkernel") (language:Rust OR language:Zig) pushed:>{CUTOFF}'),
-    ("v04", "04_AI_ERPs_Org_Singularity", f'("AI-native ERP" OR "agentic ERP" OR "autonomous company") pushed:>{CUTOFF}'),
-    ("v05", "05_WebGPU_TSL_Liquid_Glass", f'("WebGPURenderer" OR "three/tsl" OR "liquid-glass" OR "fluted glass") pushed:>{CUTOFF}'),
-    ("v06", "06_Motion_Rive_DESIGNmd", f'("DESIGN.md" OR "motion-skills" OR "procedural animation" OR "emil-design-eng") pushed:>{CUTOFF}'),
-    ("v07", "07_Frontier_Protocols", f'("ag-ui" OR "a2a-protocol" OR "agentgateway" OR "a2ui") pushed:>{CUTOFF}'),
-    ("v08", "08_Agentic_Fintech_x402", f'(topic:x402 OR "ERC-8004" OR "ERC-8183" OR topic:defai) pushed:>{CUTOFF}'),
-    ("v09", "09_Sovereign_L0_L6_Proof", f'("lean4" prover OR "aeneas" OR "Proof of Cloud" OR "ERC-733") pushed:>{CUTOFF}'),
-    ("v10", "10_Mesh_Energy_Commerce", f'("Reticulum" OR "BLE mesh" OR "OpenGrid" OR "FlexMeasures" OR "beckn") pushed:>{CUTOFF}'),
-    ("v11", "11_DeSci_Robotics_Worlds", f'("prime-rl" OR "embodied AI" OR "world-engine" OR "virtual cell") pushed:>{CUTOFF}'),
-    ("v12", "12_Master_Awesome_Radars", f'("awesome-x402" OR "awesome-agent-protocols" OR "awesome-physical-ai" OR "awesome-creative-dev-tools") pushed:>{CUTOFF}')
-]
+cfg = json.loads((DATA_DIR / "verticals.json").read_text(encoding="utf-8"))
+lookback = int(cfg.get("lookback_days", 180))
+CUTOFF = datetime.fromtimestamp(time.time() - lookback * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
 
-headers = {"Accept": "application/vnd.github+json", "User-Agent": "Sovereign12Harvester/3.0"}
+headers = {"Accept": "application/vnd.github+json", "User-Agent": "Sovereign12Harvester/4.0"}
 if TOKEN:
     headers["Authorization"] = f"Bearer {TOKEN}"
 
 bus = {"updated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}
 all_rows, seen = [], set()
 
-for key, label, query in VERTICALS:
+for v in cfg.get("verticals", []):
+    key, label, base_q = v["key"], v["label"], v["query"]
+    query = f"{base_q} pushed:>{CUTOFF}"
     bus[key] = []
     for page in range(1, PAGES_PER_VERTICAL + 1):
         url = f"https://api.github.com/search/repositories?q={urllib.parse.quote(query)}&sort=updated&per_page=15&page={page}"
@@ -79,4 +69,4 @@ sot_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta 
 <input id="q" placeholder="Filter across all 12 verticals by keyword, language, or repo..." oninput="const v=this.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(v)?'':'none')">
 <table><thead><tr><th>Vertical</th><th>Repo</th><th>Stars</th><th>Lang</th><th>Description</th><th>Last Push</th></tr></thead><tbody>{trs}</tbody></table></body></html>"""
 (ROOT / "sovereign_master_sot.html").write_text(sot_html, encoding="utf-8")
-print(f"Harvested {len(all_rows)} repos across 12 verticals.")
+print(f"Harvested {len(all_rows)} repos across {len(cfg.get('verticals', []))} dynamic verticals.")

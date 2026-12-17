@@ -61,3 +61,15 @@
               <li class="size-h5 color-base">{{ .String "" }}</li>
             {{ end }}
             </ul>
+
+        - type: custom-api
+          title: 'Tier 1 -- Live 30-Min Trade & Regime Event Stream'
+          cache: 10m
+          url: https://adebioponazeez.github.io/sovereign-os/data/live_events.json
+          template: |
+            <div class="size-h6 color-subdue" style="margin-bottom:6px;">LAST PULSE: {{ .JSON.String "updated_utc" }}</div>
+            <ul class="list list-gap-8">
+            {{ range .JSON.Array "events" }}
+              <li><span class="color-highlight"><b>[{{ .String "type" }}]</b></span> <a class="size-h6 color-base" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "title" }}</a></li>
+            {{ end }}
+            </ul>

@@ -1,8 +1,11 @@
-name: Sovereign Foundry Cycle (Options 9-12 + 12-Vertical Radar)
+name: Tier 2 -- Deep Harvest & Foundry Cycle (2-Hour Cron + Verticals Edit Trigger)
 
 on:
   schedule:
-    - cron: '0 */4 * * *'
+    - cron: '0 */2 * * *'
+  push:
+    paths:
+      - 'data/verticals.json'
   workflow_dispatch:
 
 permissions:
@@ -14,12 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Step 1 -- Harvest 12 Verticals (5-Page Deep)
+      - name: Harvest 12 Dynamic Verticals (5-Page Deep)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if [ -f engine/harvest_12.py ]; then python3 engine/harvest_12.py; fi
-      - name: Step 2 -- Run Option 9-12 Calibration, Dec 2026 Router & Skill Compiler
+        run: python3 engine/harvest_12.py
+      - name: Run Option 9-12 Calibration, Dec 2026 Router & Skill Compiler
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -28,10 +30,10 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python3 engine/foundry_os.py
-      - name: Step 3 -- Commit Live JSON Bus, Skills, Dossiers & Master SOT
+      - name: Commit Live Bus, Skills, Dossiers & Master SOT
         run: |
           git config user.name "Sovereign Foundry Bot"
           git config user.email "bot@users.noreply.github.com"
           git add data/ skills/ dossiers/ sovereign_master_sot.html 2>/dev/null || true
-          git diff --staged --quiet || git commit -m "Foundry cycle: radar, skills, calibration & live bus"
+          git diff --staged --quiet || git commit -m "Foundry 2h cycle: dynamic harvest, skills & live bus"
           git push

@@ -1,0 +1,50 @@
+name: Tier 1 -- Real-Time Trade & Event Pulse (30-Min Cron + Event Trigger)
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+jobs:
+  detect-events:
+    runs-on: ubuntu-latest
+    outputs:
+      shock_detected: ${{ steps.pulse.outputs.shock_detected }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: pulse
+        name: Scan Trade Rules, FX, Markets & Polymarket Deltas
+        run: python3 engine/event_pulse.py
+      - name: Commit Event State if Changed
+        run: |
+          git config user.name "Sovereign Pulse Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/pulse_state.json data/live_events.json
+          git diff --staged --quiet || git commit -m "Pulse update: live trade & regime events"
+          git push
+
+  event-reaction:
+    needs: detect-events
+    if: needs.detect-events.outputs.shock_detected == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Event Triggered -- Immediate Foundry Inversion & Alert
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python3 engine/foundry_os.py
+      - name: Commit Event-Driven Foundry Reaction
+        run: |
+          git config user.name "Sovereign Pulse Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/ skills/ dossiers/ 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "Event-driven foundry reaction"
+          git push
