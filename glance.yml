@@ -1,12 +1,14 @@
 server:
   host: 0.0.0.0
   port: 8080
+  assets-path: ./assets
 
 theme:
   background-color: 225 14 15
   primary-color: 38 92 50
   positive-color: 142 71 45
   negative-color: 0 84 60
+  custom-css-file: /assets/sovereign.css
 
 pages:
   - $include: radar-tabs/tab-00-foundry-command.yml
@@ -402,7 +404,7 @@ pages:
           - type: custom-api
             title: 'Live HN Pain -- "Alternative To" (pts>=15)'
             cache: 45m
-            url: https://hn.algolia.com/api/v1/search_by_date?query=%22alternative+to%22&tags=(story,ask_hn)&numericFilters=points>=15&hitsPerPage=10
+            url: https://hn.algolia.com/api/v1/search_by_date?query=%22alternative+to%22&tags=%28story%2Cask_hn%29&numericFilters=points%3E%3D15&hitsPerPage=10
             template: |
               <ul class="list list-gap-8 collapsible-container" data-collapse-after="6">
               {{ range .JSON.Array "hits" }}
@@ -415,7 +417,7 @@ pages:
           - type: custom-api
             title: 'Live HN WTP -- "Would Pay" (pts>=15)'
             cache: 1h
-            url: https://hn.algolia.com/api/v1/search_by_date?query=%22would+pay%22&tags=(story,ask_hn)&numericFilters=points>=15&hitsPerPage=10
+            url: https://hn.algolia.com/api/v1/search_by_date?query=%22would+pay%22&tags=%28story%2Cask_hn%29&numericFilters=points%3E%3D15&hitsPerPage=10
             template: |
               <ul class="list list-gap-8 collapsible-container" data-collapse-after="6">
               {{ range .JSON.Array "hits" }}
@@ -839,3 +841,4 @@ pages:
   - $include: radar-tabs/tab-11-desci-bio-robotics-worlds.yml
   - $include: radar-tabs/tab-12-elite-discords-osint-hub.yml
   - $include: radar-tabs/tab-13-frontier-evals-operators.yml
+  - $include: radar-tabs/tab-14-infinite-agentic-liquid.yml

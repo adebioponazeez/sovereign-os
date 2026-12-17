@@ -1,0 +1,97 @@
+- name: 14 Infinite Agentic & Liquid
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: 'IA3 & Liquid Software Anchors'
+          groups:
+            - title: 'Infinite Agentic Engineering (IA3)'
+              links:
+                - title: 'Agentic Engineer (IA3 / Living Software)'
+                  url: https://agenticengineer.com/infinite-agentic-engineering
+                - title: 'disler/infinite-agentic-loop (Parallel Waves)'
+                  url: https://github.com/disler/infinite-agentic-loop
+                - title: 'disler/pi-vs-claude-code (Pi Harnesses & P2P Teams)'
+                  url: https://github.com/disler/pi-vs-claude-code
+                - title: 'disler/claude-code-hooks-observability (12 Hooks)'
+                  url: https://github.com/disler/claude-code-hooks-multi-agent-observability
+                - title: 'EthicalML Awesome Agentic Engineering'
+                  url: https://github.com/EthicalML/awesome-agentic-engineering-resources
+            - title: 'Liquid & Malleable Software'
+              links:
+                - title: 'Malleable Software Essay (Ink & Switch)'
+                  url: https://www.inkandswitch.com/essay/malleable-software/
+                - title: 'AAIF Core Standards (MCP/A2A/AGENTS.MD)'
+                  url: https://github.com/aaif
+                - title: 'Harbor Terminal-Bench 2.0'
+                  url: https://github.com/harbor-framework/terminal-bench
+                - title: 'Stanford IRIS Meta-Harness'
+                  url: https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact
+            - title: 'Live IA3 / Liquid OSINT Dorks'
+              links:
+                - title: 'Infinite Agentic / Out-of-Loop / Pi Harness Dork'
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22infinite+agentic%22+OR+%22out+of+the+loop%22+OR+%22zero+touch+engineering%22+OR+%22pi+coding+agent%22)+after%3A2026-01-01
+                - title: 'Liquid / Malleable / JIT Software Dork'
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22liquid+software%22+OR+%22malleable+software%22+OR+%22MAP-Elites%22+OR+%22intent-to-invariant%22)+after%3A2026-01-01
+    - size: full
+      widgets:
+        - type: html
+          title: 'Arsenal X AI-Native Engineering Contract (Class 1 -> Class 5 + P09-P15)'
+          source: |
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:10px;font-size:12.5px;line-height:1.45;">
+              <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:8px;">
+                <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">01 // CLASS 1 -> CLASS 3+ (IA3)</div>
+                <div>Exit Class 1 babysitting. Deploy Class 2 Tiny Factories (durable sandboxes awaiting approval) into Class 3+ Living/Liquid Software that builds, verifies & defends 24/7.</div>
+              </div>
+              <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:8px;">
+                <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">02 // P09 EVAL-FIRST (BUILDER != EVAL)</div>
+                <div>Never let the builder grade its own work. Use air-gapped golden holdout suites, formal invariants & METR-style task-horizon gates.</div>
+              </div>
+              <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:8px;">
+                <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">03 // P10-P14 MANDATES & DELETION</div>
+                <div>Every autonomous loop carries a 5-Field Mandate (Scope, Duration, Obs, <60s Revocation, Liability) + 20% Zero-Delta deletion quota.</div>
+              </div>
+              <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:8px;">
+                <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">04 // LIQUID & SPLIT-BRAIN COMPUTE</div>
+                <div>Offload heavy swarms, MAP-Elites archives & disposable JIT codebases to serverless runners; keep local hardware sterile & zero-bloat.</div>
+              </div>
+            </div>
+        - type: custom-api
+          title: 'Live Cloud Flow -- Infinite Agentic Engineering, Pi Harnesses & Liquid Software (v13)'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v13" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: html
+          title: 'Quick Interlinks'
+          source: |
+            <div class="sov-chips">
+              <a class="sov-chip" href="/00-foundry-command">00 Foundry Command</a>
+              <a class="sov-chip" href="/01-dark-factories-&-vibe">01 Dark Factories</a>
+              <a class="sov-chip" href="/02-ai-native-os">02 AI-Native OS</a>
+              <a class="sov-chip" href="/07-frontier-ai-protocols">07 Frontier Protocols</a>
+              <a class="sov-chip" href="/09-sovereign-l0-l6-&-proof">09 Sovereign L0-L6</a>
+              <a class="sov-chip" href="/13-frontier-evals-&-operators">13 Frontier Evals</a>
+            </div>
+        - type: rss
+          title: 'Agentic Systems & Eval Dispatches'
+          limit: 12
+          collapse-after: 6
+          cache: 1h
+          feeds:
+            - url: https://www.latent.space/feed
+              title: Latent Space
+            - url: https://simonwillison.net/atom/entries/
+              title: Simon Willison
+            - url: https://rss.arxiv.org/rss/cs.SE
+              title: arXiv cs.SE

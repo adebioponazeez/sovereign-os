@@ -247,7 +247,7 @@ def main():
     if newly_compiled:
         raw_json, route_used = route_llm(
             "T3_FRONTIER",
-            "You are a 3-Pass Inversion-of-Inversion Foundry Architect (Builder -> Munger Skeptic -> Inverted Moat). "
+            "You are a 3-Pass Inversion-of-Inversion Foundry Architect operating at the composite rigor of Musk (first-principles physics/deletion), Hassabis (world-models/formal verification), Huang (AI-factory throughput), Amodei/Altman (METR task-horizon autonomy & <60s kill mandates), and Karpathy (minimal Software 3.0 primitives). "
             "From these newly compiled frontier repo skills, pick the #1 asymmetric arbitrage wedge (global USD IP + Africa leapfrog) "
             "and invert its top failure mode into a defensible eval/verification/x402 tollbooth. "
             "Return STRICT JSON with keys: verdict (APPROVE|HOLD|KILL), headline (<=14 words), inverted_moat (<=38 words), "

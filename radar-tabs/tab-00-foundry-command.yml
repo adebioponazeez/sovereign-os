@@ -5,24 +5,75 @@
         - type: bookmarks
           title: 'Option 9-12 Executive Controls'
           groups:
-            - title: '1-Click Foundry Triggers'
+            - title: '1-Click Cloud Triggers'
               links:
-                - title: 'Run 4h Foundry Cycle (Actions)'
+                - title: 'Run Tier 2 Deep Harvest & Foundry'
                   url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_cycle.yml
+                - title: 'Run Tier 1 30-Min Trade Pulse'
+                  url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/event_pulse.yml
                 - title: 'Option 12: Spawn A2A + x402 Asset'
                   url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_spawn.yml
                 - title: '24/7 Cloud Hub (Phone & Projector)'
                   url: https://adebioponazeez.github.io/sovereign-os/
-                - title: '12-Vertical Master SOT Table'
+                - title: 'Master SOT Table (All Verticals)'
                   url: https://adebioponazeez.github.io/sovereign-os/sovereign_master_sot.html
+                - title: 'Edit Dynamic Verticals (Triggers Harvest)'
+                  url: https://github.com/adebioponazeez/sovereign-os/blob/main/data/verticals.json
                 - title: 'Browse Compiled AAIF Skills'
                   url: https://github.com/adebioponazeez/sovereign-os/tree/main/skills
                 - title: 'Browse Spawned Assets'
                   url: https://github.com/adebioponazeez/sovereign-os/tree/main/foundry/assets
     - size: full
       widgets:
+        - type: html
+          title: 'Sovereign Interlink Matrix -- 1-Click Jump Across Every Cockpit'
+          source: |
+            <div class="sov-hub-grid">
+              <div class="sov-hub-group">
+                <div class="sov-hub-title">01 // Macro, Policy & Demand</div>
+                <div class="sov-chips">
+                  <a class="sov-chip" href="/planetary-command">Planetary Command</a>
+                  <a class="sov-chip" href="/capital,-policy-&-convexity">Capital & Policy</a>
+                  <a class="sov-chip" href="/demand-&-pain-archaeology">Demand & Pain</a>
+                  <a class="sov-chip" href="/hyperscaler,-energy-&-space">Hyperscaler & Space</a>
+                </div>
+              </div>
+              <div class="sov-hub-group">
+                <div class="sov-hub-title">02 // Agentic Eng & Frontier Evals</div>
+                <div class="sov-chips">
+                  <a class="sov-chip" href="/14-infinite-agentic-&-liquid">14 Infinite Agentic</a>
+                  <a class="sov-chip" href="/13-frontier-evals-&-operators">13 Frontier Evals</a>
+                  <a class="sov-chip" href="/01-dark-factories-&-vibe">01 Dark Factories</a>
+                  <a class="sov-chip" href="/02-ai-native-os">02 AI-Native OS</a>
+                  <a class="sov-chip" href="/03-kernels-&-off-github">03 Kernels</a>
+                  <a class="sov-chip" href="/04-ai-erps-&-org-singularity">04 AI ERPs</a>
+                </div>
+              </div>
+              <div class="sov-hub-group">
+                <div class="sov-hub-title">03 // Protocols, Design & L0-L6</div>
+                <div class="sov-chips">
+                  <a class="sov-chip" href="/05-design,-webgpu-&-glass">05 WebGPU & Glass</a>
+                  <a class="sov-chip" href="/06-motion,-rive-&-design.md">06 Motion & Rive</a>
+                  <a class="sov-chip" href="/07-frontier-ai-protocols">07 Protocols (AAIF)</a>
+                  <a class="sov-chip" href="/08-agentic-fintech-&-defai">08 x402 & DeFAI</a>
+                  <a class="sov-chip" href="/09-sovereign-l0-l6-&-proof">09 L0-L6 & Lean4</a>
+                  <a class="sov-chip" href="/10-mesh,-energy-&-trade">10 Mesh & Energy</a>
+                </div>
+              </div>
+              <div class="sov-hub-group">
+                <div class="sov-hub-title">04 // Science, Labs, Ops & Terminals</div>
+                <div class="sov-chips">
+                  <a class="sov-chip" href="/11-bio,-robotics-&-worlds">11 Bio & Robotics</a>
+                  <a class="sov-chip" href="/12-elite-discords-&-osint">12 Discords & OSINT</a>
+                  <a class="sov-chip" href="/frontier-ai-&-labs">Frontier Labs</a>
+                  <a class="sov-chip" href="/hackertube-&-research">HackerTube</a>
+                  <a class="sov-chip" href="/planetary-earth-&-local-ops">Earth & Lagos Ops</a>
+                  <a class="sov-chip" href="/web-terminals-&-cloud">Web Terminals</a>
+                </div>
+              </div>
+            </div>
         - type: custom-api
-          title: 'Options 9-12 Live Bus -- Inversion Verdict, Router & Compiled Skills'
+          title: 'Options 9-12 Live Bus -- Composite Operator Verdict, Router & Compiled Skills'
           cache: 15m
           url: https://adebioponazeez.github.io/sovereign-os/data/foundry_live.json
           template: |
@@ -61,7 +112,6 @@
               <li class="size-h5 color-base">{{ .String "" }}</li>
             {{ end }}
             </ul>
-
         - type: custom-api
           title: 'Tier 1 -- Live 30-Min Trade & Regime Event Stream'
           cache: 10m

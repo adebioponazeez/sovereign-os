@@ -1,18 +1,84 @@
 {
-  "version": "2026.12",
-  "lookback_days": 180,
-  "verticals": [
-    {"key": "v01", "label": "01_Dark_Factories_Vibe", "weight": 1.0, "query": "(\"dark software factory\" OR \"holdout scenarios\" OR \"AGENTS.MD\")"},
-    {"key": "v02", "label": "02_AI_Native_OS", "weight": 1.0, "query": "(topic:agentic-os OR \"AI-native OS\" OR \"personal AI OS\")"},
-    {"key": "v03", "label": "03_Scratch_Kernels", "weight": 1.0, "query": "(\"framekernel\" OR \"limine\" OR \"microkernel\") (language:Rust OR language:Zig)"},
-    {"key": "v04", "label": "04_AI_ERPs_Org_Singularity", "weight": 1.0, "query": "(\"AI-native ERP\" OR \"agentic ERP\" OR \"autonomous company\")"},
-    {"key": "v05", "label": "05_WebGPU_TSL_Liquid_Glass", "weight": 1.0, "query": "(\"WebGPURenderer\" OR \"three/tsl\" OR \"liquid-glass\" OR \"fluted glass\")"},
-    {"key": "v06", "label": "06_Motion_Rive_DESIGNmd", "weight": 1.0, "query": "(\"DESIGN.md\" OR \"motion-skills\" OR \"procedural animation\" OR \"emil-design-eng\")"},
-    {"key": "v07", "label": "07_Frontier_Protocols", "weight": 1.0, "query": "(\"ag-ui\" OR \"a2a-protocol\" OR \"agentgateway\" OR \"a2ui\")"},
-    {"key": "v08", "label": "08_Agentic_Fintech_x402", "weight": 1.0, "query": "(topic:x402 OR \"ERC-8004\" OR \"ERC-8183\" OR topic:defai)"},
-    {"key": "v09", "label": "09_Sovereign_L0_L6_Proof", "weight": 1.0, "query": "(\"lean4\" prover OR \"aeneas\" OR \"Proof of Cloud\" OR \"ERC-733\")"},
-    {"key": "v10", "label": "10_Mesh_Energy_Commerce", "weight": 1.0, "query": "(\"Reticulum\" OR \"BLE mesh\" OR \"OpenGrid\" OR \"FlexMeasures\" OR \"beckn\")"},
-    {"key": "v11", "label": "11_DeSci_Robotics_Worlds", "weight": 1.0, "query": "(\"prime-rl\" OR \"embodied AI\" OR \"world-engine\" OR \"virtual cell\")"},
-    {"key": "v12", "label": "12_Master_Awesome_Radars", "weight": 1.0, "query": "(\"awesome-x402\" OR \"awesome-agent-protocols\" OR \"awesome-physical-ai\" OR \"awesome-creative-dev-tools\")"}
-  ]
+    "version":  "2026.12",
+    "lookback_days":  180,
+    "verticals":  [
+                      {
+                          "key":  "v01",
+                          "label":  "01_Dark_Factories_Vibe",
+                          "weight":  1.0,
+                          "query":  "(\"dark software factory\" OR \"holdout scenarios\" OR \"AGENTS.MD\")"
+                      },
+                      {
+                          "key":  "v02",
+                          "label":  "02_AI_Native_OS",
+                          "weight":  1.0,
+                          "query":  "(topic:agentic-os OR \"AI-native OS\" OR \"personal AI OS\")"
+                      },
+                      {
+                          "key":  "v03",
+                          "label":  "03_Scratch_Kernels",
+                          "weight":  1.0,
+                          "query":  "(\"framekernel\" OR \"limine\" OR \"microkernel\") (language:Rust OR language:Zig)"
+                      },
+                      {
+                          "key":  "v04",
+                          "label":  "04_AI_ERPs_Org_Singularity",
+                          "weight":  1.0,
+                          "query":  "(\"AI-native ERP\" OR \"agentic ERP\" OR \"autonomous company\")"
+                      },
+                      {
+                          "key":  "v05",
+                          "label":  "05_WebGPU_TSL_Liquid_Glass",
+                          "weight":  1.0,
+                          "query":  "(\"WebGPURenderer\" OR \"three/tsl\" OR \"liquid-glass\" OR \"fluted glass\")"
+                      },
+                      {
+                          "key":  "v06",
+                          "label":  "06_Motion_Rive_DESIGNmd",
+                          "weight":  1.0,
+                          "query":  "(\"DESIGN.md\" OR \"motion-skills\" OR \"procedural animation\" OR \"emil-design-eng\")"
+                      },
+                      {
+                          "key":  "v07",
+                          "label":  "07_Frontier_Protocols",
+                          "weight":  1.0,
+                          "query":  "(\"ag-ui\" OR \"a2a-protocol\" OR \"agentgateway\" OR \"a2ui\")"
+                      },
+                      {
+                          "key":  "v08",
+                          "label":  "08_Agentic_Fintech_x402",
+                          "weight":  1.0,
+                          "query":  "(topic:x402 OR \"ERC-8004\" OR \"ERC-8183\" OR topic:defai)"
+                      },
+                      {
+                          "key":  "v09",
+                          "label":  "09_Sovereign_L0_L6_Proof",
+                          "weight":  1.0,
+                          "query":  "(\"lean4\" prover OR \"aeneas\" OR \"Proof of Cloud\" OR \"ERC-733\")"
+                      },
+                      {
+                          "key":  "v10",
+                          "label":  "10_Mesh_Energy_Commerce",
+                          "weight":  1.0,
+                          "query":  "(\"Reticulum\" OR \"BLE mesh\" OR \"OpenGrid\" OR \"FlexMeasures\" OR \"beckn\")"
+                      },
+                      {
+                          "key":  "v11",
+                          "label":  "11_DeSci_Robotics_Worlds",
+                          "weight":  1.0,
+                          "query":  "(\"prime-rl\" OR \"embodied AI\" OR \"world-engine\" OR \"virtual cell\")"
+                      },
+                      {
+                          "key":  "v12",
+                          "label":  "12_Master_Awesome_Radars",
+                          "weight":  1.0,
+                          "query":  "(\"awesome-x402\" OR \"awesome-agent-protocols\" OR \"awesome-physical-ai\" OR \"awesome-creative-dev-tools\")"
+                      },
+                      {
+                          "key":  "v13",
+                          "label":  "13_Infinite_Agentic_Liquid",
+                          "weight":  1.2,
+                          "query":  "(\"infinite agentic\" OR \"liquid software\" OR \"malleable software\" OR \"claude-code-hooks\" OR \"pi coding agent\" OR \"MAP-Elites\")"
+                      }
+                  ]
 }
