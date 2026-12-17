@@ -1,0 +1,69 @@
+- name: 01 Dark Factories & Vibe
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: Level 5 SDLC & Vibe Coding
+          groups:
+            - title: Dark Software Factories & Evals
+              links:
+                - title: Fabro (DOT Graph Agent Pipelines)
+                  url: https://github.com/fabro-sh/fabro
+                - title: OctopusGarden (Holdout Scenarios)
+                  url: https://github.com/foundatron/octopusgarden
+                - title: AWS Open Agentic Dark Factory
+                  url: https://github.com/aws-samples/sample-open-agentic-platform
+                - title: Terminal-Bench (Harbor Framework)
+                  url: https://github.com/harbor-framework/terminal-bench
+                - title: Stanford IRIS Meta-Harness
+                  url: https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact
+                - title: Eval Protocol Python SDK
+                  url: https://github.com/eval-protocol/python-sdk
+                - title: Cole Medin Dark Factory Log
+                  url: https://github.com/coleam00/cole-medin-knowledge-base
+            - title: Coding Harnesses & Sandboxes
+              links:
+                - title: OpenCode (Terminal Agent)
+                  url: https://github.com/opencode-ai/opencode
+                - title: Windmill (Agent Workflows)
+                  url: https://github.com/windmill-labs/windmill
+                - title: Swarms (Multi-Agent Framework)
+                  url: https://github.com/kyegomez/swarms
+                - title: ElizaOS (Autonomous Runtime)
+                  url: https://github.com/elizaos/eliza
+                - title: AAIF (AGENTS.MD / OpenSandbox / goose)
+                  url: https://github.com/aaif
+            - title: One-Click OSINT Dorks
+              links:
+                - title: Dark Factory & Holdouts Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22dark+software+factory%22+OR+%22holdout+scenarios%22+OR+%22software+factory%22)+%22agent%22+after%3A2026-01-01
+                - title: Vibe Coding & Worktree Harnesses
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22AGENTS.MD%22+OR+%22git+worktree%22+OR+%22OpenSandbox%22)+(%22claude%22+OR+%22codex%22+OR+%22agent%22)+after%3A2026-01-01
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- Dark Software Factories, Holdouts & Vibe Coding'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v01" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: rss
+          title: 'Live arXiv -- Software Eng & AI'
+          limit: 12
+          collapse-after: 6
+          cache: 2h
+          feeds:
+            - url: https://rss.arxiv.org/rss/cs.SE
+              title: arXiv cs.SE
+            - url: https://rss.arxiv.org/rss/cs.AI
+              title: arXiv cs.AI

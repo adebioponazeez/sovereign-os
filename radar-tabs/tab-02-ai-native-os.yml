@@ -1,0 +1,57 @@
+- name: 02 AI-Native OS
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: AI-Native & Graph OS Anchors
+          groups:
+            - title: Personal & Enterprise AI OS
+              links:
+                - title: 'GitHub Topic -- agentic-os (Live)'
+                  url: https://github.com/topics/agentic-os?o=desc&s=updated
+                - title: OpenClaw Personal AI Runtime
+                  url: https://github.com/openclaw/openclaw
+                - title: BuckyOS + OpenDAN Personal Cloud
+                  url: https://github.com/buckyos/buckyos
+                - title: Axur Enterprise Agentic OS
+                  url: https://github.com/Axur-Inc/agentic-os
+                - title: ArynwoodMCP (Local Tauri Shell)
+                  url: https://github.com/Arynwood-Technology/ArynwoodMCP
+                - title: AI-OS Public (CLAUDE.md Substrate)
+                  url: https://github.com/simonepaciphd/ai-os-public
+                - title: Bud Novaria & Gaia AIOS
+                  url: https://budecosystem.com
+                - title: PrivOS (Sandboxed Team OS)
+                  url: https://privos.ai
+            - title: One-Click OSINT Dorks
+              links:
+                - title: AI-Native & Graph-Native OS Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22agentic+OS%22+OR+%22AI-native+OS%22+OR+%22graph-native%22)+after%3A2026-01-01
+                - title: Chinese AI-OS / Sparo OS / CenterOS
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22%E4%B8%AA%E4%BA%BAAI%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%22+OR+%22Sparo+OS%22+OR+%22CenterOS%22)+after%3A2026-01-01
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- AI-Native OS, Graph Substrates & Local MCP Shells'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v02" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: rss
+          title: 'Live arXiv -- Operating Systems'
+          limit: 12
+          collapse-after: 6
+          cache: 2h
+          feeds:
+            - url: https://rss.arxiv.org/rss/cs.OS
+              title: arXiv cs.OS

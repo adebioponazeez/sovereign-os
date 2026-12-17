@@ -1,0 +1,82 @@
+- name: 12 Elite Discords & OSINT
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: Elite AI & Systems Discords
+          groups:
+            - title: Kernels, Post-Training & Research
+              links:
+                - title: GPU MODE (CUDA / Triton / Kernels)
+                  url: https://discord.gg/gpumode
+                - title: Nous Research (151k+ Post-Training)
+                  url: https://nousresearch.com
+                - title: EleutherAI (40k+ Interp & Eval)
+                  url: https://www.eleuther.ai
+                - title: AAIF Discord (Linux Fdn Agents)
+                  url: https://aaif.io
+                - title: Unsloth (Triton / MoE / GGUF)
+                  url: https://discord.gg/unsloth
+                - title: Latent Space (Frontier AI Eng)
+                  url: https://discord.gg/xJJMRaWCRt
+                - title: LAION (Multimodal Datasets)
+                  url: https://laion.ai
+                - title: ML Collective (Open Publishing)
+                  url: https://mlcollective.org
+                - title: Cohere Labs Open Science
+                  url: https://cohere.com
+            - title: Protocol, DeFAI & Mesh Discords
+              links:
+                - title: Flashbots TEE.salon
+                  url: https://collective.flashbots.net/c/tee/41
+                - title: Holepunch / Keet P2P
+                  url: https://discord.gg/holepunch
+                - title: AI Protocol Discord
+                  url: https://discord.gg/theaiprotocol
+                - title: Pheasant Network (Intents)
+                  url: https://discord.gg/pRYSEUVERT
+                - title: Swarms (Daily Paper Group)
+                  url: https://swarms.ai
+                - title: Numerai Community
+                  url: https://numer.ai
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- Master Awesome-* Radar Indices (Live Commits)'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v12" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: Master 12-Vertical OSINT Matrix
+          groups:
+            - title: One-Click Google Dorks (2026+)
+              links:
+                - title: 01 Dark Factories & Holdouts
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22dark+software+factory%22+OR+%22holdout+scenarios%22)+%22agent%22+after%3A2026-01-01
+                - title: 02 AI-Native OS & ERPs
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22agentic+OS%22+OR+%22AI-native+OS%22+OR+%22AI-native+ERP%22)+after%3A2026-01-01
+                - title: 03 Off-GitHub Kernels (Codeberg/sr.ht)
+                  url: https://www.google.com/search?q=(site%3Acodeberg.org+OR+site%3Asr.ht+OR+site%3Atangled.org)+(%22kernel%22+OR+%22OS%22+OR+%22runtime%22)+after%3A2026-01-01
+                - title: 04 WebGPU TSL & Liquid Glass
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22WebGPURenderer%22+OR+%22three%2Ftsl%22+OR+%22liquid-glass%22)+after%3A2026-01-01
+                - title: 05 Motion Skills & DESIGN.md
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22DESIGN.md%22+OR+%22motion-skills%22+OR+%22emil-design-eng%22)+after%3A2025-10-01
+                - title: 06 x402 / ERC-8004 / AG-UI
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22x402%22+OR+%22ERC-8004%22+OR+%22AG-UI%22+OR+%22A2UI%22)+after%3A2026-01-01
+                - title: 07 Lean 4 / Proof of Cloud / TEE
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22lean4%22+OR+%22aeneas%22+OR+%22Proof+of+Cloud%22+OR+%22ERC-733%22)+after%3A2026-01-01
+                - title: 08 Hidden Beta Discords (2026+)
+                  url: https://www.google.com/search?q=site%3Adiscord.com%2Fservers+(%22agentic%22+OR+%22ERC-8004%22+OR+%22x402%22+OR+%22DePIN%22)+after%3A2025-10-01
+                - title: 'Option B: Open 24/7 Master SOT Table'
+                  url: https://adebioponazeez.github.io/sovereign-os/sovereign_master_sot.html

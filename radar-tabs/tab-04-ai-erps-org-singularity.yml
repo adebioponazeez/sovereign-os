@@ -1,0 +1,49 @@
+- name: 04 AI ERPs & Org Singularity
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: AI-Native Institutions & ERPs
+          groups:
+            - title: Governed AI-Native ERPs
+              links:
+                - title: ChasteBusinessOS (Hash-Chained ERP)
+                  url: https://github.com/benaiah-muga/ChasteBusinessOS
+                - title: ERPClaw (Chat-Ops Open ERP)
+                  url: https://github.com/avansaber/erpclaw
+                - title: Lambda-ERP (Agentic ERP)
+                  url: https://github.com/lambdadevelopment/lambda-erp
+                - title: Agentic Reliability Framework (ARF)
+                  url: https://github.com/petterjuan/agentic-reliability-framework
+                - title: Organizational Singularity / Edge Twin
+                  url: https://openexo.com/organizational-singularity
+            - title: One-Click OSINT Dorks
+              links:
+                - title: AI-Native ERP & Autonomous Corp Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22AI-native+ERP%22+OR+%22autonomous+corporation%22+OR+%22agentic+ERP%22)+after%3A2026-01-01
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- AI-Native ERPs & Autonomous Business OS'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v04" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: rss
+          title: 'Live arXiv -- Multi-Agent Systems'
+          limit: 10
+          collapse-after: 6
+          cache: 2h
+          feeds:
+            - url: https://rss.arxiv.org/rss/cs.MA
+              title: arXiv cs.MA

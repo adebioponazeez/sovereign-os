@@ -1,0 +1,67 @@
+- name: 08 Agentic Fintech & DeFAI
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: x402, MPP, Risk & DeFAI
+          groups:
+            - title: Machine Payments & Verification
+              links:
+                - title: x402 Foundation (HTTP 402)
+                  url: https://github.com/x402-foundation
+                - title: 0xGasless Agent SDK (ERC-8004)
+                  url: https://github.com/0xgasless/agent-sdk
+                - title: Molttail / Clawlinker (x402 Loop)
+                  url: https://github.com/clawlinker/synthesis-hackathon
+                - title: vet402 (Live x402 Verifier)
+                  url: https://github.com/vet402/vet402
+                - title: t54 Labs (x402-secure / Risk Std)
+                  url: https://github.com/t54-labs
+                - title: presidio-hardened-x402
+                  url: https://github.com/presidio-v/presidio-hardened-x402
+                - title: Awesome Agentic Commerce
+                  url: https://github.com/sthamann/awesome-agentic-commerce
+                - title: Finance-LLMs Institutional Tracker
+                  url: https://github.com/kennethleungty/finance-llms
+            - title: DeFAI & Agentic Exchanges
+              links:
+                - title: REYA (24/7 Agentic Exchange)
+                  url: https://github.com/Reya-Labs
+                - title: Pheasant Network (AI Intents)
+                  url: https://github.com/Pheasant-Network
+                - title: AI Protocol Official
+                  url: https://github.com/AI-Protocol-Official
+                - title: Numerai (ML Hedge Fund)
+                  url: https://github.com/numerai/numerai-cli
+                - title: 'GitHub Topic -- DeFAI (Live)'
+                  url: https://github.com/topics/defai?o=desc&s=updated
+            - title: One-Click OSINT Dorks
+              links:
+                - title: x402 / ERC-8004 / ERC-8183 Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22agent.json%22+OR+%22x402%22+OR+%22ERC-8004%22+OR+%22ERC-8183%22)+after%3A2026-01-01
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- x402, MPP, ERC-8004, ERC-8183 & DeFAI'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v08" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: rss
+          title: 'Live Releases -- x402 Foundation'
+          limit: 10
+          collapse-after: 6
+          cache: 1h
+          feeds:
+            - url: https://github.com/x402-foundation/x402/releases.atom
+              title: x402 Releases

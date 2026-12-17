@@ -1,0 +1,59 @@
+- name: 03 Kernels & Off-GitHub
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: Scratch Kernels & Sovereign Forges
+          groups:
+            - title: From-Scratch Kernels & VMs
+              links:
+                - title: Asterinas (Rust Framekernel)
+                  url: https://github.com/asterinas/asterinas
+                - title: Urbit / Vere64 / UrWASM / Nockchain
+                  url: https://urbit.org
+                - title: Lrn-Projects (LrnOS / LrnGit / LrnMQ)
+                  url: https://github.com/Lrn-projects
+            - title: Non-GitHub Sovereign Forges
+              links:
+                - title: Codeberg (Forgejo / Zig / Gentoo)
+                  url: https://codeberg.org/explore/repos
+                - title: SourceHut (sr.ht / Email Patch)
+                  url: https://sr.ht
+                - title: Tangled (ATProto Git + jj + PQ-SSH)
+                  url: https://tangled.org
+                - title: HN "What Are You Working On?" (Scratch)
+                  url: https://www.google.com/search?q=site%3Anews.ycombinator.com+%22Ask+HN%3A+What+are+you+working+on%3F%22+%22from+scratch%22+after%3A2026-06-01
+            - title: One-Click OSINT Dorks
+              links:
+                - title: Off-GitHub Kernels (Codeberg/sr.ht/Tangled)
+                  url: https://www.google.com/search?q=(site%3Acodeberg.org+OR+site%3Asr.ht+OR+site%3Atangled.org)+(%22kernel%22+OR+%22OS%22+OR+%22runtime%22)+after%3A2026-01-01
+                - title: Rust/Zig Limine & Framekernel Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22framekernel%22+OR+%22from+scratch%22+OR+%22limine%22)+(%22rust%22+OR+%22zig%22)+after%3A2026-01-01
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- From-Scratch Rust/Zig Kernels & Sovereign VMs'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v03" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: rss
+          title: 'Live arXiv -- Distributed & Systems'
+          limit: 12
+          collapse-after: 6
+          cache: 2h
+          feeds:
+            - url: https://rss.arxiv.org/rss/cs.DC
+              title: arXiv cs.DC
+            - url: https://github.com/asterinas/asterinas/releases.atom
+              title: Asterinas Releases

@@ -1,0 +1,51 @@
+- name: 07 Frontier AI Protocols
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: AAIF, MCP, A2A & AG-UI
+          groups:
+            - title: Canonical Protocol Standards
+              links:
+                - title: Agentic AI Foundation (AAIF)
+                  url: https://github.com/aaif
+                - title: AG-UI 1.0 (Agent-User Protocol)
+                  url: https://github.com/ag-ui-protocol/ag-ui
+                - title: CopilotKit Generative UI (A2UI/MCP)
+                  url: https://github.com/CopilotKit/generative-ui
+                - title: Awesome Agent Protocols (50+)
+                  url: https://github.com/insodimension/awesome-agent-protocols
+            - title: One-Click OSINT Dorks
+              links:
+                - title: AG-UI / A2UI / MCP Apps Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22AG-UI%22+OR+%22A2UI%22+OR+%22Open-JSON-UI%22+OR+%22MCP+Apps%22)+after%3A2026-01-01
+                - title: Stealth HackMD Protocol Specs
+                  url: https://www.google.com/search?q=site%3Ahackmd.io+(%22x402%22+OR+%22ERC-8004%22+OR+%22AG-UI%22+OR+%22A2A%22)+%22discord.gg%22+after%3A2026-01-01
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- AAIF, MCP, A2A, agentgateway & AG-UI'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v07" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: rss
+          title: 'Live Releases -- AG-UI & AAIF'
+          limit: 12
+          collapse-after: 6
+          cache: 1h
+          feeds:
+            - url: https://github.com/ag-ui-protocol/ag-ui/releases.atom
+              title: AG-UI Releases
+            - url: https://github.com/aaif/aaif-landscape/commits/main.atom
+              title: AAIF Landscape

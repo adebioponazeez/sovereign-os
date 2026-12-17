@@ -1,0 +1,88 @@
+- name: 11 Bio, Robotics & Worlds
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: DeSci, Physical AI & Worlds
+          groups:
+            - title: Health, DeSci & Virtual Cells
+              links:
+                - title: BIO Protocol (BioDAO Network)
+                  url: https://bio.xyz
+                - title: Arc Institute (Virtual Cell)
+                  url: https://arcinstitute.org
+                - title: DeSci / BioDAO / IP-NFT OSINT Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22BioDAO%22+OR+%22IP-NFT%22+OR+%22DeSci%22+OR+%22virtual+cell%22)+after%3A2025-06-01
+            - title: Physical AI, Robotics & RL Stacks
+              links:
+                - title: Awesome Physical AI (Dec 2026)
+                  url: https://github.com/maxversace72/awesome-physical-ai-1
+                - title: CYCLO (ROBOTIS Physical AI)
+                  url: https://github.com/ROBOTIS-GIT/cyclo
+                - title: PrimeIntellect prime-rl (Decentral RL)
+                  url: https://github.com/PrimeIntellect-ai/prime-rl
+                - title: NousResearch atropos (RL Envs)
+                  url: https://github.com/NousResearch/atropos
+                - title: verl (HybridFlow RL)
+                  url: https://github.com/verl-project/verl
+                - title: OpenPipe ART (GRPO Agents)
+                  url: https://github.com/OpenPipe/ART
+                - title: AgiBot-World (OpenDriveLab)
+                  url: https://github.com/OpenDriveLab/AgiBot-World
+                - title: VLA Eval Harness (AllenAI)
+                  url: https://github.com/allenai/vla-evaluation-harness
+                - title: DeepSeek smallpond + Daft + LanceDB
+                  url: https://github.com/deepseek-ai/smallpond
+            - title: P2P Gaming & Autonomous Worlds
+              links:
+                - title: World Engine (Argus Labs)
+                  url: https://github.com/argus-labs/world-engine
+                - title: Dark Frontier (ZK MMORTS)
+                  url: https://github.com/argus-labs/dark-frontier
+                - title: MUD (Lattice On-Chain ECS)
+                  url: https://github.com/latticexyz/mud
+                - title: Kamigotchi World (Open MUD)
+                  url: https://github.com/Asphodel-OS/kamigotchi-open
+                - title: Project Eagle (GTA USA Mod Discord)
+                  url: https://discord.com/invite/project-eagle-1335713270232907776
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- Physical AI, Decentralized RL & Autonomous Worlds'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v11" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+        - type: custom-api
+          title: 'Live Flow -- Hugging Face Trending Robotics Datasets'
+          cache: 1h
+          url: https://huggingface.co/api/datasets?search=robotics&sort=downloads&direction=-1&limit=10
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="6">
+            {{ range .JSON.Array "" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="https://huggingface.co/datasets/{{ .String "id" }}" target="_blank" rel="noreferrer">{{ .String "id" }}</a>
+                <div class="size-h6 color-subdue">Downloads: {{ .Int "downloads" }} | Likes: {{ .Int "likes" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: rss
+          title: 'Live arXiv -- Robotics & Bio'
+          limit: 12
+          collapse-after: 6
+          cache: 2h
+          feeds:
+            - url: https://rss.arxiv.org/rss/cs.RO
+              title: arXiv cs.RO
+            - url: https://rss.arxiv.org/rss/q-bio.QM
+              title: arXiv q-bio.QM

@@ -1,0 +1,802 @@
+server:
+  host: 0.0.0.0
+  port: 8080
+
+theme:
+  background-color: 225 14 15
+  primary-color: 38 92 50
+  positive-color: 142 71 45
+  negative-color: 0 84 60
+
+pages:
+  - name: Planetary Command
+    columns:
+      - size: small
+        widgets:
+          - type: clock
+            hour-format: 24h
+            timezones:
+              - timezone: UTC
+                label: UTC (Global)
+              - timezone: Africa/Lagos
+                label: Lagos (WAT)
+              - timezone: America/New_York
+                label: New York
+              - timezone: Europe/London
+                label: London
+              - timezone: Asia/Tokyo
+                label: Tokyo
+
+          - type: markets
+            title: Compute, Silicon & Energy
+            markets:
+              - symbol: NVDA
+                name: NVIDIA (AI Compute)
+              - symbol: TSM
+                name: TSMC (Foundry)
+              - symbol: ASML
+                name: ASML (Lithography)
+              - symbol: CEG
+                name: Constellation (Nuclear)
+              - symbol: SPY
+                name: S&P 500
+              - symbol: QQQ
+                name: Nasdaq 100
+              - symbol: BZ=F
+                name: Brent Crude
+              - symbol: GC=F
+                name: Gold
+              - symbol: BTC-USD
+                name: Bitcoin
+
+          - type: markets
+            title: Global Reserve & EM FX
+            markets:
+              - symbol: DX-Y.NYB
+                name: US Dollar (DXY)
+              - symbol: ^TNX
+                name: US 10Y Yield
+              - symbol: EURUSD=X
+                name: EUR / USD
+              - symbol: GBPUSD=X
+                name: GBP / USD
+              - symbol: JPY=X
+                name: USD / JPY
+              - symbol: CNY=X
+                name: USD / CNY
+              - symbol: NGN=X
+                name: USD / NGN
+              - symbol: GBPNGN=X
+                name: GBP / NGN
+              - symbol: EURNGN=X
+                name: EUR / NGN
+
+      - size: full
+        widgets:
+          - type: html
+            title: Sovereign OS -- Multi-Scale Execution Cadence
+            source: |
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px;font-size:13px;">
+                <div style="padding:10px;border:1px solid rgba(255,255,255,0.12);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">08:30 // PLANETARY BRIEFING</div>
+                  <div style="opacity:0.85;">Scan policy dockets, credit spreads, compute bottlenecks &amp; Africa macro.</div>
+                </div>
+                <div style="padding:10px;border:1px solid rgba(255,255,255,0.12);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">STILLNESS &amp; BUILD SPRINT</div>
+                  <div style="opacity:0.85;">Uninterrupted hyperscaler architecture, eval harnesses &amp; core product execution.</div>
+                </div>
+                <div style="padding:10px;border:1px solid rgba(255,255,255,0.12);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">DEMAND &amp; OPTIONALITY AUDIT</div>
+                  <div style="opacity:0.85;">Verify 30-day global WTP pain gaps; structure convex, ruin-proof bets.</div>
+                </div>
+                <div style="padding:10px;border:1px solid rgba(255,255,255,0.12);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">EVENING TELEMETRY LOOP</div>
+                  <div style="opacity:0.85;">Audit output against 2027-2031 trajectory, close loops &amp; lock tomorrow's blocks.</div>
+                </div>
+              </div>
+
+          - type: rss
+            title: Global Markets, Energy & Multipolar Geopolitics
+            limit: 16
+            collapse-after: 7
+            cache: 20m
+            feeds:
+              - url: https://www.techmeme.com/feed.xml
+                title: Techmeme (Global Tech Wire)
+              - url: https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+                title: WSJ Markets
+              - url: https://oilprice.com/rss/main
+                title: OilPrice (Global Energy)
+              - url: https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114
+                title: CNBC Top News
+              - url: https://feeds.bbci.co.uk/news/world/rss.xml
+                title: BBC World
+              - url: https://feeds.skynews.com/feeds/rss/world.xml
+                title: Sky News World
+
+          - type: rss
+            title: Africa & Nigeria Strategic Theater (Macro, Policy & Venture)
+            limit: 16
+            collapse-after: 7
+            cache: 20m
+            feeds:
+              - url: https://www.theafricareport.com/feed/
+                title: The Africa Report
+              - url: https://techcabal.com/feed/
+                title: TechCabal
+              - url: https://nairametrics.com/feed/
+                title: Nairametrics
+              - url: https://businessday.ng/feed/
+                title: BusinessDay Nigeria
+              - url: https://www.thecable.ng/feed
+                title: TheCable
+              - url: https://www.premiumtimesng.com/feed
+                title: Premium Times
+              - url: https://www.cbn.gov.ng/RSS/createrssfromdb.html
+                title: Central Bank of Nigeria
+
+      - size: small
+        widgets:
+          - type: calendar
+            first-day-of-week: monday
+
+          - type: bookmarks
+            groups:
+              - title: Live Planetary Terminals
+                links:
+                  - title: World Monitor (Live Map)
+                    url: https://www.worldmonitor.app/dashboard
+                  - title: Shadowbroker (God-Eye Map)
+                    url: https://shadowbroker.dev/map
+                  - title: IRONSIGHT OSINT
+                    url: https://ironsight.noblerworks.com
+                  - title: Gloom Bloomberg Web Terminal
+                    url: https://term.gloom.sh
+                  - title: HackerTube.org (HN Video Vault)
+                    url: https://hackertube.org
+                  - title: Fincept Web Terminal
+                    url: https://analytics.fincept.in
+                  - title: OpenBB Workspace
+                    url: https://pro.openbb.co
+                  - title: OpenCTI Threat Graph Demo
+                    url: https://demo.opencti.io
+                  - title: Koyfin Macro Terminal
+                    url: https://app.koyfin.com
+                  - title: TradingView Charts
+                    url: https://www.tradingview.com/chart/
+              - title: Sovereign OS Workspace
+                links:
+                  - title: Google Calendar
+                    url: https://calendar.google.com
+                  - title: Google Drive (Arsenal X)
+                    url: https://drive.google.com
+                  - title: Google Sheets (Trackers)
+                    url: https://sheets.google.com
+                  - title: Google Photos
+                    url: https://photos.google.com
+
+  - name: Capital, Policy & Convexity
+    columns:
+      - size: small
+        widgets:
+          - type: markets
+            title: Credit, Risk & Sovereign Barometers
+            markets:
+              - symbol: ^VIX
+                name: Volatility (VIX)
+              - symbol: HYG
+                name: High-Yield Credit (HYG)
+              - symbol: TLT
+                name: US 20Y+ Treasury (TLT)
+              - symbol: ^TNX
+                name: US 10Y Yield
+              - symbol: DX-Y.NYB
+                name: US Dollar (DXY)
+              - symbol: GC=F
+                name: Gold (Reserve Hedge)
+              - symbol: BZ=F
+                name: Brent Crude
+
+          - type: bookmarks
+            groups:
+              - title: Sovereign Policy & Capital Portals
+                links:
+                  - title: US Federal Register (Live Rules)
+                    url: https://www.federalregister.gov
+                  - title: SEC EDGAR (M&A & Filings)
+                    url: https://www.sec.gov/edgar/searchedgar/companysearch
+                  - title: EUR-Lex (EU Regulations & AI Act)
+                    url: https://eur-lex.europa.eu
+                  - title: AfDB Projects & Procurement
+                    url: https://www.afdb.org/en/projects-and-operations/procurement
+                  - title: AfCFTA Trade Secretariat
+                    url: https://au-afcfta.org
+                  - title: World Bank Open Data
+                    url: https://data.worldbank.org
+                  - title: Central Bank of Nigeria (Circulars)
+                    url: https://www.cbn.gov.ng
+                  - title: FRED Macro & Liquidity
+                    url: https://fred.stlouisfed.org
+
+      - size: full
+        widgets:
+          - type: html
+            title: Allocator Protocol -- Convexity, Optionality & Ruin Avoidance
+            source: |
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:10px;font-size:12.5px;line-height:1.45;">
+                <div style="padding:11px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:5px;">01 // ELIMINATE RUIN FIRST</div>
+                  <div><b>Filter:</b> Avoid irreversible leverage where a single tail event wipes out optionality.</div>
+                  <div style="margin-top:4px;opacity:0.85;"><b>Signal:</b> Track HYG credit spreads, US 10Y spikes, export controls &amp; sovereign FX shocks early.</div>
+                </div>
+                <div style="padding:11px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:5px;">02 // BARBELL OPTIONALITY</div>
+                  <div><b>Filter:</b> Pair a resilient cash/infra base with capped-downside bets holding asymmetric upside.</div>
+                  <div style="margin-top:4px;opacity:0.85;"><b>Signal:</b> Position ahead of compute/energy bottlenecks and policy shifts before consensus reprices them.</div>
+                </div>
+                <div style="padding:11px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:5px;">03 // POLICY-TO-MARKET ARBITRAGE</div>
+                  <div><b>Filter:</b> Primary regulatory dockets (US Fed Register, EU, BIS, CBN, AfCFTA) create multi-year moats.</div>
+                  <div style="margin-top:4px;opacity:0.85;"><b>Signal:</b> Read primary notices before commentary; build compliance/infra rails others must rent.</div>
+                </div>
+                <div style="padding:11px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:5px;">04 // DUAL-THEATER LEAPFROG</div>
+                  <div><b>Filter:</b> Combine planetary IP/USD revenue with Africa's high-growth infrastructure frontier.</div>
+                  <div style="margin-top:4px;opacity:0.85;"><b>Signal:</b> Monitor AfDB infrastructure tenders, subsea landings &amp; cross-border fintech corridors.</div>
+                </div>
+              </div>
+
+          - type: rss
+            title: Sovereign Regulatory Dockets & Central Banks
+            limit: 18
+            collapse-after: 8
+            cache: 30m
+            feeds:
+              - url: https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=energy-department
+                title: US Federal Register (Energy Dept)
+              - url: https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=international-trade-administration
+                title: US Federal Register (Intl Trade)
+              - url: https://www.federalreserve.gov/feeds/press_monetary.xml
+                title: US Federal Reserve
+              - url: https://www.ecb.europa.eu/rss/press.html
+                title: European Central Bank
+              - url: https://www.bis.org/doclist/wppubls.rss
+                title: BIS Working Papers
+              - url: https://www.imf.org/en/News/rss
+                title: IMF Global Macro & Risk
+
+          - type: rss
+            title: Grand Strategy, Geopolitics & Long-Horizon Foresight
+            limit: 16
+            collapse-after: 7
+            cache: 1h
+            feeds:
+              - url: https://www.foreignaffairs.com/rss.xml
+                title: Foreign Affairs
+              - url: https://www.csis.org/analysis/feed
+                title: CSIS Strategic Analysis
+              - url: https://www.brookings.edu/feed/
+                title: Brookings Institution
+              - url: https://www.rand.org/pubs.xml
+                title: RAND Corporation
+              - url: https://www.economist.com/finance-and-economics/rss.xml
+                title: The Economist (Finance)
+              - url: https://ourworldindata.org/atom.xml
+                title: Our World in Data
+
+      - size: small
+        widgets:
+          - type: bookmarks
+            groups:
+              - title: Crowd-Priced Forecasting & Odds
+                links:
+                  - title: Metaculus (Superforecasters)
+                    url: https://www.metaculus.com/questions/
+                  - title: Polymarket (Real-Money Odds)
+                    url: https://polymarket.com
+                  - title: Kalshi (Macro & Policy Contracts)
+                    url: https://kalshi.com
+                  - title: Manifold Markets (Tech & AI)
+                    url: https://manifold.markets
+                  - title: Good Judgment Open
+                    url: https://www.gjopen.com
+              - title: Conflict & Structural Datasets
+                links:
+                  - title: ACLED (Africa & Global Conflict)
+                    url: https://acleddata.com
+                  - title: GDELT Global Event Graph
+                    url: https://www.gdeltproject.org
+                  - title: AfDB RSS & Data Hub
+                    url: https://www.afdb.org/en/rss-feeds
+
+  - name: Demand & Pain Archaeology
+    columns:
+      - size: small
+        widgets:
+          - type: bookmarks
+            groups:
+              - title: '30-Day Reddit Pain Mining (Direct)'
+                links:
+                  - title: 'Global: "Would Pay" (Last 30d)'
+                    url: https://www.reddit.com/search/?q=(%22I+would+pay%22+OR+%22willing+to+pay%22+OR+%22take+my+money%22)&t=month&sort=top
+                  - title: 'Global: "Alternative To" (Last 30d)'
+                    url: https://www.reddit.com/search/?q=(%22looking+for+an+alternative%22+OR+%22frustrated+with%22+OR+%22why+is+there+no%22)&t=month&sort=top
+                  - title: 'r/SaaS B2B Pain (Last 30d)'
+                    url: https://www.reddit.com/r/SaaS/search/?q=(%22pain%22+OR+%22pay+for%22+OR+%22alternative%22+OR+%22hate%22)&restrict_sr=1&t=month&sort=top
+                  - title: 'r/entrepreneur Gaps (Last 30d)'
+                    url: https://www.reddit.com/r/entrepreneur/search/?q=(%22problem%22+OR+%22willing+to+pay%22+OR+%22unsolved%22)&restrict_sr=1&t=month&sort=top
+                  - title: 'AI / DevOps Infra Pain (Last 30d)'
+                    url: https://www.reddit.com/r/devops/search/?q=(%22pain%22+OR+%22alternative%22+OR+%22nightmare%22+OR+%22replace%22)&restrict_sr=1&t=month&sort=top
+                  - title: 'Nigeria & Africa Gaps (Last 30d)'
+                    url: https://www.reddit.com/r/Nigeria/search/?q=(%22need%22+OR+%22alternative%22+OR+%22app%22+OR+%22problem%22+OR+%22business%22)&restrict_sr=1&t=month&sort=top
+              - title: WTP & Demand Verification Vaults
+                links:
+                  - title: HN Algolia 30d Pain Search
+                    url: https://hn.algolia.com/?dateRange=pastMonth&query=%22would%20pay%22%20OR%20%22alternative%20to%22&sort=byPopularity&type=story
+                  - title: G2 Software Reviews (1-Star Mining)
+                    url: https://www.g2.com
+                  - title: Product Hunt (Daily Launches)
+                    url: https://www.producthunt.com
+                  - title: Indie Hackers (Revenue Proofs)
+                    url: https://www.indiehackers.com
+                  - title: GitHub Trending Repositories
+                    url: https://github.com/trending
+
+      - size: full
+        widgets:
+          - type: html
+            title: Pain Archaeology & Willingness-to-Pay (WTP) Matrix
+            source: |
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:10px;font-size:12.5px;line-height:1.45;">
+                <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">1. BLEEDING-NECK SIGNAL</div>
+                  <div>Look for people already paying for ugly spreadsheets, agencies, or broken SaaS workarounds.</div>
+                </div>
+                <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">2. BUDGET AUTHORITY</div>
+                  <div>Prioritize B2B, infrastructure, compliance, fintech &amp; developer buyers over zero-budget consumers.</div>
+                </div>
+                <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">3. REPEATED FREQUENCY</div>
+                  <div>Cross-verify the exact complaint across Reddit (30d), Ask HN, G2 1-star reviews &amp; GitHub Issues.</div>
+                </div>
+                <div style="padding:10px;border:1px solid rgba(245,158,11,0.35);border-radius:6px;">
+                  <div style="color:#f59e0b;font-weight:700;margin-bottom:4px;">4. GLOBAL + AFRICA SCALE</div>
+                  <div>Test if a global workflow gap also solves high-friction cross-border or emerging-market bottlenecks.</div>
+                </div>
+              </div>
+
+          - type: rss
+            title: 30-Day Demand Gaps & Pain Wire (Ask HN / Indexed Reddit / Launches)
+            limit: 18
+            collapse-after: 8
+            cache: 1h
+            feeds:
+              - url: https://hnrss.org/ask
+                title: Ask HN (Live Technical & Market Questions)
+              - url: https://hnrss.org/show
+                title: Show HN (What Builders Are Shipping)
+              - url: https://news.google.com/rss/search?q=site:reddit.com+(%22would+pay%22+OR+%22alternative+to%22+OR+%22frustrated+with%22)+when:30d&hl=en-US&gl=US&ceid=US:en
+                title: Reddit 30d Pain Index (via Google)
+              - url: https://www.producthunt.com/feed
+                title: Product Hunt (Demand Signals)
+
+          - type: rss
+            title: Emerging-Market & African Startup / Venture Demand Signals
+            limit: 14
+            collapse-after: 6
+            cache: 1h
+            feeds:
+              - url: https://techcabal.com/feed/
+                title: TechCabal
+              - url: https://techpoint.africa/feed/
+                title: Techpoint Africa
+              - url: https://weetracker.com/feed/
+                title: WeeTracker (Africa Deals & Gaps)
+              - url: https://news.crunchbase.com/feed/
+                title: Crunchbase News (Global Funding)
+
+      - size: small
+        widgets:
+          - type: reddit
+            subreddit: SaaS
+            limit: 8
+            collapse-after: 5
+          - type: reddit
+            subreddit: entrepreneur
+            limit: 8
+            collapse-after: 5
+          - type: reddit
+            subreddit: Nigeria
+            limit: 8
+            collapse-after: 5
+
+  - name: Hyperscaler, Energy & Space
+    columns:
+      - size: full
+        widgets:
+          - type: rss
+            title: Silicon, Data Centers & Hyperscale Compute
+            limit: 18
+            collapse-after: 8
+            cache: 30m
+            feeds:
+              - url: https://www.semianalysis.com/feed
+                title: SemiAnalysis
+              - url: https://www.datacenterdynamics.com/en/rss/
+                title: Data Center Dynamics
+              - url: https://www.servethehome.com/feed/
+                title: ServeTheHome (Servers & Silicon)
+              - url: https://www.nextplatform.com/feed/
+                title: The Next Platform (HPC & Cloud)
+              - url: https://blog.cloudflare.com/rss/
+                title: Cloudflare Engineering
+
+          - type: rss
+            title: Nuclear Energy, Orbital Infra & Cloud Architecture
+            limit: 16
+            collapse-after: 7
+            cache: 30m
+            feeds:
+              - url: https://www.world-nuclear-news.org/rss
+                title: World Nuclear News (Baseload Power)
+              - url: https://spacenews.com/feed/
+                title: SpaceNews (Orbital & Launch)
+              - url: https://engineering.fb.com/feed/
+                title: Engineering at Meta
+              - url: https://aws.amazon.com/blogs/architecture/feed/
+                title: AWS Architecture Blog
+              - url: https://stratechery.com/feed/
+                title: Stratechery
+              - url: https://www.nature.com/nature.rss
+                title: Nature (Frontier Science)
+              - url: https://www.technologyreview.com/feed/
+                title: MIT Technology Review
+
+      - size: small
+        widgets:
+          - type: bookmarks
+            groups:
+              - title: Planetary Infra & Benchmarks
+                links:
+                  - title: Data Center Map (Global & Lagos)
+                    url: https://www.datacentermap.com
+                  - title: PeeringDB (Global IXPs)
+                    url: https://www.peeringdb.com
+                  - title: Submarine Cable Map
+                    url: https://www.submarinecablemap.com
+                  - title: Epoch AI (Scaling & Compute)
+                    url: https://epoch.ai
+                  - title: Artificial Analysis (LLM Speed/Cost)
+                    url: https://artificialanalysis.ai
+                  - title: Oxide Computer (Rack-Scale)
+                    url: https://oxide.computer
+                  - title: Electricity Maps (World Grids)
+                    url: https://app.electricitymaps.com
+
+  - name: HackerTube & Research
+    columns:
+      - size: full
+        widgets:
+          - type: videos
+            title: Frontier Engineering & Systems Video Feed
+            limit: 18
+            collapse-after: 9
+            channels:
+              - UCLKPca3kwwd-B59HNr-_lvA # AI Engineer
+              - UCXUPKJO5MZQN11PqgIvyuvQ # Andrej Karpathy
+              - UCbfYPyITQ-7l4upoX8nvctg # Two Minute Papers
+              - UCsBjURrPoezykLs9EqgamOA # Fireship
+
+          - type: rss
+            title: arXiv Daily Frontier Papers (AI / ML / Distributed)
+            limit: 20
+            collapse-after: 8
+            cache: 4h
+            feeds:
+              - url: https://rss.arxiv.org/rss/cs.AI
+                title: arXiv cs.AI (Artificial Intelligence)
+              - url: https://rss.arxiv.org/rss/cs.CL
+                title: arXiv cs.CL (Computation & Language)
+              - url: https://rss.arxiv.org/rss/cs.LG
+                title: arXiv cs.LG (Machine Learning)
+              - url: https://rss.arxiv.org/rss/cs.DC
+                title: arXiv cs.DC (Distributed & Cluster Computing)
+
+      - size: small
+        widgets:
+          - type: bookmarks
+            groups:
+              - title: HackerTube & Knowledge Vaults
+                links:
+                  - title: HackerTube.org (6,454 HN Videos)
+                    url: https://hackertube.org
+                  - title: Hugging Face Daily Papers
+                    url: https://huggingface.co/papers
+                  - title: arXiv.org Search
+                    url: https://arxiv.org
+                  - title: Semantic Scholar
+                    url: https://www.semanticscholar.org
+                  - title: Internet Archive
+                    url: https://archive.org
+                  - title: Wayback Machine
+                    url: https://web.archive.org
+                  - title: Archive.today
+                    url: https://archive.ph
+
+  - name: Frontier AI & Labs
+    columns:
+      - size: full
+        widgets:
+          - type: rss
+            title: AI Labs & Systems Engineering
+            limit: 16
+            collapse-after: 7
+            cache: 30m
+            feeds:
+              - url: https://huggingface.co/blog/feed.xml
+                title: Hugging Face Blog
+              - url: https://openai.com/news/rss.xml
+                title: OpenAI News
+              - url: https://deepmind.google/blog/rss.xml
+                title: Google DeepMind
+              - url: https://simonwillison.net/atom/entries/
+                title: Simon Willison
+              - url: https://www.latent.space/feed
+                title: Latent Space Substack
+              - url: https://a16z.com/feed/
+                title: a16z
+              - url: https://techcrunch.com/feed/
+                title: TechCrunch
+
+          - type: hacker-news
+            title: Hacker News (Frontier Tech)
+            limit: 14
+            collapse-after: 7
+
+      - size: small
+        widgets:
+          - type: reddit
+            subreddit: LocalLLaMA
+            limit: 8
+            collapse-after: 5
+          - type: reddit
+            subreddit: MachineLearning
+            limit: 8
+            collapse-after: 5
+
+  - name: Global TV & Sports
+    columns:
+      - size: full
+        widgets:
+          - type: videos
+            title: Global & Regional Live Broadcast Channels (YouTube)
+            limit: 16
+            collapse-after: 8
+            channels:
+              - UCIALMKvObZNtJ6AmdCLP7Lg # Bloomberg TV
+              - UCrp_UI8XtuYfpiqluWLD7Lw # CNBC Television
+              - UCoMdktPbSTixAyNGwb-UYkQ # Sky News
+              - UCNye-wNBqNL5ZzHSJj3l8Bg # Al Jazeera English
+              - UCQfwfsi5VrQ8yKZ-UWmAEFg # France 24 English
+              - UCEXGDNclvmg6RW0vipJYsTQ # Channels Television
+              - UCgp4A6I8LCWrhUzn-5SbKvA # TVC News Nigeria
+
+      - size: small
+        widgets:
+          - type: rss
+            title: Real Madrid & Global Football
+            limit: 14
+            collapse-after: 7
+            cache: 15m
+            feeds:
+              - url: https://www.skysports.com/rss/0,20514,11095,00.xml
+                title: Sky Sports Football
+              - url: https://news.google.com/rss/search?q=%22Real+Madrid%22&hl=en-US&gl=US&ceid=US:en
+                title: Real Madrid News Wire
+              - url: https://feeds.bbci.co.uk/sport/football/rss.xml
+                title: BBC Sport Football
+
+  - name: Planetary Earth & Local Ops
+    columns:
+      - size: small
+        widgets:
+          - type: weather
+            title: Alagbado, Lagos
+            location: Alagbado, Nigeria
+            units: metric
+          - type: weather
+            title: Lagos Island, Lagos
+            location: Lagos, Nigeria
+            units: metric
+          - type: weather
+            title: London, UK
+            location: London, United Kingdom
+            units: metric
+
+      - size: full
+        widgets:
+          - type: rss
+            title: Live Planetary Seismic, Space Weather & Earth Telemetry
+            limit: 16
+            collapse-after: 8
+            cache: 30m
+            feeds:
+              - url: https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom
+                title: USGS Significant Earthquakes
+              - url: https://www.swpc.noaa.gov/news/feed
+                title: NOAA Space Weather
+              - url: https://earthobservatory.nasa.gov/feeds/earth-observatory.rss
+                title: NASA Earth Observatory
+              - url: https://www.nhc.noaa.gov/index-at.xml
+                title: NOAA Atlantic Tropical Weather
+
+          - type: bookmarks
+            groups:
+              - title: '01 // Global Climate & Local Lagos Radars'
+                links:
+                  - title: Earth Nullschool (Planetary Winds & Ocean)
+                    url: https://earth.nullschool.net
+                  - title: Zoom Earth Live Satellite
+                    url: https://zoom.earth
+                  - title: Ventusky Global Weather & Humidity
+                    url: https://www.ventusky.com
+                  - title: NASA FIRMS Global Thermal Anomalies
+                    url: https://firms.modaps.eosdis.nasa.gov/map/
+                  - title: WAQI Global Air Quality
+                    url: https://waqi.info
+                  - title: Windy Radar (Alagbado, Lagos)
+                    url: https://www.windy.com/6.682/3.295
+                  - title: Windy Radar (Lagos Island, Lagos)
+                    url: https://www.windy.com/6.454/3.392
+              - title: '02 // Earth, Orbit & Energy Grids'
+                links:
+                  - title: USGS Live Earthquake Map
+                    url: https://earthquake.usgs.gov/earthquakes/map/
+                  - title: NOAA Space Weather Dashboard
+                    url: https://www.swpc.noaa.gov
+                  - title: SatelliteMap (Starlink & GPS)
+                    url: https://satellitemap.space
+                  - title: Global Forest Watch
+                    url: https://www.globalforestwatch.org/map/
+                  - title: Electricity Maps (Power Grids)
+                    url: https://app.electricitymaps.com
+                  - title: Submarine Cable Map
+                    url: https://www.submarinecablemap.com
+
+      - size: small
+        widgets:
+          - type: bookmarks
+            groups:
+              - title: '03 // Spatial & OSINT'
+                links:
+                  - title: World Monitor (Live)
+                    url: https://www.worldmonitor.app/dashboard
+                  - title: Shadowbroker God-Eye
+                    url: https://shadowbroker.dev/map
+                  - title: IRONSIGHT OSINT
+                    url: https://ironsight.noblerworks.com
+                  - title: Liveuamap
+                    url: https://liveuamap.com
+                  - title: Polymarket Crowd Odds
+                    url: https://polymarket.com
+                  - title: ADS-B Exchange (Air)
+                    url: https://globe.adsbexchange.com
+                  - title: MarineTraffic (Sea)
+                    url: https://www.marinetraffic.com
+
+  - name: Web Terminals & Cloud
+    columns:
+      - size: small
+        widgets:
+          - type: monitor
+            cache: 5m
+            title: Live Interface Health
+            sites:
+              - title: HackerTube.org
+                url: https://hackertube.org
+              - title: Gloom Terminal
+                url: https://term.gloom.sh
+              - title: World Monitor
+                url: https://www.worldmonitor.app/dashboard
+              - title: Shadowbroker Map
+                url: https://shadowbroker.dev/map
+              - title: IRONSIGHT OSINT
+                url: https://ironsight.noblerworks.com
+              - title: OpenCTI Demo
+                url: https://demo.opencti.io
+              - title: Fincept Portal
+                url: https://fincept.in
+
+          - type: bookmarks
+            groups:
+              - title: DNS, BGP & Cyber Recon
+                links:
+                  - title: Cloudflare Radar (DNS/BGP)
+                    url: https://radar.cloudflare.com
+                  - title: Hurricane Electric BGP Toolkit
+                    url: https://bgp.he.net
+                  - title: Google Public DNS Lookup
+                    url: https://dns.google
+                  - title: Global DNS Propagation Checker
+                    url: https://dnschecker.org
+                  - title: IODA Internet Outages
+                    url: https://ioda.inetintel.cc.gatech.edu
+                  - title: urlscan.io (Web Recon)
+                    url: https://urlscan.io
+                  - title: Shodan Infrastructure Search
+                    url: https://www.shodan.io
+
+      - size: full
+        widgets:
+          - type: bookmarks
+            groups:
+              - title: Online Bloomberg & Financial Terminals (No Install)
+                links:
+                  - title: Gloom Browser Terminal (Free, No Login)
+                    url: https://term.gloom.sh
+                  - title: Fincept Web Terminal
+                    url: https://analytics.fincept.in
+                  - title: Fincept Platform Portal
+                    url: https://fincept.in
+                  - title: OpenBB Web Workspace
+                    url: https://pro.openbb.co
+                  - title: OpenBQ Foundation
+                    url: https://openbq.org
+                  - title: Koyfin Macro Terminal
+                    url: https://app.koyfin.com
+                  - title: TradingView Multi-Asset Charts
+                    url: https://www.tradingview.com/chart/
+                  - title: Finviz Market Heatmap
+                    url: https://finviz.com/map.ashx
+                  - title: FRED Macro Data
+                    url: https://fred.stlouisfed.org
+              - title: Heavy OSINT & Threat Platforms (Live Hosted)
+                links:
+                  - title: World Monitor Live Dashboard
+                    url: https://www.worldmonitor.app/dashboard
+                  - title: Shadowbroker Spatial Map
+                    url: https://shadowbroker.dev/map
+                  - title: IRONSIGHT Conflict OSINT
+                    url: https://ironsight.noblerworks.com
+                  - title: OpenCTI Live Threat Graph Demo
+                    url: https://demo.opencti.io
+                  - title: ChangeDetection.io (Cloud Watch)
+                    url: https://changedetection.io
+
+      - size: small
+        widgets:
+          - type: bookmarks
+            groups:
+              - title: Zero-Cost Cloud & AI Consoles
+                links:
+                  - title: Cloudflare Pages & DNS
+                    url: https://dash.cloudflare.com
+                  - title: Neon Serverless Postgres
+                    url: https://console.neon.tech
+                  - title: Tailscale Mesh VPN
+                    url: https://login.tailscale.com
+                  - title: Oracle Cloud Always Free
+                    url: https://cloud.oracle.com
+                  - title: Google AI Studio
+                    url: https://aistudio.google.com
+                  - title: OpenRouter (Multi-Model)
+                    url: https://openrouter.ai
+                  - title: Groq Fast Inference
+                    url: https://console.groq.com
+                  - title: Cerebras Inference
+                    url: https://cloud.cerebras.ai
+                  - title: Hugging Face Hub
+                    url: https://huggingface.co
+  - $include: radar-tabs/tab-01-dark-factories-vibe.yml
+  - $include: radar-tabs/tab-02-ai-native-os.yml
+  - $include: radar-tabs/tab-03-kernels-forges.yml
+  - $include: radar-tabs/tab-04-ai-erps-org-singularity.yml
+  - $include: radar-tabs/tab-05-design-webgpu-glass.yml
+  - $include: radar-tabs/tab-06-motion-rive-designmd.yml
+  - $include: radar-tabs/tab-07-frontier-ai-protocols.yml
+  - $include: radar-tabs/tab-08-agentic-fintech-defai.yml
+  - $include: radar-tabs/tab-09-sovereign-l0-l6.yml
+  - $include: radar-tabs/tab-10-mesh-energy-commerce.yml
+  - $include: radar-tabs/tab-11-desci-bio-robotics-worlds.yml
+  - $include: radar-tabs/tab-12-elite-discords-osint-hub.yml

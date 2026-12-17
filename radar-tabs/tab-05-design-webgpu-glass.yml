@@ -1,0 +1,100 @@
+- name: 05 Design, WebGPU & Glass
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: 0.001% Taste, FUI & Lineage Archives
+          groups:
+            - title: Editorial, Lineage & FUI / HUDs
+              links:
+                - title: Cosmos (Visual Taste & Lineage)
+                  url: https://www.cosmos.so/
+                - title: Recent / Godly (Editorial Web)
+                  url: https://godly.website/
+                - title: Httpster (Indie Studios & Foundries)
+                  url: https://httpster.net/
+                - title: SiteInspire (Minimal Systems)
+                  url: https://siteinspire.com/
+                - title: HUDS+GUIS (FUI & Telemetry Control)
+                  url: https://www.hudsandguis.com/
+                - title: Game UI Database (Split-Second HUDs)
+                  url: https://www.gameuidatabase.com/
+                - title: WebGPU Showcase (Live Builds)
+                  url: https://webgpu.com/showcase/
+                - title: Design Spells (Micro-Interactions)
+                  url: https://www.designspells.com/
+                - title: The FWA (Experimental WebGL/GPU)
+                  url: https://thefwa.com/
+                - title: Refs.Gallery (Visual Restraint)
+                  url: https://refs.gallery/
+            - title: Typography, Flows & Hardware UI
+              links:
+                - title: Refero & Page Flows
+                  url: https://refero.design/
+                - title: Typewolf & Fonts In Use
+                  url: https://www.typewolf.com/
+                - title: Brand New (Identity Teardowns)
+                  url: https://www.underconsideration.com/brandnew/
+                - title: Teenage Engineering (Hardware Restraint)
+                  url: https://teenage.engineering/
+            - title: One-Click Design OSINT Dorks
+              links:
+                - title: WebGPU / TSL / WGSL Shader Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22WebGPURenderer%22+OR+%22three%2Ftsl%22+OR+%22WGSL%22)+(%22three%22+OR+%22shader%22)+after%3A2026-01-01
+                - title: Optical Liquid Glass & Refraction Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22liquid-glass%22+OR+%22fluted+glass%22+OR+%22chromatic+aberration%22)+(%22webgl%22+OR+%22svg%22+OR+%22react%22)+after%3A2025-10-01
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- WebGPU, TSL, WGSL & Optical Liquid Glass'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v05" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: WebGPU & Liquid Glass Repos
+          groups:
+            - title: WebGPU / TSL / Optimization
+              links:
+                - title: Paper Shaders (Fluted / Liquid Metal)
+                  url: https://github.com/paper-design/shaders
+                - title: Three.js & WebGPU Optimization Bible
+                  url: https://github.com/zakky8/web-optimization
+                - title: Basement Studio shader-lab
+                  url: https://github.com/basementstudio/shader-lab
+                - title: Takram three-geospatial (WebGPU)
+                  url: https://github.com/takram-design-engineering/three-geospatial
+                - title: OGL (29KB Zero-Dep WebGL)
+                  url: https://github.com/oframe/ogl
+                - title: cables.gl (Node Shader Studio)
+                  url: https://cables.gl/
+                - title: p5.js 2.2 (p5.strands WebGPU)
+                  url: https://p5js.org/
+                - title: MaxJS (WebGPU Shader Lab)
+                  url: https://github.com/cl0nazepamm/maxjs/releases
+                - title: Codrops WebGPU & False Earth
+                  url: https://tympanus.net/codrops/
+            - title: Optical Liquid Glass Stack
+              links:
+                - title: Liquid Glass Design Resources Hub
+                  url: https://liquidglassdesign.com/resources
+                - title: ybouane/liquidglass (WebGL)
+                  url: https://github.com/ybouane/liquidglass
+                - title: tomacco/amazing-glass (Web Comp)
+                  url: https://github.com/tomacco/amazing-glass
+                - title: dazecoop/liquid-glass (WebGL Lens)
+                  url: https://github.com/dazecoop/liquid-glass
+                - title: nikdelvin/liquid-glass (CSS+SVG)
+                  url: https://github.com/nikdelvin/liquid-glass
+                - title: sudarshanmg/liquid-glass (Hyprland)
+                  url: https://github.com/sudarshanmg/liquid-glass

@@ -1,0 +1,78 @@
+- name: 06 Motion, Rive & DESIGN.md
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: Code Motion & Executable Taste
+          groups:
+            - title: State Machines & GPU Motion Engines
+              links:
+                - title: Rive (State-Machine Vector Motion)
+                  url: https://rive.app/
+                - title: Cadra (WebGPU + MCP Animation)
+                  url: https://github.com/YASSERRMD/Cadra
+                - title: Ultrafast (Metal/Vulkan GPU Video)
+                  url: https://github.com/ultrafastmov/ultrafast
+                - title: HyperFrames (Code-Driven Video)
+                  url: https://github.com/heygen-com/hyperframes
+                - title: EffectCraft (Rust + CLI + MCP Archive)
+                  url: https://gist.github.com/arenagroove/47e94731ec7391f6705a8e18a7ba4e47
+                - title: Vork (Shader VFX Engine)
+                  url: https://github.com/voyager-so/vork
+                - title: OpenFilm (Agent Motion Pipeline)
+                  url: https://github.com/openfilm/openfilm
+                - title: OpenMotion (Agent Motion Studio)
+                  url: https://github.com/nexu-io/openmotion
+                - title: UI Perspective Shots (Stageshow)
+                  url: https://github.com/pritamux/ui-perspective-shots
+                - title: Motionographer (Broadcast/Film Timing)
+                  url: https://motionographer.com/
+            - title: Executable DESIGN.md & Agent Skills
+              links:
+                - title: iart Motion Skills (56 Code Skills)
+                  url: https://github.com/iart-ai/motion-skills
+                - title: Agentic Awesome Skills (3,400+ Catalog)
+                  url: https://github.com/sickn33/agentic-awesome-skills
+                - title: Emil Kowalski Design Eng Skill
+                  url: https://github.com/nexu-io/open-design
+                - title: Design Field Manual (HIG/M3E)
+                  url: https://github.com/MartinMontero/wecanjustbuildthings.dev
+                - title: Awesome Creative Dev Tools
+                  url: https://github.com/arenagroove/awesome-creative-dev-tools
+            - title: Elite Studios to Deconstruct
+              links:
+                - title: basement.studio (Geist / WebGL)
+                  url: https://basement.studio/
+                - title: Lusion (GLSL Fluid Physics)
+                  url: https://lusion.co/
+                - title: pmndrs (R3F / drei Ecosystem)
+                  url: https://github.com/pmndrs
+                - title: Takram Design Engineering
+                  url: https://www.takram.com/
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- Code Motion, MCP Video, Rive & Executable DESIGN.md'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v06" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: One-Click Motion OSINT Dorks
+          groups:
+            - title: Live Google Dorks
+              links:
+                - title: DESIGN.md & Agent UI Skills Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22DESIGN.md%22+OR+%22emil-design-eng%22+OR+%22motion-skills%22)+after%3A2025-10-01
+                - title: Rust/MCP/Vulkan Motion Engines Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22motion-graphics%22+OR+%22procedural+animation%22)+(%22mcp%22+OR+%22vulkan%22+OR+%22metal%22)+after%3A2026-01-01

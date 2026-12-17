@@ -1,0 +1,63 @@
+- name: 10 Mesh, Energy & Trade
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: Offline Mesh, Power & Commerce
+          groups:
+            - title: Offline P2P & Mesh Comms
+              links:
+                - title: Awesome Resilient Comms (Master Index)
+                  url: https://github.com/gdamdam/awesome-resilient-communication
+                - title: BitChat Mesh (BLE AODV Offline)
+                  url: https://github.com/rahulsahu2/Bitchat
+                - title: Reticulum (LoRa / Off-Grid Stack)
+                  url: https://github.com/markqvist/Reticulum
+                - title: Keet / Holepunch (Serverless P2P)
+                  url: https://keet.io/
+            - title: Sovereign Energy, Grids & DePIN
+              links:
+                - title: LF Energy (OpenGrid / SEAPATH / PowSyBl)
+                  url: https://lfenergy.org/
+                - title: Arkreen EnergyFi (eCandle / Solar)
+                  url: https://www.arkreen.com/
+                - title: Solar DePIN (Off-Grid GPU Clusters)
+                  url: https://github.com/SolarDePinHub/Solar-DePin
+                - title: DePIN Hub (Physical Networks Index)
+                  url: https://depinhub.io/
+            - title: Open Commerce, Logistics & Trade
+              links:
+                - title: Beckn-ONIX (Open Commerce/Logistics)
+                  url: https://github.com/beckn/beckn-onix
+                - title: SupplyGraph AI (Trade & Customs)
+                  url: https://github.com/SupplyGraphAI/supplygraph-ai
+                - title: iLEAP (Logistics Emissions Protocol)
+                  url: https://smartfreightcentre.org/
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- Offline Mesh, OpenGrid, Solar DePIN & Beckn'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v10" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: rss
+          title: 'Live Releases -- Reticulum & Beckn'
+          limit: 10
+          collapse-after: 6
+          cache: 2h
+          feeds:
+            - url: https://github.com/markqvist/Reticulum/releases.atom
+              title: Reticulum Releases
+            - url: https://github.com/beckn/beckn-onix/releases.atom
+              title: Beckn-ONIX Releases

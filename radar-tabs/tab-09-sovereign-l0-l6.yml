@@ -1,0 +1,80 @@
+- name: 09 Sovereign L0-L6 & Proof
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: 0.001% Substrate & Exhaust
+          groups:
+            - title: L5-L6 Capital, ARPA & Jurisdictions
+              links:
+                - title: SEC EDGAR Form D (Stealth Deep-Tech)
+                  url: https://efts.sec.gov/LATEST/search-index?q=%22thermodynamic%22+OR+%22microreactor%22+OR+%22formal+verification%22&forms=D
+                - title: ARIA UK Funding & Programmes
+                  url: https://www.aria.org.uk/funding-opportunities
+                - title: Convergent Research (15 FROs)
+                  url: https://convergentresearch.org/
+                - title: Astera Institute (1cFE / ProtoStar)
+                  url: https://astera.org/
+                - title: Sovereignty Atlas (Jurisdiction Audits)
+                  url: https://sovereigntyatlas.com/
+                - title: Infinita City / Prospera
+                  url: https://infinita.co/city
+            - title: L2-L3 Hardware Root-of-Trust & Lean 4
+              links:
+                - title: Flashbots TEE Collective (Proof of Cloud)
+                  url: https://collective.flashbots.net/c/tee/41
+                - title: ERC-733 Verifiable TEE Coprocessors
+                  url: https://draft.erc733.org
+                - title: Lean 4 & Mathlib (Lean FRO)
+                  url: https://github.com/leanprover/lean4
+                - title: Aeneas (Rust-to-Lean Verification)
+                  url: https://github.com/AeneasVerif/aeneas
+            - title: One-Click OSINT Dorks
+              links:
+                - title: Lean 4 / Rust-to-Lean Provers Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22lean4%22+OR+%22aeneas%22+OR+%22verus%22)+(%22prover%22+OR+%22verified%22)+after%3A2026-01-01
+                - title: Proof of Cloud / TEE / ZK Dork
+                  url: https://www.google.com/search?q=site%3Agithub.com+(%22Proof+of+Cloud%22+OR+%22ERC-733%22+OR+%22DStack%22+OR+%22ROFL%22)+after%3A2026-01-01
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Live Flow -- Formal Proof (Lean 4 / Verus) & Verifiable TEEs'
+          cache: 30m
+          url: https://adebioponazeez.github.io/sovereign-os/data/radar_12.json
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="10">
+            {{ range .JSON.Array "v09" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "repo" }}</a>
+                <p class="size-h6 color-subdue text-truncate-2-lines">{{ .String "desc" }}</p>
+                <div class="size-h6 color-base">Stars: {{ .Int "stars" }} | {{ .String "lang" }} | Pushed {{ .String "pushed" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+        - type: custom-api
+          title: 'Live Flow -- Hugging Face Frontier Prover Models'
+          cache: 1h
+          url: https://huggingface.co/api/models?search=prover&sort=downloads&direction=-1&limit=10
+          template: |
+            <ul class="list list-gap-10 collapsible-container" data-collapse-after="6">
+            {{ range .JSON.Array "" }}
+              <li>
+                <a class="size-h4 color-highlight block text-truncate" href="https://huggingface.co/{{ .String "id" }}" target="_blank" rel="noreferrer">{{ .String "id" }}</a>
+                <div class="size-h6 color-subdue">Downloads: {{ .Int "downloads" }} | Likes: {{ .Int "likes" }}</div>
+              </li>
+            {{ end }}
+            </ul>
+    - size: small
+      widgets:
+        - type: rss
+          title: 'Live arXiv -- Crypto, Logic & Silicon'
+          limit: 12
+          collapse-after: 6
+          cache: 2h
+          feeds:
+            - url: https://rss.arxiv.org/rss/cs.CR
+              title: arXiv cs.CR
+            - url: https://rss.arxiv.org/rss/cs.LO
+              title: arXiv cs.LO
+            - url: https://rss.arxiv.org/rss/cs.AR
+              title: arXiv cs.AR
