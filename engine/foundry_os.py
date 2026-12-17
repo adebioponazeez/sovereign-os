@@ -53,6 +53,66 @@ def _call_openai_compat(url, api_key, model, system_prompt, user_text, json_mode
 
 
 # OPTION 10 (DEC 2026): COMPLEXITY-ROUTED ZERO-COST MODEL MESH
+def _extract_interaction_text(res):
+    if isinstance(res.get("output_text"), str) and res["output_text"].strip():
+        return res["output_text"].strip()
+    for arr_key in ("outputs", "steps"):
+        items = res.get(arr_key)
+        if isinstance(items, list):
+            parts = []
+            for item in reversed(items):
+                if isinstance(item, dict):
+                    if isinstance(item.get("text"), str) and item["text"].strip():
+                        parts.append(item["text"].strip())
+                    elif isinstance(item.get("content"), list):
+                        for c in item["content"]:
+                            if isinstance(c, dict) and c.get("type") == "text" and c.get("text"):
+                                parts.append(c["text"].strip())
+                    if parts:
+                        return "\n".join(parts)
+    return None
+
+
+def _call_gemini_free(api_key, model_list, system_prompt, user_text, json_mode=False):
+    for m in model_list:
+        # Primary: Dec 2026 Interactions API (/v1beta/interactions)
+        try:
+            payload = {
+                "model": m,
+                "system_instruction": system_prompt,
+                "input": user_text[:9000],
+                "store": False
+            }
+            if json_mode:
+                payload["response_format"] = {"type": "text", "mime_type": "application/json"}
+            res = fetch_json(
+                "https://generativelanguage.googleapis.com/v1beta/interactions",
+                headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
+                data=json.dumps(payload).encode("utf-8")
+            )
+            txt = _extract_interaction_text(res)
+            if txt:
+                return txt, f"gemini-interactions:{m}"
+        except Exception:
+            pass
+
+        # Fallback: Legacy generateContent endpoint
+        try:
+            gen_cfg = {"temperature": 0.2}
+            if json_mode:
+                gen_cfg["responseMimeType"] = "application/json"
+            body = json.dumps({
+                "system_instruction": {"parts": [{"text": system_prompt}]},
+                "contents": [{"parts": [{"text": user_text[:9000]}]}],
+                "generationConfig": gen_cfg
+            }).encode("utf-8")
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+            res = fetch_json(url, headers={"x-goog-api-key": api_key, "Content-Type": "application/json"}, data=body)
+            return res["candidates"][0]["content"]["parts"][0]["text"], f"gemini-legacy:{m}"
+        except Exception:
+            continue
+    return None, None
+
 def route_llm(tier, system_prompt, user_text, json_mode=False):
     gem_key  = os.environ.get("GEMINI_API_KEY", "").strip()
     gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
@@ -60,24 +120,12 @@ def route_llm(tier, system_prompt, user_text, json_mode=False):
     or_key   = os.environ.get("OPENROUTER_API_KEY", "").strip()
     hf_token = os.environ.get("HF_TOKEN", "").strip()
 
-    # 1. Google AI Studio Free Tier (Dec 2026: gemini-4-hydrogen -> gemini-3.8-flash / gemini-3.5-flash-lite)
+    # 1. Google AI Studio Free Project (Interactions API -> gemini-4-hydrogen / 3.8-flash / 3.5-flash-lite)
     if gem_key:
-        models = ["gemini-4-hydrogen", "gemini-3.8-flash"] if tier == "T3_FRONTIER" else ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
-        for m in models:
-            try:
-                gen_cfg = {"temperature": 0.2}
-                if json_mode:
-                    gen_cfg["responseMimeType"] = "application/json"
-                body = json.dumps({
-                    "system_instruction": {"parts": [{"text": system_prompt}]},
-                    "contents": [{"parts": [{"text": user_text[:9000]}]}],
-                    "generationConfig": gen_cfg
-                }).encode("utf-8")
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
-                res = fetch_json(url, headers={"x-goog-api-key": gem_key, "Content-Type": "application/json"}, data=body)
-                return res["candidates"][0]["content"]["parts"][0]["text"], f"gemini:{m}"
-            except Exception:
-                continue
+        models = ["gemini-4-hydrogen", "gemini-3.8-flash"] if tier == "T3_FRONTIER" else ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-4-hydrogen"]
+        txt, route = _call_gemini_free(gem_key, models, system_prompt, user_text, json_mode)
+        if txt:
+            return txt, route
 
     # 2. GitHub Models Free Inference (ZERO extra API key needed inside GitHub Actions via models:read)
     if gh_token:
