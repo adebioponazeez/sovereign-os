@@ -30,7 +30,16 @@
     "cs2-altere-tyloo-2026-12-18": 65.5,
     "cs2-lc-biga-2026-12-18": 32.5,
     "dota2-ic-pckcp-2026-12-18-game2": 100.0,
-    "russia-x-ukraine-ceasefire-by-december-31-2026": 10.4
+    "russia-x-ukraine-ceasefire-by-december-31-2026": 10.4,
+    "cfb-uconn-flatl-2026-12-18-total-67pt5": 0.1,
+    "sea-lec-int-2026-12-18-total-2pt5": 92.5,
+    "cs2-mgc-fnc-2026-12-18": 49.5,
+    "cfb-cin-ala-2026-12-18-total-54pt5": 28.5,
+    "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504": 0.4,
+    "cfb-cin-ala-2026-12-18-spread-home-13pt5": 53.5,
+    "bun-bay-wer-2026-12-18-bay": 91.5,
+    "nhl-chi-ott-2026-12-18": 57.5,
+    "cfb-cin-ala-2026-12-18": 13.5
   },
   "rules": [
     "2026-25535",
@@ -43,7 +52,7 @@
     "2026-25027"
   ],
   "markets": {
-    "BTC": 44968,
-    "GOLD": 3616.14
+    "BTC": 45601,
+    "GOLD": 3632.04
   }
 }
