@@ -9,24 +9,28 @@
   "pm": {
     "nfl-sf-lac-2026-12-18-total-50pt5": 80.5,
     "will-katie-britt-win-the-2028-republican-presidential-nomination": 0.2,
-    "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506": 81.5,
+    "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506": 82.5,
     "will-avengers-doomsday-be-the-top-grossing-movie-of-2026": 1.2,
     "nba-por-ind-2026-12-17": 99.5,
     "cs2-hero-bbl1-2026-12-17": 100.0,
     "trump-out-as-president-before-2027": 0.4,
     "will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026": 99.0,
     "nba-dal-phi-2026-12-17": 1.9,
-    "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507": 0.9,
+    "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507": 1.1,
     "nfl-sf-lac-2026-12-18-spread-away-10pt5": 83.0,
     "nfl-sf-lac-2026-12-18": 97.4,
     "nba-atl-den-2026-12-17": 28.5,
     "nfl-sf-lac-2026-12-18-spread-away-9pt5": 85.5,
     "atp-milic-cui-2026-12-17": 57.5,
     "will-the-us-invade-cuba-in-2026": 3.5,
-    "will-kamala-harris-win-the-2028-democratic-presidential-nomination-641": 5.0,
+    "will-kamala-harris-win-the-2028-democratic-presidential-nomination-641": 4.8,
     "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505": 16.5,
     "will-john-mcentee-win-the-2028-us-presidential-election": 0.4,
-    "will-mistral-have-the-best-ai-model-at-the-end-of-december-2026": 0.1
+    "will-mistral-have-the-best-ai-model-at-the-end-of-december-2026": 0.1,
+    "cs2-altere-tyloo-2026-12-18": 65.5,
+    "cs2-lc-biga-2026-12-18": 32.5,
+    "dota2-ic-pckcp-2026-12-18-game2": 100.0,
+    "russia-x-ukraine-ceasefire-by-december-31-2026": 10.4
   },
   "rules": [
     "2026-25535",
@@ -39,7 +43,7 @@
     "2026-25027"
   ],
   "markets": {
-    "BTC": 44723,
-    "GOLD": 3645.02
+    "BTC": 44968,
+    "GOLD": 3616.14
   }
 }
