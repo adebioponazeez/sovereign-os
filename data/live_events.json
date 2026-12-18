@@ -1,7 +1,25 @@
 {
-  "updated_utc": "2026-12-18 20:15 UTC",
-  "shock_count": 0,
+  "updated_utc": "2026-12-18 23:47 UTC",
+  "shock_count": 3,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-18 23:47 UTC",
+      "title": "Cincinnati vs. Alabama -> 0.1% (-13.4%)",
+      "url": "https://polymarket.com/event/cfb-cin-ala-2026-12-18"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-18 23:47 UTC",
+      "title": "Cincinnati vs. Alabama: O/U 54.5 -> 100.0% (+71.5%)",
+      "url": "https://polymarket.com/event/cfb-cin-ala-2026-12-18-total-54pt5"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-18 23:47 UTC",
+      "title": "Spread: Alabama (-13.5) -> 0.1% (-53.4%)",
+      "url": "https://polymarket.com/event/cfb-cin-ala-2026-12-18-spread-home-13pt5"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-18 02:32 UTC",
