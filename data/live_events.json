@@ -1,7 +1,43 @@
 {
-  "updated_utc": "2026-12-19 03:06 UTC",
-  "shock_count": 2,
+  "updated_utc": "2026-12-19 09:29 UTC",
+  "shock_count": 6,
   "events": [
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-19 09:29 UTC",
+      "title": "[Commerce Department] Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-19 09:29 UTC",
+      "title": "[Commerce Department] Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Comp",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-19 09:29 UTC",
+      "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 5",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25944/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-greater-than-or"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-19 09:29 UTC",
+      "title": "[Commerce Department] Export Administration Regulations: Combined Space Reform (CSR)",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-19 09:29 UTC",
+      "title": "[Commerce Department] Pacific Island Fisheries; 2026-2028 Annual Catch Limits and Accountability Measures for Deepwater Shrimp and P",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25895/pacific-island-fisheries-2026-2028-annual-catch-limits-and-accountability-measures-for-deepwater"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-19 09:29 UTC",
+      "title": "Russia x Ukraine ceasefire by December 31, 2026? -> 5.7% (-4.7%)",
+      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by-december-31-2026"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-19 03:06 UTC",

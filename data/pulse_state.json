@@ -30,7 +30,7 @@
     "cs2-altere-tyloo-2026-12-18": 65.5,
     "cs2-lc-biga-2026-12-18": 32.5,
     "dota2-ic-pckcp-2026-12-18-game2": 100.0,
-    "russia-x-ukraine-ceasefire-by-december-31-2026": 10.4,
+    "russia-x-ukraine-ceasefire-by-december-31-2026": 5.7,
     "cfb-uconn-flatl-2026-12-18-total-67pt5": 0.1,
     "sea-lec-int-2026-12-18-total-2pt5": 92.5,
     "cs2-mgc-fnc-2026-12-18": 49.5,
@@ -52,7 +52,13 @@
     "nba-uta-bos-2026-12-18": 0.1,
     "nba-phx-mil-2026-12-18": 99.6,
     "mls-vwh-ner-2026-12-18-team-to-advance": 76.5,
-    "nba-orl-bkn-2026-12-18": 96.5
+    "nba-orl-bkn-2026-12-18": 96.5,
+    "mark-ruffalo-as-hulk": 100.0,
+    "will-stephen-miller-win-the-2028-us-presidential-election": 0.1,
+    "robert-downey-jrpt-as-iron-man": 100.0,
+    "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249": 0.2,
+    "will-loki-die-in-avengers-doomsday-20260701214259193": 100.0,
+    "will-russia-announce-a-new-forced-mobilization-by-december-31-2026": 22.3
   },
   "rules": [
     "2026-25535",
@@ -62,10 +68,15 @@
     "2026-25192",
     "2026-25098",
     "2026-25040",
-    "2026-25027"
+    "2026-25027",
+    "2026-25963",
+    "2026-25959",
+    "2026-25944",
+    "2026-25903",
+    "2026-25895"
   ],
   "markets": {
-    "BTC": 46665,
-    "GOLD": 3632.83
+    "BTC": 46980,
+    "GOLD": 3634.04
   }
 }
