@@ -1,7 +1,19 @@
 {
-  "updated_utc": "2026-12-19 19:12 UTC",
-  "shock_count": 0,
+  "updated_utc": "2026-12-19 22:24 UTC",
+  "shock_count": 2,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-19 22:24 UTC",
+      "title": "Iowa vs. Tennessee -> 100.0% (+25.5%)",
+      "url": "https://polymarket.com/event/cfb-iowa-tenn-2026-12-19"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-19 22:24 UTC",
+      "title": "Iowa vs. Tennessee: O/U 38.5 -> 100.0% (+36.5%)",
+      "url": "https://polymarket.com/event/cfb-iowa-tenn-2026-12-19-total-38pt5"
+    },
     {
       "type": "TRADE_POLICY",
       "time": "2026-12-19 09:29 UTC",
