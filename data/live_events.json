@@ -1,7 +1,19 @@
 {
-  "updated_utc": "2026-12-18 23:47 UTC",
-  "shock_count": 3,
+  "updated_utc": "2026-12-19 03:06 UTC",
+  "shock_count": 2,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-19 03:06 UTC",
+      "title": "Warriors vs. Raptors -> 0.1% (-59.4%)",
+      "url": "https://polymarket.com/event/nba-gsw-tor-2026-12-18"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-19 03:06 UTC",
+      "title": "Indiana vs. BYU -> 15.5% (-32.0%)",
+      "url": "https://polymarket.com/event/cfb-ind-byu-2026-12-18"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-18 23:47 UTC",
