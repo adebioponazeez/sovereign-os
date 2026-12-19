@@ -63,7 +63,17 @@
     "cs2-b8-hotu-2026-12-19-game2": 100.0,
     "will-the-us-invade-iran-before-2027": 0.9,
     "epl-mac-hul-2026-12-19-mac": 81.5,
-    "epl-mac-hul-2026-12-19-hul": 6.5
+    "epl-mac-hul-2026-12-19-hul": 6.5,
+    "epl-liv-tot-2026-12-19-liv": 84.5,
+    "cfb-iowa-tenn-2026-12-19": 74.5,
+    "cs2-b8-wbt-2026-12-19": 65.5,
+    "cfb-iowa-tenn-2026-12-19-total-38pt5": 63.5,
+    "nfl-chi-buf-2026-12-20": 37.5,
+    "bun-lei-dor-2026-12-19-lei": 99.5,
+    "epl-liv-tot-2026-12-19-total-2pt5": 100.0,
+    "will-newcastle-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428763": 0.2,
+    "sea-mil-com-2026-12-19-total-2pt5": 0.1,
+    "sea-mil-com-2026-12-19-mil": 0.1
   },
   "rules": [
     "2026-25535",
@@ -81,7 +91,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 47287,
-    "GOLD": 3636.27
+    "BTC": 46853,
+    "GOLD": 3633.77
   }
 }
