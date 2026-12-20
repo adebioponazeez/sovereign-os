@@ -58,10 +58,10 @@
     "robert-downey-jrpt-as-iron-man": 100.0,
     "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249": 0.2,
     "will-loki-die-in-avengers-doomsday-20260701214259193": 100.0,
-    "will-russia-announce-a-new-forced-mobilization-by-december-31-2026": 20.2,
+    "will-russia-announce-a-new-forced-mobilization-by-december-31-2026": 17.2,
     "cs2-b8-hotu-2026-12-19": 89.5,
     "cs2-b8-hotu-2026-12-19-game2": 100.0,
-    "will-the-us-invade-iran-before-2027": 0.9,
+    "will-the-us-invade-iran-before-2027": 1.1,
     "epl-mac-hul-2026-12-19-mac": 81.5,
     "epl-mac-hul-2026-12-19-hul": 6.5,
     "epl-liv-tot-2026-12-19-liv": 84.5,
@@ -89,7 +89,11 @@
     "will-pete-hegseth-win-the-2028-us-presidential-election": 0.1,
     "atp-moriya-sharipo-2026-12-19": 0.1,
     "nfl-cin-car-2026-12-20-spread-away-3pt5": 47.5,
-    "will-pete-hegseth-leave-the-trump-administration-before-2027": 4.8
+    "will-pete-hegseth-leave-the-trump-administration-before-2027": 4.5,
+    "sea-fio-bol-2026-12-20-fio": 14.5,
+    "sea-fio-bol-2026-12-20-total-2pt5": 62.5,
+    "dota2-ic-yes-2026-12-20-game2": 100.0,
+    "atp-gulin-tabacco-2026-12-20": 0.1
   },
   "rules": [
     "2026-25535",
@@ -107,7 +111,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 46575,
-    "GOLD": 3629.1
+    "BTC": 46497,
+    "GOLD": 3628.3
   }
 }
