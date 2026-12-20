@@ -95,13 +95,21 @@
     "dota2-ic-yes-2026-12-20-game2": 100.0,
     "atp-gulin-tabacco-2026-12-20": 0.1,
     "cs2-ice-b8-2026-12-20": 0.1,
-    "nfl-mia-gb-2026-12-20-total-44pt5": 51.5,
+    "nfl-mia-gb-2026-12-20-total-44pt5": 0.1,
     "epl-ars-mun-2026-12-20-ars": 82.5,
     "epl-ars-mun-2026-12-20-mun": 4.5,
     "epl-ars-mun-2026-12-20-total-2pt5": 100.0,
-    "nfl-bal-pit-2026-12-20": 42.5,
+    "nfl-bal-pit-2026-12-20": 34.5,
     "dota2-cok-lynx-2026-12-16": 0.1,
-    "wta-alexand-garland-2026-12-20": 100.0
+    "wta-alexand-garland-2026-12-20": 100.0,
+    "nfl-cin-car-2026-12-20": 0.1,
+    "sea-ata-nap-2026-12-20-nap": 63.5,
+    "nfl-cle-nyg-2026-12-20": 1.5,
+    "nba-was-bkn-2026-12-20": 70.5,
+    "nfl-atl-was-2026-12-20": 6.7,
+    "sea-ata-nap-2026-12-20-total-3pt5": 85.5,
+    "nfl-mia-gb-2026-12-20": 0.1,
+    "lal-dep-rea-2026-12-20-rea": 87.5
   },
   "rules": [
     "2026-25535",
@@ -119,7 +127,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 46772,
-    "GOLD": 3629.47
+    "BTC": 46638,
+    "GOLD": 3631.17
   }
 }

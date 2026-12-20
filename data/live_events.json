@@ -1,7 +1,19 @@
 {
-  "updated_utc": "2026-12-20 17:36 UTC",
-  "shock_count": 1,
+  "updated_utc": "2026-12-20 20:55 UTC",
+  "shock_count": 2,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-20 20:55 UTC",
+      "title": "Dolphins vs. Packers: O/U 44.5 -> 0.1% (-51.4%)",
+      "url": "https://polymarket.com/event/nfl-mia-gb-2026-12-20-total-44pt5"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-20 20:55 UTC",
+      "title": "Ravens vs. Steelers -> 34.5% (-8.0%)",
+      "url": "https://polymarket.com/event/nfl-bal-pit-2026-12-20"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-20 17:36 UTC",
@@ -139,18 +151,6 @@
       "time": "2026-12-17 23:16 UTC",
       "title": "[Commerce Department] Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quo",
       "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25218/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-17 23:16 UTC",
-      "title": "[Commerce Department] Fisheries of the Northeastern United States; Omnibus Management Flexibility Amendment to New England Fishery M",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25192/fisheries-of-the-northeastern-united-states-omnibus-management-flexibility-amendment-to-new-england"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-17 23:16 UTC",
-      "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Western Regulatory Are",
-      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25098/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-western"
     }
   ]
 }
