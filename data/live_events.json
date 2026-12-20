@@ -1,7 +1,13 @@
 {
-  "updated_utc": "2026-12-20 12:58 UTC",
-  "shock_count": 0,
+  "updated_utc": "2026-12-20 17:36 UTC",
+  "shock_count": 1,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-20 17:36 UTC",
+      "title": "Spread: Bengals (-3.5) -> 51.5% (+4.0%)",
+      "url": "https://polymarket.com/event/nfl-cin-car-2026-12-20-spread-away-3pt5"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-20 06:46 UTC",
@@ -145,12 +151,6 @@
       "time": "2026-12-17 23:16 UTC",
       "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Reallocation of Pacific Cod in the Western Regulatory Are",
       "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25098/fisheries-of-the-exclusive-economic-zone-off-alaska-reallocation-of-pacific-cod-in-the-western"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-17 23:16 UTC",
-      "title": "[Commerce Department] Fisheries of the Caribbean, Gulf of America, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic",
-      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25040/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-grouper-fishery-of-the-south"
     }
   ]
 }

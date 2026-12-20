@@ -88,12 +88,20 @@
     "cs2-fly-bcg-2026-12-20": 52.5,
     "will-pete-hegseth-win-the-2028-us-presidential-election": 0.1,
     "atp-moriya-sharipo-2026-12-19": 0.1,
-    "nfl-cin-car-2026-12-20-spread-away-3pt5": 47.5,
-    "will-pete-hegseth-leave-the-trump-administration-before-2027": 4.5,
+    "nfl-cin-car-2026-12-20-spread-away-3pt5": 51.5,
+    "will-pete-hegseth-leave-the-trump-administration-before-2027": 4.2,
     "sea-fio-bol-2026-12-20-fio": 14.5,
     "sea-fio-bol-2026-12-20-total-2pt5": 62.5,
     "dota2-ic-yes-2026-12-20-game2": 100.0,
-    "atp-gulin-tabacco-2026-12-20": 0.1
+    "atp-gulin-tabacco-2026-12-20": 0.1,
+    "cs2-ice-b8-2026-12-20": 0.1,
+    "nfl-mia-gb-2026-12-20-total-44pt5": 51.5,
+    "epl-ars-mun-2026-12-20-ars": 82.5,
+    "epl-ars-mun-2026-12-20-mun": 4.5,
+    "epl-ars-mun-2026-12-20-total-2pt5": 100.0,
+    "nfl-bal-pit-2026-12-20": 42.5,
+    "dota2-cok-lynx-2026-12-16": 0.1,
+    "wta-alexand-garland-2026-12-20": 100.0
   },
   "rules": [
     "2026-25535",
@@ -111,7 +119,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 46497,
-    "GOLD": 3628.3
+    "BTC": 46772,
+    "GOLD": 3629.47
   }
 }
