@@ -1,7 +1,13 @@
 {
-  "updated_utc": "2026-12-20 01:14 UTC",
+  "updated_utc": "2026-12-20 06:46 UTC",
   "shock_count": 1,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-20 06:46 UTC",
+      "title": "Spread: Miami (FL) (-7.5) -> 0.1% (-46.4%)",
+      "url": "https://polymarket.com/event/cfb-txtech-mia-2026-12-19-spread-home-7pt5"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-20 01:14 UTC",
@@ -145,12 +151,6 @@
       "time": "2026-12-17 23:16 UTC",
       "title": "[Commerce Department] Fisheries of the Caribbean, Gulf of America, and South Atlantic; Snapper-Grouper Fishery of the South Atlantic",
       "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25040/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-grouper-fishery-of-the-south"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-17 23:16 UTC",
-      "title": "[Commerce Department] Revisions to Syria's Country Group Status Under the Export Administration Regulations",
-      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
     }
   ]
 }

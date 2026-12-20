@@ -58,7 +58,7 @@
     "robert-downey-jrpt-as-iron-man": 100.0,
     "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249": 0.2,
     "will-loki-die-in-avengers-doomsday-20260701214259193": 100.0,
-    "will-russia-announce-a-new-forced-mobilization-by-december-31-2026": 22.3,
+    "will-russia-announce-a-new-forced-mobilization-by-december-31-2026": 20.2,
     "cs2-b8-hotu-2026-12-19": 89.5,
     "cs2-b8-hotu-2026-12-19-game2": 100.0,
     "will-the-us-invade-iran-before-2027": 0.9,
@@ -81,9 +81,15 @@
     "lal-bar-rso-2026-12-19-rso": 0.1,
     "nba-por-cha-2026-12-19": 64.5,
     "nba-orl-atl-2026-12-19": 24.5,
-    "cfb-txtech-mia-2026-12-19-spread-home-7pt5": 46.5,
+    "cfb-txtech-mia-2026-12-19-spread-home-7pt5": 0.1,
     "nfl-chi-buf-2026-12-20-spread-home-3pt5": 49.5,
-    "nfl-sea-phi-2026-12-19-spread-away-10pt5": 0.1
+    "nfl-sea-phi-2026-12-19-spread-away-10pt5": 0.1,
+    "cfb-txtech-mia-2026-12-19": 0.1,
+    "cs2-fly-bcg-2026-12-20": 52.5,
+    "will-pete-hegseth-win-the-2028-us-presidential-election": 0.1,
+    "atp-moriya-sharipo-2026-12-19": 0.1,
+    "nfl-cin-car-2026-12-20-spread-away-3pt5": 47.5,
+    "will-pete-hegseth-leave-the-trump-administration-before-2027": 4.8
   },
   "rules": [
     "2026-25535",
@@ -101,7 +107,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 46971,
-    "GOLD": 3634.28
+    "BTC": 46575,
+    "GOLD": 3629.1
   }
 }
