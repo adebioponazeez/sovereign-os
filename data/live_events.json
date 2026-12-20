@@ -1,7 +1,13 @@
 {
-  "updated_utc": "2026-12-19 22:24 UTC",
-  "shock_count": 2,
+  "updated_utc": "2026-12-20 01:14 UTC",
+  "shock_count": 1,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-20 01:14 UTC",
+      "title": "Seahawks vs. Eagles -> 100.0% (+19.5%)",
+      "url": "https://polymarket.com/event/nfl-sea-phi-2026-12-19"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-19 22:24 UTC",
@@ -145,12 +151,6 @@
       "time": "2026-12-17 23:16 UTC",
       "title": "[Commerce Department] Revisions to Syria's Country Group Status Under the Export Administration Regulations",
       "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
-    },
-    {
-      "type": "SYSTEM",
-      "time": "Ready",
-      "title": "30-Min Trade & Event Pulse Armed",
-      "url": "https://github.com/adebioponazeez/sovereign-os/actions"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "fx": {
-    "NGN": 1390.37,
+    "NGN": 1390.52,
     "EUR": 0.94,
     "GBP": 0.78,
-    "JPY": 161.7,
+    "JPY": 161.71,
     "CNY": 6.71
   },
   "pm": {
@@ -74,11 +74,16 @@
     "will-newcastle-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428763": 0.2,
     "sea-mil-com-2026-12-19-total-2pt5": 0.1,
     "sea-mil-com-2026-12-19-mil": 0.1,
-    "nfl-sea-phi-2026-12-19": 80.5,
+    "nfl-sea-phi-2026-12-19": 100.0,
     "lal-bar-rso-2026-12-19-bar": 100.0,
-    "cfb-boise-tx-2026-12-19": 0.8,
+    "cfb-boise-tx-2026-12-19": 0.1,
     "nhl-utah-edm-2026-12-19": 8.5,
-    "lal-bar-rso-2026-12-19-rso": 0.1
+    "lal-bar-rso-2026-12-19-rso": 0.1,
+    "nba-por-cha-2026-12-19": 64.5,
+    "nba-orl-atl-2026-12-19": 24.5,
+    "cfb-txtech-mia-2026-12-19-spread-home-7pt5": 46.5,
+    "nfl-chi-buf-2026-12-20-spread-home-3pt5": 49.5,
+    "nfl-sea-phi-2026-12-19-spread-away-10pt5": 0.1
   },
   "rules": [
     "2026-25535",
@@ -96,7 +101,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 47133,
-    "GOLD": 3633.92
+    "BTC": 46971,
+    "GOLD": 3634.28
   }
 }
