@@ -58,7 +58,7 @@
     "robert-downey-jrpt-as-iron-man": 100.0,
     "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249": 0.2,
     "will-loki-die-in-avengers-doomsday-20260701214259193": 100.0,
-    "will-russia-announce-a-new-forced-mobilization-by-december-31-2026": 17.2,
+    "will-russia-announce-a-new-forced-mobilization-by-december-31-2026": 1.2,
     "cs2-b8-hotu-2026-12-19": 89.5,
     "cs2-b8-hotu-2026-12-19-game2": 100.0,
     "will-the-us-invade-iran-before-2027": 1.1,
@@ -89,7 +89,7 @@
     "will-pete-hegseth-win-the-2028-us-presidential-election": 0.1,
     "atp-moriya-sharipo-2026-12-19": 0.1,
     "nfl-cin-car-2026-12-20-spread-away-3pt5": 51.5,
-    "will-pete-hegseth-leave-the-trump-administration-before-2027": 4.2,
+    "will-pete-hegseth-leave-the-trump-administration-before-2027": 4.5,
     "sea-fio-bol-2026-12-20-fio": 14.5,
     "sea-fio-bol-2026-12-20-total-2pt5": 62.5,
     "dota2-ic-yes-2026-12-20-game2": 100.0,
@@ -109,7 +109,15 @@
     "nfl-atl-was-2026-12-20": 6.7,
     "sea-ata-nap-2026-12-20-total-3pt5": 85.5,
     "nfl-mia-gb-2026-12-20": 0.1,
-    "lal-dep-rea-2026-12-20-rea": 87.5
+    "lal-dep-rea-2026-12-20-rea": 87.5,
+    "nfl-dal-la-2026-12-20": 8.5,
+    "nfl-den-lv-2026-12-20": 29.5,
+    "nfl-det-min-2026-12-21-spread-home-3pt5": 50.5,
+    "nfl-nyj-ari-2026-12-20": 100.0,
+    "nba-uta-cle-2026-12-20": 22.5,
+    "nba-sac-mia-2026-12-20": 5.5,
+    "nhl-ana-edm-2026-12-20": 45.5,
+    "nfl-det-min-2026-12-21": 36.5
   },
   "rules": [
     "2026-25535",
@@ -127,7 +135,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 46638,
-    "GOLD": 3631.17
+    "BTC": 46413,
+    "GOLD": 3648.79
   }
 }

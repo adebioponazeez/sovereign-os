@@ -1,7 +1,13 @@
 {
-  "updated_utc": "2026-12-20 20:55 UTC",
-  "shock_count": 2,
+  "updated_utc": "2026-12-21 00:02 UTC",
+  "shock_count": 1,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-21 00:02 UTC",
+      "title": "Will Russia announce a new forced mobilization by December 31, 2026? -> 1.2% (-16.0%)",
+      "url": "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-by-december-31-2026"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-20 20:55 UTC",
@@ -145,12 +151,6 @@
       "time": "2026-12-17 23:16 UTC",
       "title": "[Energy Department] Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
       "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-17 23:16 UTC",
-      "title": "[Commerce Department] Atlantic Highly Migratory Species; Atlantic Bluefin Tuna Fisheries; General Category January Through March Quo",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25218/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-general-category-january-through"
     }
   ]
 }
