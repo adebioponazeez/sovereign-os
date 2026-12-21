@@ -1,7 +1,13 @@
 {
-  "updated_utc": "2026-12-21 05:59 UTC",
-  "shock_count": 0,
+  "updated_utc": "2026-12-21 14:29 UTC",
+  "shock_count": 1,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-21 14:29 UTC",
+      "title": "Will Satoshi move any Bitcoin by June 30, 2027? -> 17.0% (-4.0%)",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-june-30-2027"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-21 00:02 UTC",
@@ -145,12 +151,6 @@
       "time": "2026-12-17 23:16 UTC",
       "title": "[Commerce Department] Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
       "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-17 23:16 UTC",
-      "title": "[Energy Department] Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products"
     }
   ]
 }
