@@ -58,7 +58,7 @@
     "robert-downey-jrpt-as-iron-man": 100.0,
     "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249": 0.2,
     "will-loki-die-in-avengers-doomsday-20260701214259193": 100.0,
-    "will-russia-announce-a-new-forced-mobilization-by-december-31-2026": 3.1,
+    "will-russia-announce-a-new-forced-mobilization-by-december-31-2026": 2.5,
     "cs2-b8-hotu-2026-12-19": 89.5,
     "cs2-b8-hotu-2026-12-19-game2": 100.0,
     "will-the-us-invade-iran-before-2027": 1.1,
@@ -119,16 +119,21 @@
     "nhl-ana-edm-2026-12-20": 45.5,
     "nfl-det-min-2026-12-21": 36.5,
     "nba-ind-lac-2026-12-20": 100.0,
-    "will-satoshi-move-any-bitcoin-in-2026": 2.5,
+    "will-satoshi-move-any-bitcoin-in-2026": 2.1,
     "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026": 1.8,
     "teyonah-parris-as-monica-rambeau": 100.0,
     "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m": 0.8,
     "will-satoshi-move-any-bitcoin-by-june-30-2027": 17.0,
-    "nfl-ne-kc-2026-12-22-spread-home-10pt5": 49.5,
+    "nfl-ne-kc-2026-12-22-spread-home-10pt5": 50.5,
     "cs2-glt-navij1-2026-12-21": 59.5,
-    "epl-che-ast-2026-12-21-che": 47.5,
+    "epl-che-ast-2026-12-21-che": 0.1,
     "dota2-lynx-huliga-2026-12-21-game1": 0.1,
-    "dota2-modus-legend1-2026-12-21": 100.0
+    "dota2-modus-legend1-2026-12-21": 100.0,
+    "epl-che-ast-2026-12-21-total-2pt5": 0.1,
+    "epl-che-ast-2026-12-21-ast": 100.0,
+    "cfb-wmich-txst-2026-12-21": 0.1,
+    "nba-mil-sas-2026-12-21": 17.5,
+    "lal-bil-bet-2026-12-21-bil": 100.0
   },
   "rules": [
     "2026-25535",
@@ -146,7 +151,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 45049,
-    "GOLD": 3601.83
+    "BTC": 44975,
+    "GOLD": 3597.01
   }
 }
