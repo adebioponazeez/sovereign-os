@@ -1,9 +1,9 @@
 {
   "fx": {
-    "NGN": 1384.26,
-    "EUR": 0.94,
+    "NGN": 1387.06,
+    "EUR": 0.93,
     "GBP": 0.78,
-    "JPY": 161.65,
+    "JPY": 161.69,
     "CNY": 6.71
   },
   "pm": {
@@ -24,7 +24,7 @@
     "atp-milic-cui-2026-12-17": 57.5,
     "will-the-us-invade-cuba-in-2026": 3.5,
     "will-kamala-harris-win-the-2028-democratic-presidential-nomination-641": 4.8,
-    "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505": 16.5,
+    "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505": 14.5,
     "will-john-mcentee-win-the-2028-us-presidential-election": 0.4,
     "will-mistral-have-the-best-ai-model-at-the-end-of-december-2026": 0.1,
     "cs2-altere-tyloo-2026-12-18": 65.5,
@@ -119,7 +119,7 @@
     "nhl-ana-edm-2026-12-20": 45.5,
     "nfl-det-min-2026-12-21": 36.5,
     "nba-ind-lac-2026-12-20": 100.0,
-    "will-satoshi-move-any-bitcoin-in-2026": 2.1,
+    "will-satoshi-move-any-bitcoin-in-2026": 1.7,
     "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026": 1.8,
     "teyonah-parris-as-monica-rambeau": 100.0,
     "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m": 0.8,
@@ -140,7 +140,13 @@
     "nba-chi-mia-2026-12-21": 0.1,
     "nba-mem-nop-2026-12-21": 100.0,
     "nfl-ne-kc-2026-12-22-spread-home-9pt5": 44.5,
-    "boxing-jake-paul-vs-cedric-doumbe": 67.5
+    "boxing-jake-paul-vs-cedric-doumbe": 70.5,
+    "bknbl-new-bri-2026-12-22": 100.0,
+    "will-spider-man-die-in-avengers-doomsday-20260701214259199": 0.1,
+    "will-thinking-machines-lab-be-acquired-or-acquihired-before-2028": 15.5,
+    "cs2-nicetr-glt-2026-12-22-game1": 0.1,
+    "cricbbl-sys-mre-2026-12-22": 34.5,
+    "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026": 89.0
   },
   "rules": [
     "2026-25535",
@@ -158,7 +164,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 45584,
-    "GOLD": 3602.13
+    "BTC": 45406,
+    "GOLD": 3568.55
   }
 }
