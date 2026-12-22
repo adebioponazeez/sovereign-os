@@ -140,13 +140,18 @@
     "nba-chi-mia-2026-12-21": 0.1,
     "nba-mem-nop-2026-12-21": 100.0,
     "nfl-ne-kc-2026-12-22-spread-home-9pt5": 44.5,
-    "boxing-jake-paul-vs-cedric-doumbe": 70.5,
+    "boxing-jake-paul-vs-cedric-doumbe": 69.5,
     "bknbl-new-bri-2026-12-22": 100.0,
     "will-spider-man-die-in-avengers-doomsday-20260701214259199": 0.1,
-    "will-thinking-machines-lab-be-acquired-or-acquihired-before-2028": 15.5,
+    "will-thinking-machines-lab-be-acquired-or-acquihired-before-2028": 14.5,
     "cs2-nicetr-glt-2026-12-22-game1": 0.1,
     "cricbbl-sys-mre-2026-12-22": 34.5,
-    "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026": 89.0
+    "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026": 89.0,
+    "val-bbl1-ef-2026-12-22": 74.5,
+    "will-jd-vance-win-the-2028-republican-presidential-nomination": 29.1,
+    "elon-musk-of-tweets-december-15-december-22-2026-360-379": 0.1,
+    "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026": 21.0,
+    "will-openai-have-the-best-ai-model-at-the-end-of-december-2026": 72.8
   },
   "rules": [
     "2026-25535",
@@ -161,10 +166,18 @@
     "2026-25959",
     "2026-25944",
     "2026-25903",
-    "2026-25895"
+    "2026-25895",
+    "2026-26073",
+    "2026-26058",
+    "2026-26057",
+    "2026-26056",
+    "2026-26053",
+    "2026-26046",
+    "2026-26018",
+    "2026-26017"
   ],
   "markets": {
-    "BTC": 45406,
-    "GOLD": 3568.55
+    "BTC": 45051,
+    "GOLD": 3568.43
   }
 }

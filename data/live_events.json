@@ -1,7 +1,55 @@
 {
-  "updated_utc": "2026-12-22 10:35 UTC",
-  "shock_count": 0,
+  "updated_utc": "2026-12-22 17:47 UTC",
+  "shock_count": 8,
   "events": [
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-22 17:47 UTC",
+      "title": "[Commerce Department] DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; C",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-22 17:47 UTC",
+      "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Inseason Adjustment to the 2027 Bering Sea and Aleutian I",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26058/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-bering-sea-and"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-22 17:47 UTC",
+      "title": "[Commerce Department] Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Co",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26057/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-22 17:47 UTC",
+      "title": "[Commerce Department] Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Sea Ice Road a",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26056/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-sea"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-22 17:47 UTC",
+      "title": "[Commerce Department] Reef Fish Fishery in the Gulf of America; 2027 Recreational Private Angling Component Closure for Red Snapper ",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26053/reef-fish-fishery-in-the-gulf-of-america-2027-recreational-private-angling-component-closure-for-red"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-22 17:47 UTC",
+      "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Inseason Adjustment to the 2027 Gulf of Alaska Pollock an",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26046/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-gulf-of-alaska"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-22 17:47 UTC",
+      "title": "[Energy Department] Rescinding New Construction Requirements Related to Nondiscrimination in Federally Assisted Programs or Activi",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26018/rescinding-new-construction-requirements-related-to-nondiscrimination-in-federally-assisted-programs"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-22 17:47 UTC",
+      "title": "[Energy Department] Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-22 03:25 UTC",
@@ -103,54 +151,6 @@
       "time": "2026-12-19 09:29 UTC",
       "title": "[Commerce Department] Pacific Island Fisheries; 2026-2028 Annual Catch Limits and Accountability Measures for Deepwater Shrimp and P",
       "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25895/pacific-island-fisheries-2026-2028-annual-catch-limits-and-accountability-measures-for-deepwater"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-19 09:29 UTC",
-      "title": "Russia x Ukraine ceasefire by December 31, 2026? -> 5.7% (-4.7%)",
-      "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by-december-31-2026"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-19 03:06 UTC",
-      "title": "Warriors vs. Raptors -> 0.1% (-59.4%)",
-      "url": "https://polymarket.com/event/nba-gsw-tor-2026-12-18"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-19 03:06 UTC",
-      "title": "Indiana vs. BYU -> 15.5% (-32.0%)",
-      "url": "https://polymarket.com/event/cfb-ind-byu-2026-12-18"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-18 23:47 UTC",
-      "title": "Cincinnati vs. Alabama -> 0.1% (-13.4%)",
-      "url": "https://polymarket.com/event/cfb-cin-ala-2026-12-18"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-18 23:47 UTC",
-      "title": "Cincinnati vs. Alabama: O/U 54.5 -> 100.0% (+71.5%)",
-      "url": "https://polymarket.com/event/cfb-cin-ala-2026-12-18-total-54pt5"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-18 23:47 UTC",
-      "title": "Spread: Alabama (-13.5) -> 0.1% (-53.4%)",
-      "url": "https://polymarket.com/event/cfb-cin-ala-2026-12-18-spread-home-13pt5"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-18 02:32 UTC",
-      "title": "Trail Blazers vs. Pacers -> 99.5% (+46.0%)",
-      "url": "https://polymarket.com/event/nba-por-ind-2026-12-17"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-18 02:32 UTC",
-      "title": "Mavericks vs. 76ers -> 1.9% (-25.6%)",
-      "url": "https://polymarket.com/event/nba-dal-phi-2026-12-17"
     }
   ]
 }
