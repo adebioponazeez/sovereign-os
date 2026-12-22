@@ -1,7 +1,13 @@
 {
-  "updated_utc": "2026-12-22 17:47 UTC",
-  "shock_count": 8,
+  "updated_utc": "2026-12-22 22:38 UTC",
+  "shock_count": 1,
   "events": [
+    {
+      "type": "MARKET_SHOCK",
+      "time": "2026-12-22 22:38 UTC",
+      "title": "BTC moved to $48,460 (24h +7.64%)",
+      "url": "https://term.gloom.sh"
+    },
     {
       "type": "TRADE_POLICY",
       "time": "2026-12-22 17:47 UTC",
@@ -145,12 +151,6 @@
       "time": "2026-12-19 09:29 UTC",
       "title": "[Commerce Department] Export Administration Regulations: Combined Space Reform (CSR)",
       "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-19 09:29 UTC",
-      "title": "[Commerce Department] Pacific Island Fisheries; 2026-2028 Annual Catch Limits and Accountability Measures for Deepwater Shrimp and P",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25895/pacific-island-fisheries-2026-2028-annual-catch-limits-and-accountability-measures-for-deepwater"
     }
   ]
 }
