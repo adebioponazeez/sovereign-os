@@ -124,7 +124,7 @@
     "teyonah-parris-as-monica-rambeau": 100.0,
     "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m": 0.8,
     "will-satoshi-move-any-bitcoin-by-june-30-2027": 17.0,
-    "nfl-ne-kc-2026-12-22-spread-home-10pt5": 50.5,
+    "nfl-ne-kc-2026-12-22-spread-home-10pt5": 35.5,
     "cs2-glt-navij1-2026-12-21": 59.5,
     "epl-che-ast-2026-12-21-che": 0.1,
     "dota2-lynx-huliga-2026-12-21-game1": 0.1,
@@ -132,8 +132,15 @@
     "epl-che-ast-2026-12-21-total-2pt5": 0.1,
     "epl-che-ast-2026-12-21-ast": 100.0,
     "cfb-wmich-txst-2026-12-21": 0.1,
-    "nba-mil-sas-2026-12-21": 17.5,
-    "lal-bil-bet-2026-12-21-bil": 100.0
+    "nba-mil-sas-2026-12-21": 0.1,
+    "lal-bil-bet-2026-12-21-bil": 100.0,
+    "nfl-ne-kc-2026-12-22": 10.5,
+    "nba-phx-min-2026-12-21": 62.5,
+    "nba-mil-sas-2026-12-21-spread-home-11pt5": 100.0,
+    "nba-chi-mia-2026-12-21": 0.1,
+    "nba-mem-nop-2026-12-21": 100.0,
+    "nfl-ne-kc-2026-12-22-spread-home-9pt5": 44.5,
+    "boxing-jake-paul-vs-cedric-doumbe": 67.5
   },
   "rules": [
     "2026-25535",
@@ -151,7 +158,7 @@
     "2026-25895"
   ],
   "markets": {
-    "BTC": 44975,
-    "GOLD": 3597.01
+    "BTC": 45584,
+    "GOLD": 3602.13
   }
 }

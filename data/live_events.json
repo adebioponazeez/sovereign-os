@@ -1,7 +1,19 @@
 {
-  "updated_utc": "2026-12-21 22:11 UTC",
-  "shock_count": 1,
+  "updated_utc": "2026-12-22 03:25 UTC",
+  "shock_count": 2,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-22 03:25 UTC",
+      "title": "Spread: Chiefs (-10.5) -> 35.5% (-15.0%)",
+      "url": "https://polymarket.com/event/nfl-ne-kc-2026-12-22-spread-home-10pt5"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-22 03:25 UTC",
+      "title": "Bucks vs. Spurs -> 0.1% (-17.4%)",
+      "url": "https://polymarket.com/event/nba-mil-sas-2026-12-21"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-21 22:11 UTC",
@@ -139,18 +151,6 @@
       "time": "2026-12-18 02:32 UTC",
       "title": "Mavericks vs. 76ers -> 1.9% (-25.6%)",
       "url": "https://polymarket.com/event/nba-dal-phi-2026-12-17"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-18 02:32 UTC",
-      "title": "49ers vs. Chargers: O/U 50.5 -> 80.5% (+30.0%)",
-      "url": "https://polymarket.com/event/nfl-sf-lac-2026-12-18-total-50pt5"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-17 23:16 UTC",
-      "title": "[Energy Department] Implementation of the Executive Order Entitled \u201cZero-Based Regulatory Budgeting to Unleash American Energy\u201d",
-      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25535/implementation-of-the-executive-order-entitled-zero-based-regulatory-budgeting-to-unleash-american"
     }
   ]
 }
