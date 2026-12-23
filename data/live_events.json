@@ -1,7 +1,25 @@
 {
-  "updated_utc": "2026-12-23 09:41 UTC",
-  "shock_count": 0,
+  "updated_utc": "2026-12-23 16:57 UTC",
+  "shock_count": 3,
   "events": [
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-23 16:57 UTC",
+      "title": "[Commerce Department] Reef Fish Fishery of the Gulf of America; Amendment 58B",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26220/reef-fish-fishery-of-the-gulf-of-america-amendment-58b"
+    },
+    {
+      "type": "TRADE_POLICY",
+      "time": "2026-12-23 16:57 UTC",
+      "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Ocean Perch in the Bering Sea Subarea of the Beri",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26217/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-ocean-perch-in-the-bering-sea-subarea-of"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-23 16:57 UTC",
+      "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting? -> 87.5% (+5.0%)",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-23 02:59 UTC",
@@ -133,24 +151,6 @@
       "time": "2026-12-19 22:24 UTC",
       "title": "Iowa vs. Tennessee -> 100.0% (+25.5%)",
       "url": "https://polymarket.com/event/cfb-iowa-tenn-2026-12-19"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-19 22:24 UTC",
-      "title": "Iowa vs. Tennessee: O/U 38.5 -> 100.0% (+36.5%)",
-      "url": "https://polymarket.com/event/cfb-iowa-tenn-2026-12-19-total-38pt5"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-19 09:29 UTC",
-      "title": "[Commerce Department] Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-19 09:29 UTC",
-      "title": "[Commerce Department] Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Comp",
-      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water"
     }
   ]
 }
