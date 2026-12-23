@@ -25,7 +25,7 @@
     "will-the-us-invade-cuba-in-2026": 3.5,
     "will-kamala-harris-win-the-2028-democratic-presidential-nomination-641": 4.8,
     "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505": 14.5,
-    "will-john-mcentee-win-the-2028-us-presidential-election": 0.4,
+    "will-john-mcentee-win-the-2028-us-presidential-election": 4.1,
     "will-mistral-have-the-best-ai-model-at-the-end-of-december-2026": 0.1,
     "cs2-altere-tyloo-2026-12-18": 65.5,
     "cs2-lc-biga-2026-12-18": 32.5,
@@ -140,7 +140,7 @@
     "nba-chi-mia-2026-12-21": 0.1,
     "nba-mem-nop-2026-12-21": 100.0,
     "nfl-ne-kc-2026-12-22-spread-home-9pt5": 44.5,
-    "boxing-jake-paul-vs-cedric-doumbe": 70.5,
+    "boxing-jake-paul-vs-cedric-doumbe": 69.5,
     "bknbl-new-bri-2026-12-22": 100.0,
     "will-spider-man-die-in-avengers-doomsday-20260701214259199": 0.1,
     "will-thinking-machines-lab-be-acquired-or-acquihired-before-2028": 14.5,
@@ -157,13 +157,19 @@
     "por-spo-est-2026-12-22-spo": 98.9,
     "por-spo-est-2026-12-22-est": 0.1,
     "nba-dal-gsw-2026-12-22": 58.5,
-    "us-x-iran-effective-ceasefire-continues-through-december-25-20261130": 88.0,
+    "us-x-iran-effective-ceasefire-continues-through-december-25-20261130": 90.5,
     "nba-tor-was-2026-12-22": 0.1,
     "nba-det-okc-2026-12-22": 84.5,
     "nhl-cal-dal-2026-12-22": 0.9,
     "cfb-arzst-wash-2026-12-22": 15.5,
     "nhl-sj-sea-2026-12-22": 52.5,
-    "nhl-lak-min-2026-12-22": 99.7
+    "nhl-lak-min-2026-12-22": 99.7,
+    "cs2-ff-navij1-2026-12-23": 62.5,
+    "will-abdul-el-sayed-win-the-2028-us-presidential-election": 3.5,
+    "putin-out-before-2027-346": 0.4,
+    "will-bitcoin-dip-to-25000-by-december-31-2026-948-243-253-666-115-787-981-282-573-719-186-417-762-754-486-851-278-145-417-178-244": 0.3,
+    "will-the-iranian-regime-fall-by-the-end-of-2026": 0.2,
+    "will-china-invade-taiwan-before-2027": 0.2
   },
   "rules": [
     "2026-25535",
@@ -189,7 +195,7 @@
     "2026-26017"
   ],
   "markets": {
-    "BTC": 47183,
-    "GOLD": 3586.8
+    "BTC": 47148,
+    "GOLD": 3585.39
   }
 }
