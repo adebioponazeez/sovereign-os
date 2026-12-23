@@ -13,10 +13,10 @@
     "will-avengers-doomsday-be-the-top-grossing-movie-of-2026": 0.7,
     "nba-por-ind-2026-12-17": 99.5,
     "cs2-hero-bbl1-2026-12-17": 100.0,
-    "trump-out-as-president-before-2027": 0.4,
+    "trump-out-as-president-before-2027": 0.2,
     "will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026": 99.0,
     "nba-dal-phi-2026-12-17": 1.9,
-    "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507": 1.4,
+    "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507": 0.9,
     "nfl-sf-lac-2026-12-18-spread-away-10pt5": 83.0,
     "nfl-sf-lac-2026-12-18": 97.4,
     "nba-atl-den-2026-12-17": 28.5,
@@ -173,7 +173,11 @@
     "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31": 100.0,
     "dota2-ic-modus-2026-12-23": 100.0,
     "grc-ofi-ast-2026-12-23-total-3pt5": 0.1,
-    "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959": 14.4
+    "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959": 12.2,
+    "euroleague-kaunas-valencia-2026-12-23": 0.1,
+    "cfb-loulaf-jaxst-2026-12-23": 97.7,
+    "will-chris-van-hollen-win-the-2028-us-presidential-election": 0.5,
+    "nba-okc-nop-2026-12-23": 56.5
   },
   "rules": [
     "2026-25535",
@@ -201,7 +205,7 @@
     "2026-26217"
   ],
   "markets": {
-    "BTC": 46833,
-    "GOLD": 3566.91
+    "BTC": 46887,
+    "GOLD": 3599.27
   }
 }
