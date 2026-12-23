@@ -1,9 +1,9 @@
 {
   "fx": {
-    "NGN": 1387.06,
+    "NGN": 1398.16,
     "EUR": 0.93,
     "GBP": 0.78,
-    "JPY": 161.69,
+    "JPY": 161.64,
     "CNY": 6.71
   },
   "pm": {
@@ -140,7 +140,7 @@
     "nba-chi-mia-2026-12-21": 0.1,
     "nba-mem-nop-2026-12-21": 100.0,
     "nfl-ne-kc-2026-12-22-spread-home-9pt5": 44.5,
-    "boxing-jake-paul-vs-cedric-doumbe": 68.5,
+    "boxing-jake-paul-vs-cedric-doumbe": 70.5,
     "bknbl-new-bri-2026-12-22": 100.0,
     "will-spider-man-die-in-avengers-doomsday-20260701214259199": 0.1,
     "will-thinking-machines-lab-be-acquired-or-acquihired-before-2028": 14.5,
@@ -153,11 +153,17 @@
     "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026": 21.0,
     "will-openai-have-the-best-ai-model-at-the-end-of-december-2026": 72.8,
     "cfb-del-miaoh-2026-12-22": 0.1,
-    "cfb-toledo-gas-2026-12-22": 22.5,
+    "cfb-toledo-gas-2026-12-22": 0.1,
     "por-spo-est-2026-12-22-spo": 98.9,
     "por-spo-est-2026-12-22-est": 0.1,
-    "nba-dal-gsw-2026-12-22": 57.5,
-    "us-x-iran-effective-ceasefire-continues-through-december-25-20261130": 88.0
+    "nba-dal-gsw-2026-12-22": 58.5,
+    "us-x-iran-effective-ceasefire-continues-through-december-25-20261130": 88.0,
+    "nba-tor-was-2026-12-22": 0.1,
+    "nba-det-okc-2026-12-22": 84.5,
+    "nhl-cal-dal-2026-12-22": 0.9,
+    "cfb-arzst-wash-2026-12-22": 15.5,
+    "nhl-sj-sea-2026-12-22": 52.5,
+    "nhl-lak-min-2026-12-22": 99.7
   },
   "rules": [
     "2026-25535",
@@ -183,7 +189,7 @@
     "2026-26017"
   ],
   "markets": {
-    "BTC": 48460,
-    "GOLD": 3584.38
+    "BTC": 47183,
+    "GOLD": 3586.8
   }
 }
