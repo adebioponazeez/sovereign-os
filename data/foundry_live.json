@@ -1,46 +1,46 @@
 {
-  "updated_utc": "2026-12-24 09:04 UTC",
+  "updated_utc": "2026-12-24 13:14 UTC",
   "council": {
-    "verdict": "LIVE",
-    "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
-    "inverted_moat": "Unified 10-Chair Council, Global Forex/Crypto/Commodity/Rates synthesis, Two-Product Supervision, and Dec 2026 router armed.",
-    "probability": 0.72,
-    "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
-    "asset_slug": "sovereign-eval-gate",
-    "route_used": "deterministic:fallback"
+    "verdict": "APPROVE",
+    "headline": "USDC DPAS critical-minerals recovery compliance API capturing defense priority allocation spreads.",
+    "inverted_moat": "Suppliers fear trade-secret leakage and DPAS audit liability; invert via zero-knowledge batch provenance passports paired with USDC audit-escrow warranties, turning compliance paranoia into verified defense-prime procurement lock-in at sub-5% compute.",
+    "probability": 0.74,
+    "kill_criteria": "Kill if Commerce suspends DPAS minerals directive, Copper drops below $4.80, or fewer than five recyclers sign within 30 days.",
+    "asset_slug": "dpas-minerals-compliance-escrow",
+    "route_used": "gemini-legacy:gemini-4-hydrogen"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $88.1 | GOLD $3,669.9 | BTC $48,024.0 | ETH $1,565.31 | US10Y 5.028% | EUR 1.0678 | GBP 1.2753 | JPY 161.81 | NGN N1,398.92",
-    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.028%) set the pressure, Commodities (Brent $88.1, Gold $3,669.9, Copper) set physical costs, Multipolar Forex (EUR 1.0678, GBP 1.2753, JPY 161.81, NGN N1,398.92) shows which countries absorb the squeeze, and Crypto (BTC $48,024.0, ETH $1,565.31) acts as the 24/7 liquidity thermometer. Loudest signal: Will Variational launch a token by December 31, 2026? -> 35.6% (-4.0%)",
-    "multiplier_chain": "US 10Y & DXY Liquidity -> Forex Spread (EUR/GBP/JPY/CNY/NGN/ZAR) -> Commodities & Crypto Repricing -> Asymmetric Edge for USD/USDC Autonomous Exports",
+    "eli5_story": "Cheaper oil and gas plus booming copper power up factories, making tech stocks jump while fearful VIX naps. Excited crowds sell safe bonds, pushing interest rates above 5%. That keeps the US dollar strong against Europe, Britain, Japan, China, Nigeria, and South Africa, leaving gold and digital coins like Bitcoin, Ethereum, and TAO sitting quietly until extra cash spills over.",
+    "multiplier_chain": "Energy Drop (NatGas -13.55%, Brent -2.13%) & Copper Surge (+2.55%) -> Equity Melt-Up (NDX +6.14%, VIX -10.24%) -> Yield & Dollar Firming (US10Y 5.028%, DXY 106.35, USD/JPY 161.81) -> Frozen Crypto Lag",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one global liquidity pump."
+        "insight": "Collapsing NatGas and Brent fueled a massive Dow, S&P, and Nasdaq surge, pushing US10Y past 5%, keeping DXY firm, and leaving BTC through TAO flat."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Retail traders watch one chart (just BTC or just Naira) in isolation and get blindsided by US 10Y yield or Yen carry-trade unwinds."
+        "insight": "Chasing the 6% Nasdaq spike and low 15.61 VIX while ignoring 5.028% yields, 161.81 yen, and 0% holiday crypto volume signaling thin liquidity."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "When DXY and energy tighten together, physical operators face margin compression while global USD/USDC-billed autonomous software expands margins."
+        "insight": "Commerce DPAS critical-mineral rules boost Copper (+2.55%) while cheap NatGas widens AI compute margins, yet 5% bond yields starve speculative flows into ETH, SOL, and LINK."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "Failure mode: holding unhedged single-currency risk or paying USD compute bills out of depreciating local revenue."
+        "insight": "How does this melt-up break? Above-5% yields plus a 106.35 DXY squeeze emerging FX (USD/NGN 1399, USD/ZAR 17.79) and Gold ($3,670), forcing an equity rug-pull."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Price software/agent outcomes in USD or x402 USDC rails, hedge operational burn via $0 serverless CI + free-tier routing (<15% compute cap)."
+        "insight": "If cheap WTI/NatGas tames inflation so 5% rates break nothing, profit-taking from frothy equities rotates hard into flat high-beta laggards like BTC, BNB, SOL, and TAO."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Copper + Energy tell you real AI data-center demand; TAO/BTC tell you global risk appetite; EUR/JPY/ZAR/NGN tell you cross-border purchasing power."
+        "insight": "Mirror the copper-vs-energy divergence for AI startups: lock cheap fixed power and scarce hardware supply chains now instead of holding unhedged NGN/ZAR cash or illiquid tokens."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Action: Align pricing and treasury to USD/USDC rails and ship 1 high-urgency B2B workflow. Kill/pivot if zero buyer pull in 14 days."
+        "insight": "Hold AI-compute equity/copper exposure; stay flat on leveraged altcoins (Variational odds falling) until BTC clears $50k. Kill thesis if US10Y tops 5.15% or VIX exceeds 18."
       }
     ]
   },
