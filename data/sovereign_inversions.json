@@ -1,8 +1,8 @@
 {
   "version": "26.1",
-  "updated_utc": "Armed v26.1 Master",
-  "route_used": "ready:v26.1",
-  "ticker_bar": "BRENT Live | GOLD Live | BTC Live | US10Y Live | EUR/USD Live | USD/NGN Live",
+  "updated_utc": "2026-12-24 08:45 UTC",
+  "route_used": "deterministic:fallback",
+  "ticker_bar": "BRENT $87.85 | GOLD $3,669.6 | BTC $48,059.0 | US10Y 5.028% | EUR/USD 1.0678 | USD/NGN N1,398.92",
   "cross_domain_meta": {
     "headline": "Global Liquidity, Energy & FX Friction Multiplies Autonomous USD/USDC Software Leverage",
     "eli5": "When interest rates, fuel, power grids, and global currencies tighten at once, slow manual businesses lose margin. Small, cloud-hosted AI systems that run for pennies and settle in USD or USDC jump ahead like speedboats passing cargo ships.",
@@ -38,7 +38,7 @@
       "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
       "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
-      "eli5": "Bond yields (Live) set money pressure, Oil (Live) & Gold (Live) price physical reality, Global Forex (EUR Live, NGN Live) distributes the squeeze, and Crypto (BTC Live) measures 24/7 risk appetite. Loudest trigger: Monitoring global FX, crypto, energy & regime shifts.",
+      "eli5": "Bond yields (5.028%) set money pressure, Oil ($87.85) & Gold ($3,669.6) price physical reality, Global Forex (EUR 1.0678, NGN N1,398.92) distributes the squeeze, and Crypto (BTC $48,059.0) measures 24/7 risk appetite. Loudest trigger: [Commerce Department] Reef Fish Fishery of the Gulf of America; Amendment 58B",
       "domino": [
         "US 10Y & DXY",
         "Multipolar Forex",
@@ -80,7 +80,7 @@
       "title": "Demand & Pain Archaeology Inverter",
       "href": "/demand-&-pain-archaeology",
       "meta_pattern": "Repeated public anger at ugly spreadsheets and locked-in SaaS is pre-validated revenue.",
-      "eli5": "Instead of guessing what people want, listen for people already spending money on painful, clunky workarounds\u2014like paying agencies or fighting broken software\u2014and build the exact relief valve.",
+      "eli5": "Instead of guessing what people want, listen for people already spending money on painful, clunky workarounds\u00e2\u20ac\u201dlike paying agencies or fighting broken software\u00e2\u20ac\u201dand build the exact relief valve.",
       "domino": [
         "Ugly Workaround",
         "Budget Already Exists",
@@ -90,7 +90,7 @@
       "layers": [
         {
           "layer": "L1 // ELI5 REALITY",
-          "insight": "Real demand shows up as angry 'alternative to' threads, 1-star G2 reviews, and messy Excel glue\u2014not polite surveys."
+          "insight": "Real demand shows up as angry 'alternative to' threads, 1-star G2 reviews, and messy Excel glue\u00e2\u20ac\u201dnot polite surveys."
         },
         {
           "layer": "L2 // CROWD TRAP",
@@ -121,7 +121,7 @@
     "hyperscaler_energy": {
       "title": "Silicon, Power Grid & Physical Infra Inverter",
       "href": "/hyperscaler,-energy-&-space",
-      "meta_pattern": "Compute is no longer limited by code\u2014it is limited by megawatts, copper, transformers, and wafers.",
+      "meta_pattern": "Compute is no longer limited by code\u00e2\u20ac\u201dit is limited by megawatts, copper, transformers, and wafers.",
       "eli5": "AI brains run inside giant warehouses that drink huge amounts of electricity and need rare chips and copper. Whoever controls power, cooling, and efficient routing wins when everyone else hits traffic jams.",
       "domino": [
         "Copper & Grid Cap",
@@ -164,7 +164,7 @@
       "title": "METR Horizon & Frontier Evals Inverter",
       "href": "/13-frontier-evals-&-operators",
       "meta_pattern": "Public trivia benchmarks are dead; autonomous task duration and cost-frontier decide winners.",
-      "eli5": "Do not judge an AI by how well it answers school quiz questions. Judge it by how many hours of real, messy work it finishes accurately without breaking things\u2014and how little it costs to run.",
+      "eli5": "Do not judge an AI by how well it answers school quiz questions. Judge it by how many hours of real, messy work it finishes accurately without breaking things\u00e2\u20ac\u201dand how little it costs to run.",
       "domino": [
         "Trivia Saturation",
         "METR Time Horizon",
@@ -186,7 +186,7 @@
         },
         {
           "layer": "L4 // MUNGER INVERSION",
-          "insight": "Failure mode: Goodhart's Law\u2014agents passing self-written tests while shipping subtly broken garbage to buyers."
+          "insight": "Failure mode: Goodhart's Law\u00e2\u20ac\u201dagents passing self-written tests while shipping subtly broken garbage to buyers."
         },
         {
           "layer": "L5 // INVERSION-OF-INVERSION",
@@ -270,7 +270,7 @@
         },
         {
           "layer": "L4 // MUNGER INVERSION",
-          "insight": "Failure mode: enterprise ceremony before traction\u201466 governance docs protecting $0 in revenue."
+          "insight": "Failure mode: enterprise ceremony before traction\u00e2\u20ac\u201d66 governance docs protecting $0 in revenue."
         },
         {
           "layer": "L5 // INVERSION-OF-INVERSION",
