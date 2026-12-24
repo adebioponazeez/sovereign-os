@@ -1,156 +1,369 @@
 {
-  "updated_utc": "2026-12-24 02:03 UTC",
-  "shock_count": 1,
+  "updated_utc": "2026-12-24 08:26 UTC",
+  "shock_count": 8,
+  "macro_snapshot": {
+    "BRENT": {
+      "price": 87.74,
+      "pct": -2.53
+    },
+    "WTI": {
+      "price": 80.82,
+      "pct": -0.53
+    },
+    "GOLD": {
+      "price": 3667.8,
+      "pct": -0.27
+    },
+    "SILVER": {
+      "price": 42.73,
+      "pct": -0.04
+    },
+    "COPPER": {
+      "price": 5.5395,
+      "pct": 2.91
+    },
+    "NATGAS": {
+      "price": 3.109,
+      "pct": -12.94
+    },
+    "DOW": {
+      "price": 50106.5,
+      "pct": 4.57
+    },
+    "SP500": {
+      "price": 7378.44,
+      "pct": 5.8
+    },
+    "NDX": {
+      "price": 27865.04,
+      "pct": 6.14
+    },
+    "US10Y": {
+      "price": 5.028,
+      "pct": 1.15
+    },
+    "VIX": {
+      "price": 15.68,
+      "pct": -9.83
+    },
+    "DXY": {
+      "price": 106.29,
+      "pct": 0.0
+    },
+    "USDNGN": {
+      "price": 1398.92,
+      "pct": 0.0
+    },
+    "EURUSD": {
+      "price": 1.0678,
+      "pct": 0.0
+    },
+    "GBPUSD": {
+      "price": 1.2753,
+      "pct": 0.0
+    },
+    "USDJPY": {
+      "price": 161.81,
+      "pct": 0.0
+    },
+    "USDCNY": {
+      "price": 6.71,
+      "pct": 0.0
+    },
+    "USDCHF": {
+      "price": 0.87,
+      "pct": 0.0
+    },
+    "USDZAR": {
+      "price": 17.79,
+      "pct": 0.0
+    },
+    "USDKES": {
+      "price": 130.18,
+      "pct": 0.0
+    },
+    "USDGHS": {
+      "price": 12.05,
+      "pct": 0.0
+    },
+    "BTC": {
+      "price": 48031.0,
+      "pct": 0.0
+    },
+    "ETH": {
+      "price": 1562.17,
+      "pct": 0.0
+    },
+    "SOL": {
+      "price": 60.13,
+      "pct": 0.0
+    },
+    "BNB": {
+      "price": 461.84,
+      "pct": 0.0
+    },
+    "LINK": {
+      "price": 7.86,
+      "pct": 0.0
+    },
+    "TAO": {
+      "price": 170.9,
+      "pct": 0.0
+    }
+  },
+  "assets": {
+    "forex": [
+      {
+        "code": "USD/NGN",
+        "name": "Nigeria Naira",
+        "display": "1,398.92",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/USDNGN/"
+      },
+      {
+        "code": "EUR/USD",
+        "name": "Euro",
+        "display": "1.0678",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/EURUSD/"
+      },
+      {
+        "code": "GBP/USD",
+        "name": "British Pound",
+        "display": "1.2753",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/GBPUSD/"
+      },
+      {
+        "code": "USD/JPY",
+        "name": "Japanese Yen",
+        "display": "161.81",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/USDJPY/"
+      },
+      {
+        "code": "USD/CNY",
+        "name": "Chinese Yuan",
+        "display": "6.71",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/USDCNY/"
+      },
+      {
+        "code": "USD/CHF",
+        "name": "Swiss Franc",
+        "display": "0.87",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/USDCHF/"
+      },
+      {
+        "code": "USD/ZAR",
+        "name": "S. Africa Rand",
+        "display": "17.79",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/USDZAR/"
+      },
+      {
+        "code": "USD/KES",
+        "name": "Kenya Shilling",
+        "display": "130.18",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/USDKES/"
+      },
+      {
+        "code": "USD/GHS",
+        "name": "Ghana Cedi",
+        "display": "12.05",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/USDGHS/"
+      }
+    ],
+    "crypto": [
+      {
+        "code": "BTC",
+        "name": "Bitcoin",
+        "display": "$48,031",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/BTCUSD/"
+      },
+      {
+        "code": "ETH",
+        "name": "Ethereum",
+        "display": "$1,562",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/ETHUSD/"
+      },
+      {
+        "code": "SOL",
+        "name": "Solana",
+        "display": "$60.13",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/SOLUSD/"
+      },
+      {
+        "code": "BNB",
+        "name": "BNB",
+        "display": "$461.84",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/BNBUSD/"
+      },
+      {
+        "code": "LINK",
+        "name": "Chainlink",
+        "display": "$7.86",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/LINKUSD/"
+      },
+      {
+        "code": "TAO",
+        "name": "Bittensor (AI)",
+        "display": "$170.90",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/TAOUSD/"
+      }
+    ],
+    "commodities": [
+      {
+        "code": "BRENT",
+        "name": "Brent Crude",
+        "display": "$87.74",
+        "pct": -2.53,
+        "url": "https://www.tradingview.com/symbols/TVC-UKOIL/"
+      },
+      {
+        "code": "WTI",
+        "name": "WTI Crude",
+        "display": "$80.82",
+        "pct": -0.53,
+        "url": "https://www.tradingview.com/symbols/TVC-USOIL/"
+      },
+      {
+        "code": "GOLD",
+        "name": "Gold Futures",
+        "display": "$3,667.80",
+        "pct": -0.27,
+        "url": "https://www.tradingview.com/symbols/TVC-GOLD/"
+      },
+      {
+        "code": "SILVER",
+        "name": "Silver",
+        "display": "$42.73",
+        "pct": -0.04,
+        "url": "https://www.tradingview.com/symbols/TVC-SILVER/"
+      },
+      {
+        "code": "COPPER",
+        "name": "Copper (AI Grid)",
+        "display": "$5.54",
+        "pct": 2.91,
+        "url": "https://www.tradingview.com/symbols/COMEX-HG1!/"
+      },
+      {
+        "code": "NATGAS",
+        "name": "Natural Gas",
+        "display": "$3.11",
+        "pct": -12.94,
+        "url": "https://www.tradingview.com/symbols/NYMEX-NG1!/"
+      }
+    ],
+    "equities_rates": [
+      {
+        "code": "DOW",
+        "name": "Dow Jones",
+        "display": "50,106.50",
+        "pct": 4.57,
+        "url": "https://www.tradingview.com/symbols/DJ-DJI/"
+      },
+      {
+        "code": "SP500",
+        "name": "S&P 500",
+        "display": "7,378.44",
+        "pct": 5.8,
+        "url": "https://www.tradingview.com/symbols/SPX/"
+      },
+      {
+        "code": "NDX",
+        "name": "Nasdaq 100",
+        "display": "27,865.04",
+        "pct": 6.14,
+        "url": "https://www.tradingview.com/symbols/NASDAQ-NDX/"
+      },
+      {
+        "code": "US10Y",
+        "name": "US 10Y Yield",
+        "display": "5.03%",
+        "pct": 1.15,
+        "url": "https://www.tradingview.com/symbols/TVC-US10Y/"
+      },
+      {
+        "code": "VIX",
+        "name": "VIX Fear Index",
+        "display": "15.68",
+        "pct": -9.83,
+        "url": "https://www.tradingview.com/symbols/TVC-VIX/"
+      },
+      {
+        "code": "DXY",
+        "name": "US Dollar (DXY)",
+        "display": "106.29",
+        "pct": 0.0,
+        "url": "https://www.tradingview.com/symbols/TVC-DXY/"
+      }
+    ]
+  },
   "events": [
     {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-24 02:03 UTC",
-      "title": "Thunder vs. Pelicans -> 65.0% (+8.5%)",
-      "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
-    },
-    {
       "type": "TRADE_POLICY",
-      "time": "2026-12-23 16:57 UTC",
+      "time": "2026-12-24 08:26 UTC",
       "title": "[Commerce Department] Reef Fish Fishery of the Gulf of America; Amendment 58B",
       "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26220/reef-fish-fishery-of-the-gulf-of-america-amendment-58b"
     },
     {
       "type": "TRADE_POLICY",
-      "time": "2026-12-23 16:57 UTC",
+      "time": "2026-12-24 08:26 UTC",
       "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Ocean Perch in the Bering Sea Subarea of the Beri",
       "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26217/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-ocean-perch-in-the-bering-sea-subarea-of"
     },
     {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-23 16:57 UTC",
-      "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting? -> 87.5% (+5.0%)",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-23 02:59 UTC",
-      "title": "Toledo vs. Georgia Southern -> 0.1% (-22.4%)",
-      "url": "https://polymarket.com/event/cfb-toledo-gas-2026-12-22"
-    },
-    {
-      "type": "MARKET_SHOCK",
-      "time": "2026-12-23 02:59 UTC",
-      "title": "BTC moved to $47,183 (24h +3.90%)",
-      "url": "https://term.gloom.sh"
-    },
-    {
-      "type": "MARKET_SHOCK",
-      "time": "2026-12-22 22:38 UTC",
-      "title": "BTC moved to $48,460 (24h +7.64%)",
-      "url": "https://term.gloom.sh"
-    },
-    {
       "type": "TRADE_POLICY",
-      "time": "2026-12-22 17:47 UTC",
+      "time": "2026-12-24 08:26 UTC",
       "title": "[Commerce Department] DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; C",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and"
     },
     {
       "type": "TRADE_POLICY",
-      "time": "2026-12-22 17:47 UTC",
+      "time": "2026-12-24 08:26 UTC",
       "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Inseason Adjustment to the 2027 Bering Sea and Aleutian I",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26058/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-bering-sea-and"
     },
     {
       "type": "TRADE_POLICY",
-      "time": "2026-12-22 17:47 UTC",
+      "time": "2026-12-24 08:26 UTC",
       "title": "[Commerce Department] Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Co",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26057/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery"
     },
     {
       "type": "TRADE_POLICY",
-      "time": "2026-12-22 17:47 UTC",
+      "time": "2026-12-24 08:26 UTC",
       "title": "[Commerce Department] Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Sea Ice Road a",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26056/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-sea"
     },
     {
       "type": "TRADE_POLICY",
-      "time": "2026-12-22 17:47 UTC",
+      "time": "2026-12-24 08:26 UTC",
       "title": "[Commerce Department] Reef Fish Fishery in the Gulf of America; 2027 Recreational Private Angling Component Closure for Red Snapper ",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26053/reef-fish-fishery-in-the-gulf-of-america-2027-recreational-private-angling-component-closure-for-red"
     },
     {
       "type": "TRADE_POLICY",
-      "time": "2026-12-22 17:47 UTC",
+      "time": "2026-12-24 08:26 UTC",
       "title": "[Commerce Department] Fisheries of the Exclusive Economic Zone Off Alaska; Inseason Adjustment to the 2027 Gulf of Alaska Pollock an",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26046/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-gulf-of-alaska"
     },
     {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-22 17:47 UTC",
-      "title": "[Energy Department] Rescinding New Construction Requirements Related to Nondiscrimination in Federally Assisted Programs or Activi",
-      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26018/rescinding-new-construction-requirements-related-to-nondiscrimination-in-federally-assisted-programs"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-22 17:47 UTC",
-      "title": "[Energy Department] Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
-      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-22 03:25 UTC",
-      "title": "Spread: Chiefs (-10.5) -> 35.5% (-15.0%)",
-      "url": "https://polymarket.com/event/nfl-ne-kc-2026-12-22-spread-home-10pt5"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-22 03:25 UTC",
-      "title": "Bucks vs. Spurs -> 0.1% (-17.4%)",
-      "url": "https://polymarket.com/event/nba-mil-sas-2026-12-21"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-21 22:11 UTC",
-      "title": "Will Chelsea FC win on 2026-12-21? -> 0.1% (-47.4%)",
-      "url": "https://polymarket.com/event/epl-che-ast-2026-12-21-che"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-21 14:29 UTC",
-      "title": "Will Satoshi move any Bitcoin by June 30, 2027? -> 17.0% (-4.0%)",
-      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-june-30-2027"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-21 00:02 UTC",
-      "title": "Will Russia announce a new forced mobilization by December 31, 2026? -> 1.2% (-16.0%)",
-      "url": "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-by-december-31-2026"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-20 20:55 UTC",
-      "title": "Dolphins vs. Packers: O/U 44.5 -> 0.1% (-51.4%)",
-      "url": "https://polymarket.com/event/nfl-mia-gb-2026-12-20-total-44pt5"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-20 20:55 UTC",
-      "title": "Ravens vs. Steelers -> 34.5% (-8.0%)",
-      "url": "https://polymarket.com/event/nfl-bal-pit-2026-12-20"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-20 17:36 UTC",
-      "title": "Spread: Bengals (-3.5) -> 51.5% (+4.0%)",
-      "url": "https://polymarket.com/event/nfl-cin-car-2026-12-20-spread-away-3pt5"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-20 06:46 UTC",
-      "title": "Spread: Miami (FL) (-7.5) -> 0.1% (-46.4%)",
-      "url": "https://polymarket.com/event/cfb-txtech-mia-2026-12-19-spread-home-7pt5"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-20 01:14 UTC",
-      "title": "Seahawks vs. Eagles -> 100.0% (+19.5%)",
-      "url": "https://polymarket.com/event/nfl-sea-phi-2026-12-19"
+      "type": "SYSTEM",
+      "time": "Ready",
+      "title": "30-Min Trade & Event Pulse Armed",
+      "url": "https://github.com/adebioponazeez/sovereign-os/actions"
     }
   ]
 }

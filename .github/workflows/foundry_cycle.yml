@@ -1,4 +1,4 @@
-name: Tier 2 -- Deep Harvest & Foundry Cycle (2-Hour Cron + Verticals Edit Trigger)
+name: Tier 2 -- Deep 13-Vertical Harvest, Skills & Meta-Inversion (2-Hour Cron)
 
 on:
   schedule:
@@ -7,6 +7,10 @@ on:
     paths:
       - 'data/verticals.json'
   workflow_dispatch:
+
+concurrency:
+  group: sovereign-os-main
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -17,23 +21,31 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Harvest 12 Dynamic Verticals (5-Page Deep)
+        with:
+          fetch-depth: 0
+      - name: Harvest 13 Dynamic Verticals (5-Page Deep)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 engine/harvest_12.py
-      - name: Run Option 9-12 Calibration, Dec 2026 Router & Skill Compiler
+        run: |
+          python3 -m py_compile engine/harvest_12.py engine/foundry_os.py engine/meta_inverter.py
+          python3 engine/harvest_12.py
+      - name: Run Foundry Calibration, Skill Compiler & Universal Meta-Inverter
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python3 engine/foundry_os.py
-      - name: Commit Live Bus, Skills, Dossiers & Master SOT
+        run: |
+          python3 engine/foundry_os.py
+          python3 engine/meta_inverter.py
+      - name: Commit Live Bus, Skills, Inversions & Master SOT
         run: |
           git config user.name "Sovereign Foundry Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/ skills/ dossiers/ sovereign_master_sot.html 2>/dev/null || true
-          git diff --staged --quiet || git commit -m "Foundry 2h cycle: dynamic harvest, skills & live bus"
-          git push
+          git add data/ skills/ dossiers/ sovereign_master_sot.html beads.jsonl recall.jsonl 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Foundry 2h v25.3 cycle: 13-vertical harvest, skills & universal inversions"
+            git pull --rebase -X theirs --autostash origin main
+            git push origin main
+          fi

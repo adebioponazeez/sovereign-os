@@ -3,123 +3,118 @@
     - size: small
       widgets:
         - type: bookmarks
-          title: 'Option 9-12 Executive Controls'
+          title: 'Executive Cloud Controls'
           groups:
-            - title: '1-Click Cloud Triggers'
+            - title: '1-Click Serverless Triggers'
               links:
-                - title: 'Run Tier 2 Deep Harvest & Foundry'
-                  url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_cycle.yml
-                - title: 'Run Tier 1 30-Min Trade Pulse'
+                - title: 'Run Tier 1 Atomic Multi-Asset Pulse'
                   url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/event_pulse.yml
+                - title: 'Run Tier 2 Deep Harvest (13 Verticals)'
+                  url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_cycle.yml
                 - title: 'Option 12: Spawn A2A + x402 Asset'
                   url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_spawn.yml
-                - title: '24/7 Cloud Hub (Phone & Projector)'
+                - title: '24/7 Cloud Mirror (Phone & Projector)'
                   url: https://adebioponazeez.github.io/sovereign-os/
-                - title: 'Master SOT Table (All Verticals)'
+                - title: 'Master SOT Table (13 Verticals)'
                   url: https://adebioponazeez.github.io/sovereign-os/sovereign_master_sot.html
-                - title: 'Edit Dynamic Verticals (Triggers Harvest)'
-                  url: https://github.com/adebioponazeez/sovereign-os/blob/main/data/verticals.json
-                - title: 'Browse Compiled AAIF Skills'
-                  url: https://github.com/adebioponazeez/sovereign-os/tree/main/skills
-                - title: 'Browse Spawned Assets'
-                  url: https://github.com/adebioponazeez/sovereign-os/tree/main/foundry/assets
-    - size: full
-      widgets:
-        - type: html
-          title: 'Sovereign Interlink Matrix -- 1-Click Jump Across Every Cockpit'
-          source: |
-            <div class="sov-hub-grid">
-              <div class="sov-hub-group">
-                <div class="sov-hub-title">01 // Macro, Policy & Demand</div>
-                <div class="sov-chips">
-                  <a class="sov-chip" href="/planetary-command">Planetary Command</a>
-                  <a class="sov-chip" href="/capital,-policy-&-convexity">Capital & Policy</a>
-                  <a class="sov-chip" href="/demand-&-pain-archaeology">Demand & Pain</a>
-                  <a class="sov-chip" href="/hyperscaler,-energy-&-space">Hyperscaler & Space</a>
-                </div>
-              </div>
-              <div class="sov-hub-group">
-                <div class="sov-hub-title">02 // Agentic Eng & Frontier Evals</div>
-                <div class="sov-chips">
-                  <a class="sov-chip" href="/14-infinite-agentic-&-liquid">14 Infinite Agentic</a>
-                  <a class="sov-chip" href="/13-frontier-evals-&-operators">13 Frontier Evals</a>
-                  <a class="sov-chip" href="/01-dark-factories-&-vibe">01 Dark Factories</a>
-                  <a class="sov-chip" href="/02-ai-native-os">02 AI-Native OS</a>
-                  <a class="sov-chip" href="/03-kernels-&-off-github">03 Kernels</a>
-                  <a class="sov-chip" href="/04-ai-erps-&-org-singularity">04 AI ERPs</a>
-                </div>
-              </div>
-              <div class="sov-hub-group">
-                <div class="sov-hub-title">03 // Protocols, Design & L0-L6</div>
-                <div class="sov-chips">
-                  <a class="sov-chip" href="/05-design,-webgpu-&-glass">05 WebGPU & Glass</a>
-                  <a class="sov-chip" href="/06-motion,-rive-&-design.md">06 Motion & Rive</a>
-                  <a class="sov-chip" href="/07-frontier-ai-protocols">07 Protocols (AAIF)</a>
-                  <a class="sov-chip" href="/08-agentic-fintech-&-defai">08 x402 & DeFAI</a>
-                  <a class="sov-chip" href="/09-sovereign-l0-l6-&-proof">09 L0-L6 & Lean4</a>
-                  <a class="sov-chip" href="/10-mesh,-energy-&-trade">10 Mesh & Energy</a>
-                </div>
-              </div>
-              <div class="sov-hub-group">
-                <div class="sov-hub-title">04 // Science, Labs, Ops & Terminals</div>
-                <div class="sov-chips">
-                  <a class="sov-chip" href="/11-bio,-robotics-&-worlds">11 Bio & Robotics</a>
-                  <a class="sov-chip" href="/12-elite-discords-&-osint">12 Discords & OSINT</a>
-                  <a class="sov-chip" href="/frontier-ai-&-labs">Frontier Labs</a>
-                  <a class="sov-chip" href="/hackertube-&-research">HackerTube</a>
-                  <a class="sov-chip" href="/planetary-earth-&-local-ops">Earth & Lagos Ops</a>
-                  <a class="sov-chip" href="/web-terminals-&-cloud">Web Terminals</a>
-                </div>
-              </div>
-            </div>
+            - title: 'Orthogonal Intelligence Platforms'
+              links:
+                - title: 'World Monitor (63 Layers + 100 MCP)'
+                  url: https://www.worldmonitor.app/
+                - title: 'Gloom Terminal (MIT Keyboard Finance)'
+                  url: https://term.gloom.sh
+                - title: 'OpenBB ODP 2.0 / FINOS Workspace'
+                  url: https://github.com/openbq-org/OpenBB
+                - title: 'IntellyWeave (AI OSINT Hypothesis Graph)'
+                  url: https://github.com/vericle/intellyweave
         - type: custom-api
-          title: 'Options 9-12 Live Bus -- Composite Operator Verdict, Router & Compiled Skills'
+          title: 'Foundry & PMOS Telemetry'
           cache: 15m
           url: https://adebioponazeez.github.io/sovereign-os/data/foundry_live.json
           template: |
-            <div style="padding:12px;border:1px solid rgba(245,158,11,0.45);border-radius:8px;margin-bottom:14px;">
-              <div class="size-h6 color-subdue">SYNCED: {{ .JSON.String "updated_utc" }} | ROUTE: {{ .JSON.String "council.route_used" }}</div>
-              <div class="size-h3 color-highlight" style="margin:6px 0;">[{{ .JSON.String "council.verdict" }}] {{ .JSON.String "council.headline" }}</div>
-              <p class="size-h5" style="margin-bottom:6px;"><b>Inverted Moat:</b> {{ .JSON.String "council.inverted_moat" }}</p>
-              <div class="size-h6 color-subdue"><b>Kill Criteria:</b> {{ .JSON.String "council.kill_criteria" }} | <b>Spawn Slug:</b> {{ .JSON.String "council.asset_slug" }}</div>
+            <div class="sov-kv-row"><span>PMOS Grade</span><b>{{ .JSON.Int "pmos.score" }} / 100</b></div>
+            <div class="sov-kv-row"><span>Maturity</span><b>{{ .JSON.String "pmos.maturity" }}</b></div>
+            <div class="sov-kv-row"><span>Brier Score</span><b>{{ .JSON.String "calibration.brier_score" }}</b></div>
+            <div class="sov-kv-row"><span>Open Bets</span><b>{{ .JSON.Int "calibration.open_bets" }}</b></div>
+            <div class="sov-kv-row"><span>AAIF Skills</span><b>{{ .JSON.Int "calibration.total_skills" }}</b></div>
+            <div class="sov-kv-row"><span>Adapter TTL</span><b>{{ .JSON.String "pmos.adapter_expires_on" }}</b></div>
+    - size: full
+      widgets:
+        - type: custom-api
+          title: 'Global Multi-Asset Command Matrix (Forex, Crypto, Commodities, Equities & Rates)'
+          cache: 10m
+          url: https://adebioponazeez.github.io/sovereign-os/data/live_events.json
+          template: |
+            <div class="sov-bento-grid">
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">MULTIPOLAR FOREX (GLOBAL + AFRICA)</div>
+                {{ range .JSON.Array "assets.forex" }}
+                  <div class="sov-kv-row"><span><a href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "code" }}</a></span><b>{{ .String "display" }} ({{ .Float "pct" }}%)</b></div>
+                {{ end }}
+              </div>
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">CRYPTO &amp; DECENTRALIZED AI COMPLEX</div>
+                {{ range .JSON.Array "assets.crypto" }}
+                  <div class="sov-kv-row"><span><a href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "code" }}</a></span><b>{{ .String "display" }} ({{ .Float "pct" }}%)</b></div>
+                {{ end }}
+              </div>
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">ENERGY &amp; STRATEGIC METALS</div>
+                {{ range .JSON.Array "assets.commodities" }}
+                  <div class="sov-kv-row"><span><a href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "code" }}</a></span><b>{{ .String "display" }} ({{ .Float "pct" }}%)</b></div>
+                {{ end }}
+              </div>
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">EQUITIES, VOLATILITY &amp; RATES</div>
+                {{ range .JSON.Array "assets.equities_rates" }}
+                  <div class="sov-kv-row"><span><a href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "code" }}</a></span><b>{{ .String "display" }} ({{ .Float "pct" }}%)</b></div>
+                {{ end }}
+              </div>
             </div>
-            <div class="size-h5 color-highlight" style="margin-bottom:6px;">Option 11 -- Compiled Repo-to-Skill Playbooks (AAIF SKILL.md)</div>
-            <ul class="list list-gap-8" style="margin-bottom:14px;">
-            {{ range .JSON.Array "recent_skills" }}
-              <li><a class="size-h5 color-base" href="https://github.com/adebioponazeez/sovereign-os/blob/main/skills/{{ .String "slug" }}/SKILL.md" target="_blank" rel="noreferrer">{{ .String "slug" }}</a> <span class="size-h6 color-subdue">({{ .String "vertical" }})</span></li>
+        - type: custom-api
+          title: 'Global Multi-Asset ELI5 Domino Map & 7-Layer Strategic Inversion'
+          cache: 15m
+          url: https://adebioponazeez.github.io/sovereign-os/data/foundry_live.json
+          template: |
+            <div class="sov-bento-card" style="margin-bottom:14px;">
+              <div class="sov-bento-kicker">{{ .JSON.String "macro_brief.ticker_bar" }}</div>
+              <div class="size-h5" style="margin:6px 0 10px;line-height:1.6;">{{ .JSON.String "macro_brief.eli5_story" }}</div>
+              <div class="size-h6 color-subdue"><b>MULTIPLIER CHAIN:</b> {{ .JSON.String "macro_brief.multiplier_chain" }}</div>
+            </div>
+            <div class="sov-bento-grid">
+            {{ range .JSON.Array "macro_brief.layers" }}
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">{{ .String "layer" }}</div>
+                <div class="sov-bento-body">{{ .String "insight" }}</div>
+              </div>
             {{ end }}
-            </ul>
-            <div class="size-h5 color-highlight" style="margin-bottom:6px;">Option 9 -- Active Calibration Bet Ledger</div>
+            </div>
+        - type: custom-api
+          title: '10-Chair Council Verdict, Router & Compiled AAIF Playbooks'
+          cache: 15m
+          url: https://adebioponazeez.github.io/sovereign-os/data/foundry_live.json
+          template: |
+            <div class="sov-bento-card" style="margin-bottom:14px;">
+              <div class="sov-bento-kicker">SYNCED {{ .JSON.String "updated_utc" }} &middot; ROUTE {{ .JSON.String "council.route_used" }}</div>
+              <div class="size-h3" style="margin:6px 0 8px;">[{{ .JSON.String "council.verdict" }}] {{ .JSON.String "council.headline" }}</div>
+              <p class="sov-bento-body" style="margin-bottom:8px;"><b>Inverted Moat:</b> {{ .JSON.String "council.inverted_moat" }}</p>
+              <div class="size-h6 color-subdue"><b>Kill Criteria:</b> {{ .JSON.String "council.kill_criteria" }}</div>
+            </div>
             <ul class="list list-gap-8">
-            {{ range .JSON.Array "active_bets" }}
-              <li><span class="size-h5 color-base">[{{ .String "status" }}] {{ .String "headline" }}</span> <span class="size-h6 color-subdue">(Due {{ .String "due_date" }})</span></li>
+            {{ range .JSON.Array "recent_skills" }}
+              <li><a class="size-h5" href="https://github.com/adebioponazeez/sovereign-os/blob/main/skills/{{ .String "slug" }}/SKILL.md" target="_blank" rel="noreferrer">{{ .String "slug" }}</a> <span class="size-h6 color-subdue">({{ .String "vertical" }})</span></li>
             {{ end }}
             </ul>
     - size: small
       widgets:
         - type: custom-api
-          title: 'Foundry Telemetry & Spawned Assets'
-          cache: 15m
-          url: https://adebioponazeez.github.io/sovereign-os/data/foundry_live.json
-          template: |
-            <div class="size-h5 color-base" style="margin-bottom:6px;"><b>Brier Score:</b> {{ .JSON.String "calibration.brier_score" }}</div>
-            <div class="size-h5 color-base" style="margin-bottom:6px;"><b>Open Bets:</b> {{ .JSON.Int "calibration.open_bets" }}</div>
-            <div class="size-h5 color-base" style="margin-bottom:6px;"><b>Compiled Skills:</b> {{ .JSON.Int "calibration.total_skills" }}</div>
-            <div class="size-h5 color-base" style="margin-bottom:12px;"><b>Spawned Assets:</b> {{ .JSON.Int "calibration.spawned_assets" }}</div>
-            <div class="size-h6 color-highlight" style="margin-bottom:6px;">SPAWNED A2A + x402 ASSETS</div>
-            <ul class="list list-gap-6">
-            {{ range .JSON.Array "spawned_assets" }}
-              <li class="size-h5 color-base">{{ .String "" }}</li>
-            {{ end }}
-            </ul>
-        - type: custom-api
-          title: 'Tier 1 -- Live 30-Min Trade & Regime Event Stream'
+          title: 'Tier 1 -- Live 30-Min Multi-Asset & Policy Shock Stream'
           cache: 10m
           url: https://adebioponazeez.github.io/sovereign-os/data/live_events.json
           template: |
-            <div class="size-h6 color-subdue" style="margin-bottom:6px;">LAST PULSE: {{ .JSON.String "updated_utc" }}</div>
+            <div class="size-h6 color-subdue" style="margin-bottom:8px;">LAST PULSE: {{ .JSON.String "updated_utc" }}</div>
             <ul class="list list-gap-8">
             {{ range .JSON.Array "events" }}
-              <li><span class="color-highlight"><b>[{{ .String "type" }}]</b></span> <a class="size-h6 color-base" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "title" }}</a></li>
+              <li><span class="sov-event-tag">{{ .String "type" }}</span> <a class="size-h6" href="{{ .String "url" }}" target="_blank" rel="noreferrer">{{ .String "title" }}</a></li>
             {{ end }}
             </ul>

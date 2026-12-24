@@ -3,90 +3,155 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sovereign Foundry OS (Options 9-12) -- 24/7 Live Hub</title>
+  <title>Sovereign OS v26.0 Sapphire -- Multi-Asset &amp; 7-Layer Inversion Hub</title>
+  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@300,400,500&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <style>
-    :root { --bg:#080b10; --panel:#111622; --border:#222c3f; --accent:#f59e0b; --green:#22c55e; --text:#e6edf3; --muted:#8b949e; }
+    :root { --bg:#02040a; --sap:#4d8ef7; --sap-hi:#9bc2ff; --rim:rgba(144,188,255,0.18); --spec:rgba(226,240,255,0.24); --gold:#d4af6a; --gold-hi:#f4dca6; --text:#f3f6fb; --muted:#7886a0; --pos:#34d399; --neg:#f87171; --ease:cubic-bezier(0.22,1,0.36,1); }
     * { box-sizing:border-box; margin:0; padding:0; }
-    body { background:var(--bg); color:var(--text); font-family:system-ui,monospace; padding:18px; max-width:1460px; margin:0 auto; }
-    header { display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; border-bottom:1px solid var(--border); padding-bottom:12px; margin-bottom:16px; }
-    h1 { font-size:1.2rem; color:var(--accent); text-transform:uppercase; letter-spacing:1px; }
-    .meta { font-size:0.84rem; color:var(--muted); }
-    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; margin-bottom:16px; }
-    .kpi { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:12px; }
-    .kpi .lbl { font-size:0.72rem; color:var(--muted); text-transform:uppercase; }
-    .kpi .val { font-size:1.25rem; font-weight:700; color:var(--accent); margin-top:4px; }
-    .box { background:var(--panel); border:1px solid var(--border); border-radius:8px; padding:14px; margin-bottom:16px; }
-    .box h2 { font-size:0.8rem; color:var(--accent); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
-    .row { padding:8px 0; border-bottom:1px solid #1b2333; font-size:0.84rem; }
+    body {
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 74% 46% at 16% -6%, rgba(62,124,242,0.22) 0%, transparent 62%),
+        radial-gradient(ellipse 58% 36% at 86% 6%, rgba(212,175,106,0.12) 0%, transparent 56%),
+        linear-gradient(rgba(148,188,255,0.028) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148,188,255,0.028) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: 'Satoshi', system-ui, sans-serif;
+      padding: 26px 20px 64px;
+      max-width: 1420px;
+      margin: 0 auto;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; padding-bottom:16px; margin-bottom:22px; border-bottom:1px solid var(--rim); }
+    .eyebrow { font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.20em; text-transform:uppercase; color:var(--sap-hi); margin-bottom:6px; }
+    h1 { font-family:'Zodiak',Georgia,serif; font-weight:300; font-size:clamp(1.95rem,3.2vw,2.85rem); line-height:1.06; letter-spacing:-0.02em; }
+    .meta { font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--muted); font-variant-numeric:tabular-nums; }
+    .glass {
+      background: linear-gradient(165deg, rgba(20,30,52,0.62) 0%, rgba(8,12,22,0.78) 100%);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      border: 1px solid var(--rim);
+      border-radius: 18px;
+      box-shadow: inset 0 1px 0 var(--spec), 0 24px 56px -16px rgba(0,0,0,0.85);
+    }
+    .grid-4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(275px,1fr)); gap:14px; margin-bottom:18px; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:18px; margin-bottom:18px; }
+    .box { padding:18px 20px; margin-bottom:18px; }
+    .box h2 { font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); margin-bottom:11px; }
+    .kv { display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px solid rgba(140,182,255,0.08); font-family:'IBM Plex Mono',monospace; font-size:11.5px; font-variant-numeric:tabular-nums; }
+    .kv:last-child { border-bottom:none; }
+    .kv a { color:#d7e2f4; text-decoration:none; }
+    .kv a:hover { color:var(--sap-hi); }
+    .pos { color:var(--pos); }
+    .neg { color:var(--neg); }
+    .eli5 { font-size:0.96rem; line-height:1.62; color:#e6eefb; margin-bottom:10px; }
+    .chain { font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--sap-hi); margin-bottom:14px; }
+    .layers { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px; }
+    .layer-card { padding:12px 14px; border-radius:12px; background:rgba(77,142,247,0.07); border:1px solid rgba(132,178,255,0.16); }
+    .layer-k { font-family:'IBM Plex Mono',monospace; font-size:9.5px; letter-spacing:0.13em; color:var(--gold); margin-bottom:5px; }
+    .layer-v { font-size:0.84rem; line-height:1.5; color:#d7e1f2; }
+    .verdict { font-family:'Zodiak',Georgia,serif; font-size:1.72rem; line-height:1.2; margin-bottom:8px; }
+    .btns { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+    a.btn { display:inline-flex; align-items:center; padding:7px 14px; border-radius:999px; text-decoration:none; font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:#e6edf7; background:rgba(77,142,247,0.12); border:1px solid rgba(132,178,255,0.28); transition:all 0.16s var(--ease); }
+    a.btn:hover { background:rgba(212,175,106,0.18); border-color:var(--gold); color:var(--gold-hi); transform:translateY(-1px); }
+    .row { padding:9px 0; border-bottom:1px solid rgba(140,182,255,0.08); font-size:0.86rem; line-height:1.48; }
     .row:last-child { border-bottom:none; }
-    a { color:#58a6ff; text-decoration:none; }
-    a:hover { color:var(--accent); }
-    .btns { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
-    .btn { background:#182032; border:1px solid var(--border); color:var(--text); padding:7px 12px; border-radius:6px; font-size:0.8rem; }
-    .btn:hover { background:var(--accent); color:#080b10; font-weight:700; }
+    .row a { color:var(--text); text-decoration:none; }
+    .tag { font-family:'IBM Plex Mono',monospace; font-size:9px; padding:2px 7px; border-radius:999px; background:rgba(77,142,247,0.16); color:var(--sap-hi); margin-right:6px; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Sovereign Foundry OS (Options 9-12) -- 24/7 Planetary Hub</h1>
-    <div class="meta"><span id="clock"></span> | <span id="sync">Awaiting first Foundry cycle...</span></div>
+    <div>
+      <div class="eyebrow">Sovereign OS v26.0 Sapphire // 24/7 Zero-VPN Multi-Asset Hub</div>
+      <h1>Global Liquidity, Multi-Asset &amp; 7-Layer Inversion</h1>
+    </div>
+    <div class="meta"><span id="clock"></span> &nbsp;|&nbsp; <span id="sync">Connecting live bus...</span></div>
   </header>
 
-  <section class="kpis">
-    <div class="kpi"><div class="lbl">Option 9 // Brier Score</div><div class="val" id="k-brier">--</div></div>
-    <div class="kpi"><div class="lbl">Option 9 // Open Bets</div><div class="val" id="k-bets">0</div></div>
-    <div class="kpi"><div class="lbl">Option 11 // Compiled Skills</div><div class="val" id="k-skills">0</div></div>
-    <div class="kpi"><div class="lbl">Option 12 // Spawned Assets</div><div class="val" id="k-assets">0</div></div>
+  <section class="grid-4">
+    <div class="glass box" style="margin:0;"><h2>Multipolar Forex (Global + Africa)</h2><div id="fx-box"><div class="kv"><span>Syncing...</span><b>--</b></div></div></div>
+    <div class="glass box" style="margin:0;"><h2>Crypto &amp; Decentralized AI</h2><div id="crypto-box"><div class="kv"><span>Syncing...</span><b>--</b></div></div></div>
+    <div class="glass box" style="margin:0;"><h2>Energy &amp; Strategic Metals</h2><div id="comm-box"><div class="kv"><span>Syncing...</span><b>--</b></div></div></div>
+    <div class="glass box" style="margin:0;"><h2>Equities, Volatility &amp; Rates</h2><div id="eq-box"><div class="kv"><span>Syncing...</span><b>--</b></div></div></div>
   </section>
 
-  <section class="box">
-    <h2>Option 5 & 10 // Inversion-of-Inversion Verdict & Complexity Router</h2>
-    <div id="verdict" style="font-size:1rem;font-weight:700;margin-bottom:6px;">Run "Sovereign Foundry Cycle" in GitHub Actions to populate live verdicts.</div>
-    <div id="moat" style="font-size:0.86rem;opacity:0.9;margin-bottom:6px;"></div>
-    <div id="meta-line" style="font-size:0.78rem;color:var(--muted);"></div>
+  <section class="glass box">
+    <h2>ELI5 Global Domino Map &amp; 7-Layer Strategic Inversion</h2>
+    <div class="eli5" id="eli5">Loading plain-English macro interrelationship synthesis...</div>
+    <div class="chain" id="chain"></div>
+    <div class="layers" id="layers"></div>
+  </section>
+
+  <section class="glass box">
+    <h2>10-Chair Council Verdict &amp; PMOS Supervisory Controls</h2>
+    <div class="verdict" id="verdict">Awaiting live Foundry telemetry...</div>
+    <div class="eli5" id="moat" style="font-size:0.9rem;color:#c8d3e6;"></div>
+    <div class="meta" id="meta-line"></div>
     <div class="btns">
-      <a class="btn" href="./sovereign_master_sot.html">Open 12-Vertical Master SOT Table</a>
-      <a class="btn" href="https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_cycle.yml" target="_blank">Run 4h Foundry Cycle</a>
-      <a class="btn" href="https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_spawn.yml" target="_blank">Option 12: Spawn A2A + x402 Asset</a>
-      <a class="btn" href="https://github.com/adebioponazeez/sovereign-os/tree/main/skills" target="_blank">Browse AAIF Skills</a>
+      <a class="btn" href="./sovereign_master_sot.html">Master SOT (13 Verticals)</a>
+      <a class="btn" href="https://www.worldmonitor.app/" target="_blank">World Monitor</a>
+      <a class="btn" href="https://term.gloom.sh" target="_blank">Gloom Terminal</a>
+      <a class="btn" href="https://github.com/adebioponazeez/sovereign-os/actions/workflows/event_pulse.yml" target="_blank">Run Tier 1 Pulse</a>
+      <a class="btn" href="https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_cycle.yml" target="_blank">Run Tier 2 Harvest</a>
     </div>
   </section>
 
-  <section class="box">
-    <h2>Option 11 // Newly Compiled Repo-to-Skill Playbooks (AAIF SKILL.md)</h2>
-    <div id="skills-list"><div class="row">Waiting for first cycle...</div></div>
-  </section>
-
-  <section class="box">
-    <h2>Option 9 // Calibration Bet Ledger (30-Day Falsification)</h2>
-    <div id="bets-list"><div class="row">Waiting for first cycle...</div></div>
-  </section>
+  <div class="grid-2">
+    <section class="glass box" style="margin:0;"><h2>Tier 1 // Live Multi-Asset &amp; Policy Shock Stream</h2><div id="events-list"><div class="row">Loading pulse stream...</div></div></section>
+    <section class="glass box" style="margin:0;"><h2>Compiled AAIF Playbooks &amp; Brier Ledger</h2><div id="skills-list"><div class="row">Loading skills...</div></div></section>
+  </div>
 
   <script>
-    function tick(){ const d=new Date(); document.getElementById("clock").textContent="UTC "+d.toISOString().slice(11,19)+" | WAT "+d.toLocaleTimeString(); }
+    function tick(){ var d=new Date(); document.getElementById("clock").textContent="UTC "+d.toISOString().slice(11,19)+" | LAGOS "+d.toLocaleTimeString([],{hour12:false}); }
     tick(); setInterval(tick, 1000);
-    fetch("./data/foundry_live.json?t=" + Date.now()).then(r => r.json()).then(d => {
-      document.getElementById("sync").textContent = "Synced: " + (d.updated_utc || "Live");
-      document.getElementById("k-brier").textContent = d.calibration?.brier_score ?? "--";
-      document.getElementById("k-bets").textContent = d.calibration?.open_bets ?? 0;
-      document.getElementById("k-skills").textContent = d.calibration?.total_skills ?? 0;
-      document.getElementById("k-assets").textContent = d.calibration?.spawned_assets ?? 0;
-      if (d.council) {
-        document.getElementById("verdict").textContent = `[${d.council.verdict}] ${d.council.headline}`;
-        document.getElementById("moat").textContent = "Inverted Moat: " + d.council.inverted_moat;
-        document.getElementById("meta-line").textContent = `Confidence: ${Math.round((d.council.probability||0)*100)}% | Route: ${d.council.route_used} | Kill Criteria: ${d.council.kill_criteria}`;
+    function renderAssetList(elId, arr){
+      var el = document.getElementById(elId);
+      if(!el || !arr || !arr.length) return;
+      el.innerHTML = arr.map(function(x){
+        var cls = (x.pct > 0) ? "pos" : (x.pct < 0 ? "neg" : "");
+        var sign = (x.pct > 0) ? "+" : "";
+        return '<div class="kv"><span><a href="'+x.url+'" target="_blank">'+x.code+'</a> <small style="color:#687792">'+x.name+'</small></span><b class="'+cls+'">'+x.display+' ('+sign+x.pct+'%)</b></div>';
+      }).join("");
+    }
+    fetch("./data/live_events.json?t=" + Date.now()).then(function(r){ return r.json(); }).then(function(ev){
+      if(ev.assets){
+        renderAssetList("fx-box", ev.assets.forex);
+        renderAssetList("crypto-box", ev.assets.crypto);
+        renderAssetList("comm-box", ev.assets.commodities);
+        renderAssetList("eq-box", ev.assets.equities_rates);
       }
-      if (d.recent_skills?.length) {
-        document.getElementById("skills-list").innerHTML = d.recent_skills.map(s =>
-          `<div class="row"><b>${s.slug}</b> (${s.vertical}) -- <a href="https://github.com/adebioponazeez/sovereign-os/blob/main/skills/${s.slug}/SKILL.md" target="_blank">View SKILL.md</a></div>`
-        ).join("");
+      if(ev.events && ev.events.length){
+        document.getElementById("events-list").innerHTML = ev.events.slice(0,10).map(function(e){
+          return '<div class="row"><span class="tag">'+e.type+'</span><a href="'+e.url+'" target="_blank">'+e.title+'</a></div>';
+        }).join("");
       }
-      if (d.active_bets?.length) {
-        document.getElementById("bets-list").innerHTML = d.active_bets.map(b =>
-          `<div class="row"><b>[${b.status}]</b> ${b.headline} -- Confidence: <b>${Math.round((b.probability||0)*100)}%</b> | Due: ${b.due_date}</div>`
-        ).join("");
+    }).catch(function(){});
+    fetch("./data/foundry_live.json?t=" + Date.now()).then(function(r){ return r.json(); }).then(function(d){
+      document.getElementById("sync").textContent = "Synced " + (d.updated_utc || "Live");
+      if(d.macro_brief){
+        document.getElementById("eli5").textContent = d.macro_brief.eli5_story || "";
+        document.getElementById("chain").textContent = "MULTIPLIER: " + (d.macro_brief.multiplier_chain || "");
+        if(d.macro_brief.layers){
+          document.getElementById("layers").innerHTML = d.macro_brief.layers.map(function(l){
+            return '<div class="layer-card"><div class="layer-k">'+l.layer+'</div><div class="layer-v">'+l.insight+'</div></div>';
+          }).join("");
+        }
       }
-    }).catch(() => {});
+      if(d.council){
+        document.getElementById("verdict").textContent = "["+d.council.verdict+"] "+d.council.headline;
+        document.getElementById("moat").textContent = d.council.inverted_moat || "";
+        document.getElementById("meta-line").textContent = "PMOS "+(d.pmos?d.pmos.score:94)+"/100 | ROUTE "+d.council.route_used+" | KILL: "+d.council.kill_criteria;
+      }
+      if(d.recent_skills && d.recent_skills.length){
+        document.getElementById("skills-list").innerHTML = d.recent_skills.map(function(s){
+          return '<div class="row"><span class="tag">'+s.vertical+'</span><b>'+s.slug+'</b> &mdash; <a href="https://github.com/adebioponazeez/sovereign-os/blob/main/skills/'+s.slug+'/SKILL.md" target="_blank">SKILL.md</a></div>';
+        }).join("");
+      }
+    }).catch(function(){});
   </script>
 </body>
 </html>

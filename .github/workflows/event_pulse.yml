@@ -1,50 +1,48 @@
-name: Tier 1 -- Real-Time Trade & Event Pulse (30-Min Cron + Event Trigger)
+name: Tier 1 -- Real-Time Macro, Trade & Universal Meta-Inversion (30-Min Atomic)
 
 on:
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
 
+concurrency:
+  group: sovereign-os-main
+  cancel-in-progress: false
+
 permissions:
   contents: write
   models: read
 
 jobs:
-  detect-events:
+  pulse-and-react:
     runs-on: ubuntu-latest
-    outputs:
-      shock_detected: ${{ steps.pulse.outputs.shock_detected }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - id: pulse
-        name: Scan Trade Rules, FX, Markets & Polymarket Deltas
-        run: python3 engine/event_pulse.py
-      - name: Commit Event State if Changed
+        name: Scan Brent, Dow, S&P, DXY, USD/NGN, Trade Rules & Polymarket
         run: |
-          git config user.name "Sovereign Pulse Bot"
-          git config user.email "bot@users.noreply.github.com"
-          git add data/pulse_state.json data/live_events.json
-          git diff --staged --quiet || git commit -m "Pulse update: live trade & regime events"
-          git push
-
-  event-reaction:
-    needs: detect-events
-    if: needs.detect-events.outputs.shock_detected == 'true'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Event Triggered -- Immediate Foundry Inversion & Alert
+          python3 -m py_compile engine/event_pulse.py engine/foundry_os.py engine/meta_inverter.py
+          python3 engine/event_pulse.py
+      - name: Run Universal 7-Layer Inversion & Cross-Domain Meta-Inverter
+        if: steps.pulse.outputs.shock_detected == 'true' || github.event_name == 'workflow_dispatch'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python3 engine/foundry_os.py
-      - name: Commit Event-Driven Foundry Reaction
+        run: |
+          python3 engine/foundry_os.py
+          python3 engine/meta_inverter.py
+      - name: Atomic Rebase & Push to Main
         run: |
           git config user.name "Sovereign Pulse Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/ skills/ dossiers/ 2>/dev/null || true
-          git diff --staged --quiet || git commit -m "Event-driven foundry reaction"
-          git push
+          git add data/ skills/ dossiers/ beads.jsonl recall.jsonl 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Atomic v25.3 pulse: universal 7-layer & meta-pattern inversion"
+            git pull --rebase -X theirs --autostash origin main
+            git push origin main
+          fi

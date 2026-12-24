@@ -1,21 +1,69 @@
 {
-  "updated_utc": "2026-12-24 04:52 UTC",
-  "council": {
-    "verdict": "LIVE",
-    "headline": "Foundry online and monitoring 12 verticals.",
-    "inverted_moat": "Self-calibrating ledger + Dec 2026 complexity router + AAIF skill compiler active.",
-    "probability": 0.7,
-    "kill_criteria": "Archive if zero traction or eval failure after 30 days.",
-    "asset_slug": "sovereign-eval-gate",
-    "route_used": "deterministic:fallback"
-  },
-  "calibration": {
-    "brier_score": "Pending 30d",
-    "open_bets": 0,
-    "total_skills": 0,
-    "spawned_assets": 0
-  },
-  "recent_skills": [],
-  "active_bets": [],
-  "spawned_assets": []
+    "updated_utc":  "2026-12-17 21:12 UTC",
+    "council":  {
+                    "verdict":  "LIVE",
+                    "headline":  "Foundry online and monitoring 12 verticals.",
+                    "inverted_moat":  "Self-calibrating ledger + Dec 2026 complexity router + AAIF skill compiler active.",
+                    "probability":  0.7,
+                    "kill_criteria":  "Archive if zero traction or eval failure after 30 days.",
+                    "asset_slug":  "sovereign-eval-gate",
+                    "route_used":  "deterministic:fallback"
+                },
+    "calibration":  {
+                        "brier_score":  "Pending 30d",
+                        "open_bets":  0,
+                        "total_skills":  0,
+                        "spawned_assets":  0
+                    },
+    "recent_skills":  [
+
+                      ],
+    "active_bets":  [
+
+                    ],
+    "spawned_assets":  [
+
+                       ],
+    "pmos":  {
+                 "score":  94,
+                 "maturity":  "L3 Governed",
+                 "goodhart_pct":  6.5,
+                 "adapter_expires_on":  "2027-03-22",
+                 "compute_ratio_cap":  "\u003c15% USD"
+             },
+    "macro_brief":  {
+                        "ticker_bar":  "BRENT Live | DOW Live | USD/NGN Live | GOLD Live",
+                        "eli5_story":  "Think of the global economy as four linked gears: Oil (Brent) is the fuel for every truck, factory, and generator. When oil climbs, making and shipping things gets pricier, central banks keep interest rates tighter, US stocks (Dow) react, and the US Dollar squeezes the Naira. Trigger Tier 1 once to populate live numbers.",
+                        "multiplier_chain":  "Oil \u0026 Energy Shock -\u003e Shipping/Power Inflation -\u003e Sticky US Rates \u0026 Strong Dollar -\u003e Naira Cost Pressure -\u003e Huge Spread for USD-Priced AI Systems",
+                        "layers":  [
+                                       {
+                                           "layer":  "L1 // ELI5 REALITY",
+                                           "insight":  "Energy, Dollar liquidity, and trade rules move as one connected machine; never read a stock index or Naira quote in isolation."
+                                       },
+                                       {
+                                           "layer":  "L2 // CROWD TRAP",
+                                           "insight":  "95% of observers react to yesterday\u0027s headline after repricing already occurred."
+                                       },
+                                       {
+                                           "layer":  "L3 // 2ND-ORDER MULTIPLIER",
+                                           "insight":  "Higher energy/logistics friction raises physical costs while making zero-marginal-cost AI automation 3x more valuable to buyers."
+                                       },
+                                       {
+                                           "layer":  "L4 // MUNGER INVERSION",
+                                           "insight":  "How this kills us: earning in Naira while paying USD API bills, or letting local power blips stall revenue loops."
+                                       },
+                                       {
+                                           "layer":  "L5 // INVERSION-OF-INVERSION",
+                                           "insight":  "Run serverless on GitHub Actions (), route 90% to free-tier models, and bill outcomes strictly in USD (\u003c15% compute cost)."
+                                       },
+                                       {
+                                           "layer":  "L6 // CROSS-SYSTEM TRANSFER",
+                                           "insight":  "The exact same resilience law governs home power buffering, tariff-aware trade, and split-brain AI execution."
+                                       },
+                                       {
+                                           "layer":  "L7 // 72-HOUR ACTION \u0026 KILL",
+                                           "insight":  "Ship 1 USD-priced workflow solving a bleeding-neck B2B cost this week; pivot if zero buyer proof in 14 days."
+                                       }
+                                   ]
+                    }
 }
