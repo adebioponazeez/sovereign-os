@@ -1,54 +1,54 @@
 {
-  "updated_utc": "2026-12-24 16:41 UTC",
-  "shock_count": 4,
+  "updated_utc": "2026-12-24 21:44 UTC",
+  "shock_count": 2,
   "macro_snapshot": {
     "BRENT": {
-      "price": 88.01,
-      "pct": -2.87
+      "price": 88.22,
+      "pct": -2.64
     },
     "WTI": {
-      "price": 80.82,
-      "pct": -1.37
+      "price": 80.93,
+      "pct": -1.23
     },
     "GOLD": {
-      "price": 3651.3,
-      "pct": 0.42
+      "price": 3646.7,
+      "pct": 0.3
     },
     "SILVER": {
-      "price": 42.88,
-      "pct": 2.27
+      "price": 42.75,
+      "pct": 1.97
     },
     "COPPER": {
-      "price": 5.523,
-      "pct": 1.98
+      "price": 5.5135,
+      "pct": 1.8
     },
     "NATGAS": {
-      "price": 3.087,
-      "pct": -11.77
+      "price": 3.125,
+      "pct": -10.69
     },
     "DOW": {
-      "price": 50484.78,
-      "pct": 3.09
-    },
-    "SP500": {
-      "price": 7427.23,
+      "price": 50539.15,
       "pct": 3.2
     },
+    "SP500": {
+      "price": 7430.93,
+      "pct": 3.26
+    },
     "NDX": {
-      "price": 28058.13,
-      "pct": 2.38
+      "price": 28003.51,
+      "pct": 2.18
     },
     "US10Y": {
       "price": 5.028,
       "pct": 0.98
     },
     "VIX": {
-      "price": 14.98,
-      "pct": -13.86
+      "price": 14.82,
+      "pct": -14.78
     },
     "DXY": {
-      "price": 106.08,
-      "pct": -0.07
+      "price": 106.06,
+      "pct": -0.09
     },
     "USDNGN": {
       "price": 1398.92,
@@ -87,27 +87,27 @@
       "pct": 0.0
     },
     "BTC": {
-      "price": 49815.0,
+      "price": 48409.0,
       "pct": 0.0
     },
     "ETH": {
-      "price": 1582.72,
+      "price": 1544.56,
       "pct": 0.0
     },
     "SOL": {
-      "price": 61.56,
+      "price": 60.19,
       "pct": 0.0
     },
     "BNB": {
-      "price": 468.78,
+      "price": 458.47,
       "pct": 0.0
     },
     "LINK": {
-      "price": 8.02,
+      "price": 7.84,
       "pct": 0.0
     },
     "TAO": {
-      "price": 170.8,
+      "price": 166.98,
       "pct": 0.0
     }
   },
@@ -181,42 +181,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$49,815",
+        "display": "$48,409",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,583",
+        "display": "$1,545",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$61.56",
+        "display": "$60.19",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$468.78",
+        "display": "$458.47",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$8.02",
+        "display": "$7.84",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$170.80",
+        "display": "$166.98",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -225,43 +225,43 @@
       {
         "code": "BRENT",
         "name": "Brent Crude",
-        "display": "$88.01",
-        "pct": -2.87,
+        "display": "$88.22",
+        "pct": -2.64,
         "url": "https://www.tradingview.com/symbols/TVC-UKOIL/"
       },
       {
         "code": "WTI",
         "name": "WTI Crude",
-        "display": "$80.82",
-        "pct": -1.37,
+        "display": "$80.93",
+        "pct": -1.23,
         "url": "https://www.tradingview.com/symbols/TVC-USOIL/"
       },
       {
         "code": "GOLD",
         "name": "Gold Futures",
-        "display": "$3,651.30",
-        "pct": 0.42,
+        "display": "$3,646.70",
+        "pct": 0.3,
         "url": "https://www.tradingview.com/symbols/TVC-GOLD/"
       },
       {
         "code": "SILVER",
         "name": "Silver",
-        "display": "$42.88",
-        "pct": 2.27,
+        "display": "$42.75",
+        "pct": 1.97,
         "url": "https://www.tradingview.com/symbols/TVC-SILVER/"
       },
       {
         "code": "COPPER",
         "name": "Copper (AI Grid)",
-        "display": "$5.52",
-        "pct": 1.98,
+        "display": "$5.51",
+        "pct": 1.8,
         "url": "https://www.tradingview.com/symbols/COMEX-HG1!/"
       },
       {
         "code": "NATGAS",
         "name": "Natural Gas",
-        "display": "$3.09",
-        "pct": -11.77,
+        "display": "$3.12",
+        "pct": -10.69,
         "url": "https://www.tradingview.com/symbols/NYMEX-NG1!/"
       }
     ],
@@ -269,22 +269,22 @@
       {
         "code": "DOW",
         "name": "Dow Jones",
-        "display": "50,484.78",
-        "pct": 3.09,
+        "display": "50,539.15",
+        "pct": 3.2,
         "url": "https://www.tradingview.com/symbols/DJ-DJI/"
       },
       {
         "code": "SP500",
         "name": "S&P 500",
-        "display": "7,427.23",
-        "pct": 3.2,
+        "display": "7,430.93",
+        "pct": 3.26,
         "url": "https://www.tradingview.com/symbols/SPX/"
       },
       {
         "code": "NDX",
         "name": "Nasdaq 100",
-        "display": "28,058.13",
-        "pct": 2.38,
+        "display": "28,003.51",
+        "pct": 2.18,
         "url": "https://www.tradingview.com/symbols/NASDAQ-NDX/"
       },
       {
@@ -297,20 +297,32 @@
       {
         "code": "VIX",
         "name": "VIX Fear Index",
-        "display": "14.98",
-        "pct": -13.86,
+        "display": "14.82",
+        "pct": -14.78,
         "url": "https://www.tradingview.com/symbols/TVC-VIX/"
       },
       {
         "code": "DXY",
         "name": "US Dollar (DXY)",
-        "display": "106.08",
-        "pct": -0.07,
+        "display": "106.06",
+        "pct": -0.09,
         "url": "https://www.tradingview.com/symbols/TVC-DXY/"
       }
     ]
   },
   "events": [
+    {
+      "type": "CRYPTO_SHOCK",
+      "time": "2026-12-24 21:44 UTC",
+      "title": "BTC (Bitcoin) moved to $48,409 (24h +0.00%)",
+      "url": "https://www.tradingview.com/symbols/BTCUSD/"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-24 21:44 UTC",
+      "title": "Will Variational launch a token by December 31, 2026? -> 49.5% (+15.5%)",
+      "url": "https://polymarket.com/event/will-variational-launch-a-token-by-december-31-2026-577-621"
+    },
     {
       "type": "CRYPTO_SHOCK",
       "time": "2026-12-24 16:41 UTC",
