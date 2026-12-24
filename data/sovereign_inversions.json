@@ -1,11 +1,11 @@
 {
   "version": "26.1",
-  "updated_utc": "2026-12-24 13:15 UTC",
+  "updated_utc": "2026-12-24 16:43 UTC",
   "route_used": "gemini-legacy:gemini-4-hydrogen",
-  "ticker_bar": "BRENT $88.1 | GOLD $3,669.9 | BTC $48,024.0 | US10Y 5.028% | EUR/USD 1.0678 | USD/NGN N1,398.92",
+  "ticker_bar": "BRENT $88.01 | GOLD $3,651.3 | BTC $49,815.0 | US10Y 5.028% | EUR/USD 1.0678 | USD/NGN N1,398.92",
   "cross_domain_meta": {
-    "headline": "Tech Stocks and Copper Melt Up on Cheap Energy Amid Critical Mineral Controls",
-    "eli5": "Big tech shops and red metal are having a giant party because heating gas got super cheap! Meanwhile, grown-ups are locking up special rocks needed to build computers, while digital coins and world money are taking a quiet holiday nap.",
+    "headline": "Energy Plunges While Metals and Stocks Boom Over 5% Yields; Crypto Stalls",
+    "eli5": "Gas and oil just got much cheaper, so big factories and shiny metal builders are cheering! Everyone stopped being scared, and stock prices jumped way up. Meanwhile, digital coins and world dollars are taking a quiet nap before picking their next big race.",
     "collisions": [
       {
         "id": "c1",
@@ -38,7 +38,7 @@
       "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
       "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
-      "eli5": "US stocks exploded higher and fear dropped as natural gas tumbled over 13%, giving factories and tech a huge cost break even with 10-year borrowing rates above 5%. Copper jumped alongside new US critical-mineral rules, while crypto and global currencies stayed flat at year-end.",
+      "eli5": "Disinflationary energy drops (NATGAS -11.8%, Brent -2.9%) are fueling an equity and industrial-metal melt-up (S&P +3.2%, Copper +2.0%) as VIX collapses 13.9%. Even with US10Y topping 5.03% and DXY firm at 106.1, risk appetite is roaring while BTC ($49.8k) and USDNGN (1398.9) stay flat.",
       "domino": [
         "US 10Y & DXY",
         "Multipolar Forex",
@@ -72,7 +72,7 @@
         },
         {
           "layer": "L7 // 72H MOVE & KILL",
-          "insight": "Lock USDC yields above 5% Treasury benchmarks, hold off Naira swaps near 1399 amid holiday thinness, and prepay hardware before copper inflation."
+          "insight": "Keep 85% treasury in USDC earning 5% T-bill yield; convert only 72h Lagos NGN opex at 1398.9; avoid chasing flat BTC leverage."
         }
       ]
     },
