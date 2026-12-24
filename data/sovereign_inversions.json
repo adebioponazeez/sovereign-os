@@ -1,11 +1,11 @@
 {
   "version": "26.1",
-  "updated_utc": "2026-12-24 16:43 UTC",
-  "route_used": "gemini-legacy:gemini-4-hydrogen",
+  "updated_utc": "2026-12-24 19:47 UTC",
+  "route_used": "deterministic:fallback",
   "ticker_bar": "BRENT $88.01 | GOLD $3,651.3 | BTC $49,815.0 | US10Y 5.028% | EUR/USD 1.0678 | USD/NGN N1,398.92",
   "cross_domain_meta": {
-    "headline": "Energy Plunges While Metals and Stocks Boom Over 5% Yields; Crypto Stalls",
-    "eli5": "Gas and oil just got much cheaper, so big factories and shiny metal builders are cheering! Everyone stopped being scared, and stock prices jumped way up. Meanwhile, digital coins and world dollars are taking a quiet nap before picking their next big race.",
+    "headline": "Global Liquidity, Energy & FX Friction Multiplies Autonomous USD/USDC Software Leverage",
+    "eli5": "When interest rates, fuel, power grids, and global currencies tighten at once, slow manual businesses lose margin. Small, cloud-hosted AI systems that run for pennies and settle in USD or USDC jump ahead like speedboats passing cargo ships.",
     "collisions": [
       {
         "id": "c1",
@@ -38,7 +38,7 @@
       "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
       "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
-      "eli5": "Disinflationary energy drops (NATGAS -11.8%, Brent -2.9%) are fueling an equity and industrial-metal melt-up (S&P +3.2%, Copper +2.0%) as VIX collapses 13.9%. Even with US10Y topping 5.03% and DXY firm at 106.1, risk appetite is roaring while BTC ($49.8k) and USDNGN (1398.9) stay flat.",
+      "eli5": "Bond yields (5.028%) set money pressure, Oil ($88.01) & Gold ($3,651.3) price physical reality, Global Forex (EUR 1.0678, NGN N1,398.92) distributes the squeeze, and Crypto (BTC $49,815.0) measures 24/7 risk appetite. Loudest trigger: BTC (Bitcoin) moved to $49,815 (24h +0.00%)",
       "domino": [
         "US 10Y & DXY",
         "Multipolar Forex",
@@ -72,7 +72,7 @@
         },
         {
           "layer": "L7 // 72H MOVE & KILL",
-          "insight": "Keep 85% treasury in USDC earning 5% T-bill yield; convert only 72h Lagos NGN opex at 1398.9; avoid chasing flat BTC leverage."
+          "insight": "Ship 1 USD/USDC-billed B2B workflow solving a compliance/ops cost this week; kill if zero buyer proof in 14 days."
         }
       ]
     },
