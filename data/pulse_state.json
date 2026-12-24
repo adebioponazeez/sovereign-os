@@ -1,9 +1,9 @@
 {
   "fx": {
-    "NGN": 1398.16,
-    "EUR": 0.93,
+    "NGN": 1398.92,
+    "EUR": 0.94,
     "GBP": 0.78,
-    "JPY": 161.64,
+    "JPY": 161.81,
     "CNY": 6.71
   },
   "pm": {
@@ -140,7 +140,7 @@
     "nba-chi-mia-2026-12-21": 0.1,
     "nba-mem-nop-2026-12-21": 100.0,
     "nfl-ne-kc-2026-12-22-spread-home-9pt5": 44.5,
-    "boxing-jake-paul-vs-cedric-doumbe": 69.5,
+    "boxing-jake-paul-vs-cedric-doumbe": 71.5,
     "bknbl-new-bri-2026-12-22": 100.0,
     "will-spider-man-die-in-avengers-doomsday-20260701214259199": 0.1,
     "will-thinking-machines-lab-be-acquired-or-acquihired-before-2028": 14.5,
@@ -177,7 +177,14 @@
     "euroleague-kaunas-valencia-2026-12-23": 0.1,
     "cfb-loulaf-jaxst-2026-12-23": 97.7,
     "will-chris-van-hollen-win-the-2028-us-presidential-election": 0.5,
-    "nba-okc-nop-2026-12-23": 56.5
+    "nba-okc-nop-2026-12-23": 65.0,
+    "nba-uta-nyk-2026-12-23": 44.5,
+    "nba-cle-was-2026-12-23": 92.5,
+    "nba-det-atl-2026-12-23": 0.4,
+    "nba-cha-orl-2026-12-23": 86.5,
+    "nba-por-bos-2026-12-23": 38.5,
+    "nba-hou-phi-2026-12-23": 93.5,
+    "nba-det-atl-2026-12-23-spread-home-2pt5": 99.0
   },
   "rules": [
     "2026-25535",
@@ -205,7 +212,7 @@
     "2026-26217"
   ],
   "markets": {
-    "BTC": 46887,
-    "GOLD": 3599.27
+    "BTC": 47090,
+    "GOLD": 3600.27
   }
 }

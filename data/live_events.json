@@ -1,7 +1,13 @@
 {
-  "updated_utc": "2026-12-23 21:47 UTC",
-  "shock_count": 0,
+  "updated_utc": "2026-12-24 02:03 UTC",
+  "shock_count": 1,
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-24 02:03 UTC",
+      "title": "Thunder vs. Pelicans -> 65.0% (+8.5%)",
+      "url": "https://polymarket.com/event/nba-okc-nop-2026-12-23"
+    },
     {
       "type": "TRADE_POLICY",
       "time": "2026-12-23 16:57 UTC",
@@ -145,12 +151,6 @@
       "time": "2026-12-20 01:14 UTC",
       "title": "Seahawks vs. Eagles -> 100.0% (+19.5%)",
       "url": "https://polymarket.com/event/nfl-sea-phi-2026-12-19"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-19 22:24 UTC",
-      "title": "Iowa vs. Tennessee -> 100.0% (+25.5%)",
-      "url": "https://polymarket.com/event/cfb-iowa-tenn-2026-12-19"
     }
   ]
 }
