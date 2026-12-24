@@ -13,7 +13,7 @@
                   url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_cycle.yml
                 - title: 'Option 12: Spawn A2A + x402 Asset'
                   url: https://github.com/adebioponazeez/sovereign-os/actions/workflows/foundry_spawn.yml
-                - title: '24/7 Cloud Mirror (Phone & Projector)'
+                - title: '24/7 Zero-VPN Cloud Mirror (Phone & TV)'
                   url: https://adebioponazeez.github.io/sovereign-os/
                 - title: 'Master SOT Table (13 Verticals)'
                   url: https://adebioponazeez.github.io/sovereign-os/sovereign_master_sot.html
@@ -88,6 +88,43 @@
                 <div class="sov-bento-body">{{ .String "insight" }}</div>
               </div>
             {{ end }}
+            </div>
+        - type: html
+          title: 'Sovereign Interlink Matrix -- 1-Click Jump Across Every Cockpit'
+          source: |
+            <div class="sov-hub-grid">
+              <div class="sov-hub-group">
+                <div class="sov-hub-title">I // Command &amp; Macro</div>
+                <div class="sov-chips">
+                  <a class="sov-chip" href="/15-ai-native-pmos-&amp;-council">15 AI-Native PMOS</a>
+                  <a class="sov-chip" href="/planetary-command">Planetary Command</a>
+                  <a class="sov-chip" href="/capital,-policy-&amp;-convexity">Capital &amp; Policy</a>
+                  <a class="sov-chip" href="/demand-&amp;-pain-archaeology">Demand &amp; Pain</a>
+                  <a class="sov-chip" href="/hyperscaler,-energy-&amp;-space">Hyperscaler &amp; Space</a>
+                </div>
+              </div>
+              <div class="sov-hub-group">
+                <div class="sov-hub-title">II // Foundry &amp; Agentic AI</div>
+                <div class="sov-chips">
+                  <a class="sov-chip" href="/14-infinite-agentic-&amp;-liquid">14 Infinite Agentic</a>
+                  <a class="sov-chip" href="/13-frontier-evals-&amp;-operators">13 Frontier Evals</a>
+                  <a class="sov-chip" href="/01-dark-factories-&amp;-vibe">01 Dark Factories</a>
+                  <a class="sov-chip" href="/02-ai-native-os">02 AI-Native OS</a>
+                  <a class="sov-chip" href="/03-kernels-&amp;-off-github">03 Kernels</a>
+                  <a class="sov-chip" href="/04-ai-erps-&amp;-org-singularity">04 AI ERPs</a>
+                </div>
+              </div>
+              <div class="sov-hub-group">
+                <div class="sov-hub-title">III // Protocols, Design &amp; L0-L6</div>
+                <div class="sov-chips">
+                  <a class="sov-chip" href="/05-design,-webgpu-&amp;-glass">05 WebGPU &amp; Glass</a>
+                  <a class="sov-chip" href="/06-motion,-rive-&amp;-design.md">06 Motion &amp; Rive</a>
+                  <a class="sov-chip" href="/07-frontier-ai-protocols">07 Protocols (AAIF)</a>
+                  <a class="sov-chip" href="/08-agentic-fintech-&amp;-defai">08 x402 &amp; DeFAI</a>
+                  <a class="sov-chip" href="/09-sovereign-l0-l6-&amp;-proof">09 L0-L6 &amp; Lean4</a>
+                  <a class="sov-chip" href="/10-mesh,-energy-&amp;-trade">10 Mesh &amp; Energy</a>
+                </div>
+              </div>
             </div>
         - type: custom-api
           title: '10-Chair Council Verdict, Router & Compiled AAIF Playbooks'

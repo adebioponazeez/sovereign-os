@@ -1,30 +1,30 @@
 {
-  "updated_utc": "2026-12-24 08:26 UTC",
-  "shock_count": 8,
+  "updated_utc": "2026-12-24 08:43 UTC",
+  "shock_count": 0,
   "macro_snapshot": {
     "BRENT": {
-      "price": 87.74,
-      "pct": -2.53
+      "price": 87.85,
+      "pct": -0.68
     },
     "WTI": {
-      "price": 80.82,
-      "pct": -0.53
+      "price": 80.91,
+      "pct": -0.42
     },
     "GOLD": {
-      "price": 3667.8,
-      "pct": -0.27
+      "price": 3669.6,
+      "pct": -0.23
     },
     "SILVER": {
-      "price": 42.73,
-      "pct": -0.04
+      "price": 42.82,
+      "pct": 0.17
     },
     "COPPER": {
-      "price": 5.5395,
-      "pct": 2.91
+      "price": 5.516,
+      "pct": 2.47
     },
     "NATGAS": {
-      "price": 3.109,
-      "pct": -12.94
+      "price": 3.132,
+      "pct": -1.54
     },
     "DOW": {
       "price": 50106.5,
@@ -43,12 +43,12 @@
       "pct": 1.15
     },
     "VIX": {
-      "price": 15.68,
-      "pct": -9.83
+      "price": 15.62,
+      "pct": -10.18
     },
     "DXY": {
-      "price": 106.29,
-      "pct": 0.0
+      "price": 106.33,
+      "pct": 0.04
     },
     "USDNGN": {
       "price": 1398.92,
@@ -87,27 +87,27 @@
       "pct": 0.0
     },
     "BTC": {
-      "price": 48031.0,
+      "price": 48059.0,
       "pct": 0.0
     },
     "ETH": {
-      "price": 1562.17,
+      "price": 1566.82,
       "pct": 0.0
     },
     "SOL": {
-      "price": 60.13,
+      "price": 60.28,
       "pct": 0.0
     },
     "BNB": {
-      "price": 461.84,
+      "price": 463.04,
       "pct": 0.0
     },
     "LINK": {
-      "price": 7.86,
+      "price": 7.87,
       "pct": 0.0
     },
     "TAO": {
-      "price": 170.9,
+      "price": 170.91,
       "pct": 0.0
     }
   },
@@ -181,42 +181,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$48,031",
+        "display": "$48,059",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,562",
+        "display": "$1,567",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$60.13",
+        "display": "$60.28",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$461.84",
+        "display": "$463.04",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.86",
+        "display": "$7.87",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$170.90",
+        "display": "$170.91",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -225,43 +225,43 @@
       {
         "code": "BRENT",
         "name": "Brent Crude",
-        "display": "$87.74",
-        "pct": -2.53,
+        "display": "$87.85",
+        "pct": -0.68,
         "url": "https://www.tradingview.com/symbols/TVC-UKOIL/"
       },
       {
         "code": "WTI",
         "name": "WTI Crude",
-        "display": "$80.82",
-        "pct": -0.53,
+        "display": "$80.91",
+        "pct": -0.42,
         "url": "https://www.tradingview.com/symbols/TVC-USOIL/"
       },
       {
         "code": "GOLD",
         "name": "Gold Futures",
-        "display": "$3,667.80",
-        "pct": -0.27,
+        "display": "$3,669.60",
+        "pct": -0.23,
         "url": "https://www.tradingview.com/symbols/TVC-GOLD/"
       },
       {
         "code": "SILVER",
         "name": "Silver",
-        "display": "$42.73",
-        "pct": -0.04,
+        "display": "$42.82",
+        "pct": 0.17,
         "url": "https://www.tradingview.com/symbols/TVC-SILVER/"
       },
       {
         "code": "COPPER",
         "name": "Copper (AI Grid)",
-        "display": "$5.54",
-        "pct": 2.91,
+        "display": "$5.52",
+        "pct": 2.47,
         "url": "https://www.tradingview.com/symbols/COMEX-HG1!/"
       },
       {
         "code": "NATGAS",
         "name": "Natural Gas",
-        "display": "$3.11",
-        "pct": -12.94,
+        "display": "$3.13",
+        "pct": -1.54,
         "url": "https://www.tradingview.com/symbols/NYMEX-NG1!/"
       }
     ],
@@ -297,15 +297,15 @@
       {
         "code": "VIX",
         "name": "VIX Fear Index",
-        "display": "15.68",
-        "pct": -9.83,
+        "display": "15.62",
+        "pct": -10.18,
         "url": "https://www.tradingview.com/symbols/TVC-VIX/"
       },
       {
         "code": "DXY",
         "name": "US Dollar (DXY)",
-        "display": "106.29",
-        "pct": 0.0,
+        "display": "106.33",
+        "pct": 0.04,
         "url": "https://www.tradingview.com/symbols/TVC-DXY/"
       }
     ]

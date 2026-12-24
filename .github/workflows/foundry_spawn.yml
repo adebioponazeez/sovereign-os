@@ -14,6 +14,10 @@ on:
         required: false
         default: '0.01'
 
+concurrency:
+  group: sovereign-os-main
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -22,6 +26,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Scaffold Durable Eval-First Asset + A2A Card + x402 Worker
         env:
           SLUG: ${{ github.event.inputs.asset_slug }}
@@ -40,48 +46,33 @@ jobs:
               (base / sub).mkdir(parents=True, exist_ok=True)
 
           (base / "AGENTS.md").write_text(
-              f"# AGENTS.md -- {slug}\n\n"
-              f"## Inverted Moat Thesis\n{moat}\n\n"
-              "## Foundry Class 1-10 Contract\n"
-              "1. Eval-First: `python3 evals/holdout_suite.py` must pass before deployment.\n"
-              "2. Strict Builder vs. Evaluator separation.\n"
-              "3. Serverless deployment only (Cloudflare Workers / GitHub Actions).\n",
+              f"# AGENTS.md -- {slug}\n\n## Inverted Moat Thesis\n{moat}\n\n"
+              "## Foundry Class 1-10 Contract\n1. Eval-First: `python3 evals/holdout_suite.py` must pass.\n"
+              "2. Strict Builder != Evaluator separation.\n3. Direct compute <15% of USD price.\n",
               encoding="utf-8"
           )
 
           card = {
-              "name": slug,
-              "description": moat,
-              "version": "0.1.0",
+              "name": slug, "description": moat, "version": "0.1.0",
               "protocols": ["a2a/1.0", "x402/2.0"],
               "pricing": {"scheme": "x402", "asset": "USDC", "network": "base", "amount": price}
           }
           (base / ".well-known" / "agent-card.json").write_text(json.dumps(card, indent=2), encoding="utf-8")
 
           (base / "worker" / "x402_gate.js").write_text(
-              f"// Cloudflare Worker -- x402 HTTP-402 Payment Gate for {slug}\n"
-              "export default {\n"
-              "  async fetch(request) {\n"
-              "    const payment = request.headers.get('X-PAYMENT');\n"
-              "    if (!payment) {\n"
-              "      return new Response(JSON.stringify({\n"
-              f"        error: 'Payment Required', scheme: 'x402', asset: 'USDC', network: 'base', amount: '{price}'\n"
-              "      }), { status: 402, headers: { 'Content-Type': 'application/json' } });\n"
+              f"export default {{\n  async fetch(request) {{\n"
+              "    if (!request.headers.get('X-PAYMENT')) {\n"
+              f"      return new Response(JSON.stringify({{ error: 'Payment Required', scheme: 'x402', asset: 'USDC', network: 'base', amount: '{price}' }}), {{ status: 402, headers: {{ 'Content-Type': 'application/json' }} }});\n"
               "    }\n"
-              f"    return new Response(JSON.stringify({{ status: 'verified', asset: '{slug}' }}), {{ headers: {{ 'Content-Type': 'application/json' }} }});\n"
-              "  }\n"
-              "};\n",
+              f"    return new Response(JSON.stringify({{ status: 'verified', asset: '{slug}' }}), {{ headers: {{ 'Content-Type': 'application/json' }} }});\n  }}\n}};\n",
               encoding="utf-8"
           )
 
           (base / "evals" / "holdout_suite.py").write_text(
-              "import json\nfrom pathlib import Path\n\n"
-              "def test_agent_card():\n"
-              "    card = json.loads((Path(__file__).resolve().parent.parent / '.well-known' / 'agent-card.json').read_text())\n"
-              "    assert 'x402/2.0' in card['protocols'] and 'a2a/1.0' in card['protocols']\n\n"
-              "if __name__ == '__main__':\n"
-              "    test_agent_card()\n"
-              "    print('ALL HOLDOUT EVALS PASSED')\n",
+              "import json\nfrom pathlib import Path\n"
+              "card = json.loads((Path(__file__).resolve().parent.parent / '.well-known' / 'agent-card.json').read_text())\n"
+              "assert 'x402/2.0' in card['protocols'] and 'a2a/1.0' in card['protocols']\n"
+              "print('ALL HOLDOUT EVALS PASSED')\n",
               encoding="utf-8"
           )
           EOF
@@ -92,5 +83,8 @@ jobs:
           git config user.name "Sovereign Foundry Bot"
           git config user.email "bot@users.noreply.github.com"
           git add foundry/
-          git commit -m "Spawn verified A2A+x402 asset: ${{ github.event.inputs.asset_slug }}"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "Spawn verified A2A+x402 asset: ${{ github.event.inputs.asset_slug }}"
+            git pull --rebase -X theirs --autostash origin main
+            git push origin main
+          fi

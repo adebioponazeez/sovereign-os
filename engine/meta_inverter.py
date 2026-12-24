@@ -46,13 +46,19 @@ def _parse_json(raw_text):
 
 
 def build_baseline(ts, macro_snap, recent_events, radar):
-    brent = macro_snap.get("BRENT", {})
-    dow = macro_snap.get("DOW", {})
-    ngn = macro_snap.get("USDNGN", {})
-    brent_s = f"${brent.get('price', '--')} ({brent.get('pct', 0):+.2f}%)" if brent else "Live"
-    dow_s = f"{dow.get('price', '--')} ({dow.get('pct', 0):+.2f}%)" if dow else "Live"
-    ngn_s = f"N{ngn.get('price', '--')}" if ngn else "Live"
-    top_ev = recent_events[0].get("title", "Monitoring trade, energy & regime shifts.") if recent_events else "Monitoring trade, energy & regime shifts."
+    def fmt(k, pre="", suf=""):
+        rec = macro_snap.get(k, {})
+        if isinstance(rec, dict) and rec.get("price") is not None:
+            return f"{pre}{rec['price']:,}{suf}"
+        return "Live"
+
+    brent_s = fmt("BRENT", "$")
+    btc_s = fmt("BTC", "$")
+    gold_s = fmt("GOLD", "$")
+    eur_s = fmt("EURUSD")
+    ngn_s = fmt("USDNGN", "N")
+    us10y_s = fmt("US10Y", "", "%")
+    top_ev = recent_events[0].get("title", "Monitoring global FX, crypto, energy & regime shifts.") if recent_events else "Monitoring global FX, crypto, energy & regime shifts."
 
     def sample_repo(vkey, fallback):
         items = radar.get(vkey, [])
@@ -61,58 +67,58 @@ def build_baseline(ts, macro_snap, recent_events, radar):
         return fallback
 
     return {
-        "version": "25.3",
+        "version": "26.1",
         "updated_utc": ts,
-        "route_used": "deterministic:v25.3-baseline",
-        "ticker_bar": f"BRENT {brent_s}  |  DOW {dow_s}  |  USD/NGN {ngn_s}",
+        "route_used": "deterministic:v26.1-master",
+        "ticker_bar": f"BRENT {brent_s} | GOLD {gold_s} | BTC {btc_s} | US10Y {us10y_s} | EUR/USD {eur_s} | USD/NGN {ngn_s}",
         "cross_domain_meta": {
-            "headline": "Energy & Currency Friction Multiplies Autonomous USD Software Leverage",
+            "headline": "Global Liquidity, Energy & FX Friction Multiplies Autonomous USD/USDC Software Leverage",
             "eli5": (
-                "When fuel, power grids, and cross-border currencies tighten at the same time, old manual companies slow down and get expensive. "
-                "Small, cloud-hosted AI systems that cost pennies to run and bill in US Dollars jump ahead like speedboats passing cargo ships."
+                "When interest rates, fuel, power grids, and global currencies tighten at once, slow manual businesses lose margin. "
+                "Small, cloud-hosted AI systems that run for pennies and settle in USD or USDC jump ahead like speedboats passing cargo ships."
             ),
             "collisions": [
                 {
                     "id": "c1",
                     "from": "command_macro",
                     "to": "demand_pain",
-                    "title": "Macro Squeeze -> Bleeding-Neck B2B Pain",
-                    "domino": "Sticky Rates + FX Pressure -> CFOs Cut Headcount & Bloated SaaS -> Urgent Demand for Outcome-Priced Automation",
+                    "title": "Multi-Asset Squeeze -> Bleeding-Neck B2B Pain",
+                    "domino": "US 10Y + Multipolar FX Volatility -> CFOs Cut Headcount & Bloated SaaS -> Urgent Demand for Outcome-Priced Automation",
                     "wedge": "Replace $2k/mo manual agency or SaaS seats with verified, USD-priced autonomous workflows (<15% compute cost)."
                 },
                 {
                     "id": "c2",
                     "from": "hyperscaler_energy",
                     "to": "infinite_agentic",
-                    "title": "Grid & GPU Chokepoints -> Split-Brain Serverless Routing",
-                    "domino": "Data Center Power Scarcity -> Frontier Token Bottlenecks -> Value Shifts to Disciplined Model Routing & Free-Tier Pools",
+                    "title": "Copper/Grid/GPU Chokepoints -> Split-Brain Serverless Routing",
+                    "domino": "Data Center Power & Copper Scarcity -> Frontier Token Floor -> Value Shifts to Disciplined Multi-Model Routing",
                     "wedge": "Route 90% of work to harnessed fast/free models and reserve frontier models strictly for verification gates."
                 },
                 {
                     "id": "c3",
                     "from": "frontier_evals",
                     "to": "protocols_fintech",
-                    "title": "METR Autonomy Horizon -> Machine-to-Machine x402 Settlement",
-                    "domino": "Agents Complete Multi-Hour Tasks Reliably -> Humans Stop Approving Every Penny -> Native A2A + x402 Microrails Win",
+                    "title": "METR Autonomy Horizon -> Machine-to-Machine x402 Crypto Settlement",
+                    "domino": "Agents Complete Multi-Hour Tasks Reliably -> Native A2A + x402 USDC Microrails Bypass Legacy Cross-Border Banking",
                     "wedge": "Wrap high-trust eval gates behind .well-known/agent-card.json and per-call USDC x402 verification."
                 }
             ]
         },
         "domains": {
             "command_macro": {
-                "title": "Macro, Trade & Policy Domino Engine",
+                "title": "Global Multi-Asset & Policy Domino Engine",
                 "href": "/00-foundry-command",
-                "meta_pattern": "Energy, Dollar liquidity, and trade rules act as one coupled gear-train.",
-                "eli5": f"Oil (Brent {brent_s}) powers ships, factories, and generators. When fuel or trade rules tighten, costs rise, central banks keep rates high (pulling Dow {dow_s}), and the US Dollar squeezes the Naira ({ngn_s}). Top live trigger: {top_ev}",
-                "domino": ["Energy & Trade Rule", "Inflation & Rates", "USD/NGN Spread", "USD AI Export Advantage"],
+                "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
+                "eli5": f"Bond yields ({us10y_s}) set money pressure, Oil ({brent_s}) & Gold ({gold_s}) price physical reality, Global Forex (EUR {eur_s}, NGN {ngn_s}) distributes the squeeze, and Crypto (BTC {btc_s}) measures 24/7 risk appetite. Loudest trigger: {top_ev}",
+                "domino": ["US 10Y & DXY", "Multipolar Forex", "Energy & Crypto", "USD/USDC AI Export Edge"],
                 "layers": [
-                    {"layer": "L1 // ELI5 REALITY", "insight": "Oil, US rates, equity indices, and Naira liquidity are four gauges on the same engine, never isolated headlines."},
-                    {"layer": "L2 // CROWD TRAP", "insight": "95% of readers panic after prices already move, or hold depreciating local cash while paying USD bills."},
-                    {"layer": "L3 // 2ND-ORDER MULTIPLIER", "insight": "Physical logistics friction raises real-world costs while tripling buyer ROI on zero-marginal-cost autonomous software."},
-                    {"layer": "L4 // MUNGER INVERSION", "insight": "Failure mode: earning local currency while burning paid USD inference tokens or stalling on local power drops."},
-                    {"layer": "L5 // INVERSION-OF-INVERSION", "insight": "Run 24/7 serverless on GitHub Actions ($0), route 90% to free-tier models, and price outcomes strictly in USD."},
-                    {"layer": "L6 // CROSS-SYSTEM TRANSFER", "insight": "The exact same buffering physics links home inverter resilience, tariff-smart trade, and cloud-split computing."},
-                    {"layer": "L7 // 72H MOVE & KILL", "insight": "Ship 1 USD-billed B2B workflow solving a compliance/ops cost this week; kill if zero buyer proof in 14 days."}
+                    {"layer": "L1 // ELI5 REALITY", "insight": "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one liquidity pump."},
+                    {"layer": "L2 // CROWD TRAP", "insight": "95% of observers watch one ticker (only BTC or only Naira) and miss Yen carry unwinds, US 10Y spikes, or energy shocks."},
+                    {"layer": "L3 // 2ND-ORDER MULTIPLIER", "insight": "Physical logistics and FX friction squeeze legacy firms while tripling buyer ROI on zero-marginal-cost autonomous software."},
+                    {"layer": "L4 // MUNGER INVERSION", "insight": "Failure mode: holding unhedged local-currency risk while burning paid USD compute tokens or stalling on local power drops."},
+                    {"layer": "L5 // INVERSION-OF-INVERSION", "insight": "Run 24/7 serverless on GitHub Actions ($0), route 90% to free-tier models, and settle outcomes strictly in USD/USDC."},
+                    {"layer": "L6 // CROSS-SYSTEM TRANSFER", "insight": "Copper + Energy signal real AI grid demand; TAO/BTC signal risk liquidity; EUR/JPY/ZAR/NGN signal cross-border purchasing power."},
+                    {"layer": "L7 // 72H MOVE & KILL", "insight": "Ship 1 USD/USDC-billed B2B workflow solving a compliance/ops cost this week; kill if zero buyer proof in 14 days."}
                 ]
             },
             "demand_pain": {
@@ -134,11 +140,11 @@ def build_baseline(ts, macro_snap, recent_events, radar):
             "hyperscaler_energy": {
                 "title": "Silicon, Power Grid & Physical Infra Inverter",
                 "href": "/hyperscaler,-energy-&-space",
-                "meta_pattern": "Compute is no longer limited by codeâ€”it is limited by megawatts, transformers, and wafers.",
-                "eli5": "AI brains run inside giant warehouses that drink huge amounts of electricity and need rare chips. Whoever controls power, cooling, and efficient routing wins when everyone else hits traffic jams.",
-                "domino": ["Transformer & Grid Cap", "GPU Scarcity", "Inference Cost Floor", "Routing & Efficiency Moat"],
+                "meta_pattern": "Compute is no longer limited by codeâ€”it is limited by megawatts, copper, transformers, and wafers.",
+                "eli5": "AI brains run inside giant warehouses that drink huge amounts of electricity and need rare chips and copper. Whoever controls power, cooling, and efficient routing wins when everyone else hits traffic jams.",
+                "domino": ["Copper & Grid Cap", "GPU Scarcity", "Inference Cost Floor", "Routing & Efficiency Moat"],
                 "layers": [
-                    {"layer": "L1 // ELI5 REALITY", "insight": "Gigawatt power hookups, solid-state transformers, and subsea cables decide how fast frontier AI actually scales."},
+                    {"layer": "L1 // ELI5 REALITY", "insight": "Gigawatt power hookups, copper, solid-state transformers, and subsea cables decide how fast frontier AI actually scales."},
                     {"layer": "L2 // CROWD TRAP", "insight": "Assuming compute costs drop linearly to zero without local bottlenecks, export controls, or rate-limit walls."},
                     {"layer": "L3 // 2ND-ORDER MULTIPLIER", "insight": "Power and silicon bottlenecks force enterprises to pay premiums for orchestration that cuts token waste by 80%."},
                     {"layer": "L4 // MUNGER INVERSION", "insight": "Failure mode: building an AI app whose margins collapse if one provider raises prices or throttles APIs."},
@@ -254,11 +260,11 @@ def main():
         }
         raw, route = route_llm(
             "T3_FRONTIER",
-            "You are a 2050 Meta-Pattern Recognition Inverter & Macro Systems Educator. "
-            "Synthesize the live macro benchmarks, policy events, and frontier repos into ONE live cross-domain meta-pattern update. "
+            "You are a 2050 Meta-Pattern Recognition Inverter & Multi-Asset Systems Educator. "
+            "Synthesize the live multi-asset benchmarks (Forex, Crypto, Commodities, Equities/Rates), policy events, and frontier repos into ONE live cross-domain meta-pattern update. "
             "Return STRICT JSON with keys: "
             "meta_headline (<=14 words), meta_eli5 (<=50 words, explain like to a 5-year-old), "
-            "macro_eli5 (<=55 words), macro_l7_action (<=24 words, concrete 72h move for a Lagos global USD founder).",
+            "macro_eli5 (<=55 words), macro_l7_action (<=24 words, concrete 72h move for a Lagos global USD/USDC founder).",
             json.dumps(prompt_ctx, indent=2),
             json_mode=True,
         )
@@ -275,7 +281,7 @@ def main():
                 doc["domains"]["command_macro"]["layers"][6]["insight"] = str(parsed["macro_l7_action"])[:240]
 
     OUT_FILE.write_text(json.dumps(doc, indent=2), encoding="utf-8")
-    print(f"Universal Meta-Inverter v25.3 OK ({ts}) | Domains: {len(doc['domains'])} | Route: {doc['route_used']}")
+    print(f"Universal Meta-Inverter v26.1 OK ({ts}) | Domains: {len(doc['domains'])} | Route: {doc['route_used']}")
 
 
 if __name__ == "__main__":

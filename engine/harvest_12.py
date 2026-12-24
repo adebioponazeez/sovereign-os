@@ -1,4 +1,10 @@
-import csv, html, json, os, time, urllib.parse, urllib.request
+import csv
+import html
+import json
+import os
+import time
+import urllib.parse
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -13,7 +19,7 @@ cfg = json.loads((DATA_DIR / "verticals.json").read_text(encoding="utf-8"))
 lookback = int(cfg.get("lookback_days", 180))
 CUTOFF = datetime.fromtimestamp(time.time() - lookback * 86400, tz=timezone.utc).strftime("%Y-%m-%d")
 
-headers = {"Accept": "application/vnd.github+json", "User-Agent": "Sovereign12Harvester/4.0"}
+headers = {"Accept": "application/vnd.github+json", "User-Agent": "SovereignHarvester/26.1"}
 if TOKEN:
     headers["Authorization"] = f"Bearer {TOKEN}"
 
@@ -43,7 +49,7 @@ for v in cfg.get("verticals", []):
                     "lang": it.get("language") or "-",
                     "desc": (it.get("description") or "")[:140],
                     "url": u,
-                    "pushed": it["pushed_at"][:10]
+                    "pushed": it["pushed_at"][:10],
                 }
                 if len(bus[key]) < 15:
                     bus[key].append(rec)
@@ -63,10 +69,12 @@ trs = "\n".join(
     f'<tr><td>{html.escape(r[0])}</td><td><a href="{html.escape(r[5])}" target="_blank" rel="noreferrer">{html.escape(r[1])}</a></td><td>{r[2]}</td><td>{html.escape(r[3])}</td><td>{html.escape(r[4])}</td><td>{r[6]}</td></tr>'
     for r in all_rows
 )
-sot_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>12-Vertical Sovereign Master SOT</title>
-<style>body{{background:#080b10;color:#e6edf3;font:14px system-ui,monospace;margin:20px}}h2{{color:#f59e0b;margin-bottom:10px}}input{{width:100%;padding:10px;background:#111622;color:#fff;border:1px solid #222c3f;border-radius:6px;margin-bottom:14px}}table{{width:100%;border-collapse:collapse}}th,td{{padding:8px;border-bottom:1px solid #1b2333;text-align:left}}th{{color:#8b949e;font-size:12px;text-transform:uppercase}}a{{color:#58a6ff;text-decoration:none}}</style></head>
-<body><h2>12-Vertical Sovereign Master SOT ({len(all_rows)} Live Repos | Updated {bus["updated_utc"]})</h2>
-<input id="q" placeholder="Filter across all 12 verticals by keyword, language, or repo..." oninput="const v=this.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(v)?'':'none')">
+sot_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sovereign Master SOT (13 Verticals)</title>
+<link href="https://api.fontshare.com/v2/css?f[]=zodiak@400&f[]=satoshi@400,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>body{{background:#02040a;color:#f3f6fb;font:14px 'Satoshi',system-ui,sans-serif;margin:28px}}h2{{font:300 2rem 'Zodiak',Georgia,serif;color:#f3f6fb;margin-bottom:14px}}input{{width:100%;padding:12px 16px;background:rgba(14,22,40,.75);color:#fff;border:1px solid rgba(144,188,255,.22);border-radius:10px;margin-bottom:16px;font:14px 'Satoshi',sans-serif}}table{{width:100%;border-collapse:collapse}}th,td{{padding:10px;border-bottom:1px solid rgba(140,182,255,.10);text-align:left}}th{{color:#d4af6a;font:500 11px 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase}}a{{color:#f3f6fb;text-decoration:none}}a:hover{{color:#9bc2ff}}</style></head>
+<body><h2>Sovereign Master SOT ({len(all_rows)} Live Repos &middot; Updated {bus["updated_utc"]})</h2>
+<input id="q" placeholder="Filter across all 13 verticals by keyword, language, or repo..." oninput="const v=this.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(v)?'':'none')">
 <table><thead><tr><th>Vertical</th><th>Repo</th><th>Stars</th><th>Lang</th><th>Description</th><th>Last Push</th></tr></thead><tbody>{trs}</tbody></table></body></html>"""
 (ROOT / "sovereign_master_sot.html").write_text(sot_html, encoding="utf-8")
-print(f"Harvested {len(all_rows)} repos across {len(cfg.get('verticals', []))} dynamic verticals.")
+print(f"Harvested {len(all_rows)} repos across {len(cfg.get('verticals', []))} verticals.")

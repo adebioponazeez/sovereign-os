@@ -12,11 +12,14 @@ theme:
 
 document:
   head: |
+    <link rel="preconnect" href="https://api.fontshare.com">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/sovereign.css?v=260">
-    <script src="/assets/sovereign-os.js?v=260" defer></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=zodiak@300,400,500&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/sovereign.css?v=261">
+    <script src="/assets/sovereign-os.js?v=261" defer></script>
+
 pages:
   - $include: radar-tabs/tab-00-foundry-command.yml
   - name: Planetary Command
@@ -849,3 +852,4 @@ pages:
   - $include: radar-tabs/tab-12-elite-discords-osint-hub.yml
   - $include: radar-tabs/tab-13-frontier-evals-operators.yml
   - $include: radar-tabs/tab-14-infinite-agentic-liquid.yml
+  - $include: radar-tabs/tab-15-ai-native-pmos.yml

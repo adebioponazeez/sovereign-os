@@ -1,78 +1,78 @@
 {
-  "version": "25.3",
-  "updated_utc": "Armed v25.3 Sapphire",
-  "route_used": "ready:v25.3",
-  "ticker_bar": "BRENT Live  |  DOW Live  |  USD/NGN Live",
+  "version": "26.1",
+  "updated_utc": "Armed v26.1 Master",
+  "route_used": "ready:v26.1",
+  "ticker_bar": "BRENT Live | GOLD Live | BTC Live | US10Y Live | EUR/USD Live | USD/NGN Live",
   "cross_domain_meta": {
-    "headline": "Energy & Currency Friction Multiplies Autonomous USD Software Leverage",
-    "eli5": "When fuel, power grids, and cross-border currencies tighten at the same time, old manual companies slow down and get expensive. Small, cloud-hosted AI systems that cost pennies to run and bill in US Dollars jump ahead like speedboats passing cargo ships.",
+    "headline": "Global Liquidity, Energy & FX Friction Multiplies Autonomous USD/USDC Software Leverage",
+    "eli5": "When interest rates, fuel, power grids, and global currencies tighten at once, slow manual businesses lose margin. Small, cloud-hosted AI systems that run for pennies and settle in USD or USDC jump ahead like speedboats passing cargo ships.",
     "collisions": [
       {
         "id": "c1",
         "from": "command_macro",
         "to": "demand_pain",
-        "title": "Macro Squeeze -> Bleeding-Neck B2B Pain",
-        "domino": "Sticky Rates + FX Pressure -> CFOs Cut Headcount & Bloated SaaS -> Urgent Demand for Outcome-Priced Automation",
+        "title": "Multi-Asset Squeeze -> Bleeding-Neck B2B Pain",
+        "domino": "US 10Y + Multipolar FX Volatility -> CFOs Cut Headcount & Bloated SaaS -> Urgent Demand for Outcome-Priced Automation",
         "wedge": "Replace $2k/mo manual agency or SaaS seats with verified, USD-priced autonomous workflows (<15% compute cost)."
       },
       {
         "id": "c2",
         "from": "hyperscaler_energy",
         "to": "infinite_agentic",
-        "title": "Grid & GPU Chokepoints -> Split-Brain Serverless Routing",
-        "domino": "Data Center Power Scarcity -> Frontier Token Bottlenecks -> Value Shifts to Disciplined Model Routing & Free-Tier Pools",
+        "title": "Copper/Grid/GPU Chokepoints -> Split-Brain Serverless Routing",
+        "domino": "Data Center Power & Copper Scarcity -> Frontier Token Floor -> Value Shifts to Disciplined Multi-Model Routing",
         "wedge": "Route 90% of work to harnessed fast/free models and reserve frontier models strictly for verification gates."
       },
       {
         "id": "c3",
         "from": "frontier_evals",
         "to": "protocols_fintech",
-        "title": "METR Autonomy Horizon -> Machine-to-Machine x402 Settlement",
-        "domino": "Agents Complete Multi-Hour Tasks Reliably -> Humans Stop Approving Every Penny -> Native A2A + x402 Microrails Win",
+        "title": "METR Autonomy Horizon -> Machine-to-Machine x402 Crypto Settlement",
+        "domino": "Agents Complete Multi-Hour Tasks Reliably -> Native A2A + x402 USDC Microrails Bypass Legacy Cross-Border Banking",
         "wedge": "Wrap high-trust eval gates behind .well-known/agent-card.json and per-call USDC x402 verification."
       }
     ]
   },
   "domains": {
     "command_macro": {
-      "title": "Macro, Trade & Policy Domino Engine",
+      "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
-      "meta_pattern": "Energy, Dollar liquidity, and trade rules act as one coupled gear-train.",
-      "eli5": "Oil (Brent Live) powers ships, factories, and generators. When fuel or trade rules tighten, costs rise, central banks keep rates high (pulling Dow Live), and the US Dollar squeezes the Naira (Live). Top live trigger: Monitoring trade, energy & regime shifts.",
+      "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
+      "eli5": "Bond yields (Live) set money pressure, Oil (Live) & Gold (Live) price physical reality, Global Forex (EUR Live, NGN Live) distributes the squeeze, and Crypto (BTC Live) measures 24/7 risk appetite. Loudest trigger: Monitoring global FX, crypto, energy & regime shifts.",
       "domino": [
-        "Energy & Trade Rule",
-        "Inflation & Rates",
-        "USD/NGN Spread",
-        "USD AI Export Advantage"
+        "US 10Y & DXY",
+        "Multipolar Forex",
+        "Energy & Crypto",
+        "USD/USDC AI Export Edge"
       ],
       "layers": [
         {
           "layer": "L1 // ELI5 REALITY",
-          "insight": "Oil, US rates, equity indices, and Naira liquidity are four gauges on the same engine, never isolated headlines."
+          "insight": "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one liquidity pump."
         },
         {
           "layer": "L2 // CROWD TRAP",
-          "insight": "95% of readers panic after prices already move, or hold depreciating local cash while paying USD bills."
+          "insight": "95% of observers watch one ticker (only BTC or only Naira) and miss Yen carry unwinds, US 10Y spikes, or energy shocks."
         },
         {
           "layer": "L3 // 2ND-ORDER MULTIPLIER",
-          "insight": "Physical logistics friction raises real-world costs while tripling buyer ROI on zero-marginal-cost autonomous software."
+          "insight": "Physical logistics and FX friction squeeze legacy firms while tripling buyer ROI on zero-marginal-cost autonomous software."
         },
         {
           "layer": "L4 // MUNGER INVERSION",
-          "insight": "Failure mode: earning local currency while burning paid USD inference tokens or stalling on local power drops."
+          "insight": "Failure mode: holding unhedged local-currency risk while burning paid USD compute tokens or stalling on local power drops."
         },
         {
           "layer": "L5 // INVERSION-OF-INVERSION",
-          "insight": "Run 24/7 serverless on GitHub Actions ($0), route 90% to free-tier models, and price outcomes strictly in USD."
+          "insight": "Run 24/7 serverless on GitHub Actions ($0), route 90% to free-tier models, and settle outcomes strictly in USD/USDC."
         },
         {
           "layer": "L6 // CROSS-SYSTEM TRANSFER",
-          "insight": "The exact same buffering physics links home inverter resilience, tariff-smart trade, and cloud-split computing."
+          "insight": "Copper + Energy signal real AI grid demand; TAO/BTC signal risk liquidity; EUR/JPY/ZAR/NGN signal cross-border purchasing power."
         },
         {
           "layer": "L7 // 72H MOVE & KILL",
-          "insight": "Ship 1 USD-billed B2B workflow solving a compliance/ops cost this week; kill if zero buyer proof in 14 days."
+          "insight": "Ship 1 USD/USDC-billed B2B workflow solving a compliance/ops cost this week; kill if zero buyer proof in 14 days."
         }
       ]
     },
@@ -121,10 +121,10 @@
     "hyperscaler_energy": {
       "title": "Silicon, Power Grid & Physical Infra Inverter",
       "href": "/hyperscaler,-energy-&-space",
-      "meta_pattern": "Compute is no longer limited by code\u2014it is limited by megawatts, transformers, and wafers.",
-      "eli5": "AI brains run inside giant warehouses that drink huge amounts of electricity and need rare chips. Whoever controls power, cooling, and efficient routing wins when everyone else hits traffic jams.",
+      "meta_pattern": "Compute is no longer limited by code\u2014it is limited by megawatts, copper, transformers, and wafers.",
+      "eli5": "AI brains run inside giant warehouses that drink huge amounts of electricity and need rare chips and copper. Whoever controls power, cooling, and efficient routing wins when everyone else hits traffic jams.",
       "domino": [
-        "Transformer & Grid Cap",
+        "Copper & Grid Cap",
         "GPU Scarcity",
         "Inference Cost Floor",
         "Routing & Efficiency Moat"
@@ -132,7 +132,7 @@
       "layers": [
         {
           "layer": "L1 // ELI5 REALITY",
-          "insight": "Gigawatt power hookups, solid-state transformers, and subsea cables decide how fast frontier AI actually scales."
+          "insight": "Gigawatt power hookups, copper, solid-state transformers, and subsea cables decide how fast frontier AI actually scales."
         },
         {
           "layer": "L2 // CROWD TRAP",

@@ -25,7 +25,7 @@ for d in (DATA_DIR, SKILLS_DIR, DOSSIER_DIR, EVALS_DIR):
 
 
 def fetch_json(url, headers=None, data=None):
-    h = {"User-Agent": "SovereignFoundryOS/26.0"}
+    h = {"User-Agent": "SovereignFoundryOS/26.1"}
     if headers:
         h.update(headers)
     req = urllib.request.Request(url, data=data, headers=h)

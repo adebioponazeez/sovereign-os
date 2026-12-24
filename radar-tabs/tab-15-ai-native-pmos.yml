@@ -1,0 +1,94 @@
+- name: 15 AI-Native PMOS & Council
+  columns:
+    - size: small
+      widgets:
+        - type: bookmarks
+          title: 'Repo-Native Product Brain (.productmap)'
+          groups:
+            - title: 'Living Intent & Supervisory Ledgers'
+              links:
+                - title: '.productmap/INDEX.md (Product Truth)'
+                  url: https://github.com/adebioponazeez/sovereign-os/blob/main/.productmap/INDEX.md
+                - title: 'program.md (Canon + 90d Adapter TTL)'
+                  url: https://github.com/adebioponazeez/sovereign-os/blob/main/program.md
+                - title: 'SPEC.md (Karpathy Verifiable Contract)'
+                  url: https://github.com/adebioponazeez/sovereign-os/blob/main/SPEC.md
+                - title: '4-Tier KPI Stack (CPSO / OPR / Guardrails)'
+                  url: https://github.com/adebioponazeez/sovereign-os/blob/main/.productmap/08_metrics/kpi-stack.md
+                - title: 'evals/eval_diff_gate.py (Economic Gate)'
+                  url: https://github.com/adebioponazeez/sovereign-os/blob/main/evals/eval_diff_gate.py
+                - title: 'beads.jsonl (Durable State Ledger)'
+                  url: https://github.com/adebioponazeez/sovereign-os/blob/main/beads.jsonl
+                - title: 'recall.jsonl (Total Recall Failure Log)'
+                  url: https://github.com/adebioponazeez/sovereign-os/blob/main/recall.jsonl
+            - title: 'Strategic Platforms Beyond Fincept'
+              links:
+                - title: 'World Monitor (63-Layer Global + 100 MCP)'
+                  url: https://www.worldmonitor.app/
+                - title: 'Gloom Terminal (MIT Keyboard Finance)'
+                  url: https://term.gloom.sh
+                - title: 'OpenBB ODP 2.0 / FINOS Workspace'
+                  url: https://github.com/openbq-org/OpenBB
+                - title: 'IntellyWeave (AI OSINT Hypothesis Graph)'
+                  url: https://github.com/vericle/intellyweave
+    - size: full
+      widgets:
+        - type: html
+          title: 'Two-Product Law & 6-Stage Sovereign PMOS Pipeline'
+          source: |
+            <div class="sov-bento-grid">
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">01 // TWO-PRODUCT LAW</div>
+                <div class="sov-bento-body">Never ship Product #1 (Execution Agent) without Product #2 (Visibility, Containment, Tier-2 Escalation with Named Wrong-Outcome Owner, Drift Replay &amp; Anti-Atrophy).</div>
+              </div>
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">02 // 3-PART EARNINGS-CALL TEST</div>
+                <div class="sov-bento-body">Every build names: (a) exact USD P&amp;L line moved, (b) one accountable human owner, (c) compute under 15% of client price. Freeze meta-tooling if 14 days pass without buyer proof.</div>
+              </div>
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">03 // 10-CHAIR ADVERSARIAL COUNCIL</div>
+                <div class="sov-bento-body">Musk (5-Step Deletion) &middot; Huang (FLOP/CPSO) &middot; Kai-Fu Lee (P&amp;L) &middot; Amodei (Constitutional Safety) &middot; Altman (90d TTL) &middot; Hassabis (Formal Proof) &middot; Karpathy/Willison (Simplicity &amp; TDD).</div>
+              </div>
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">04 // CONTINUOUS 100-PT GRADING RATCHET</div>
+                <div class="sov-bento-body">Execute -&gt; Coach -&gt; Distill -&gt; Improve. Halt auto-shipping if Goodhart divergence &gt;15% or blind human Cohen kappa &lt;0.75. Subtract expired scaffolds every 90 days.</div>
+              </div>
+            </div>
+        - type: custom-api
+          title: 'Live PMOS Supervisory Telemetry & Skill Grading Ratchet'
+          cache: 15m
+          url: https://adebioponazeez.github.io/sovereign-os/data/foundry_live.json
+          template: |
+            <div class="sov-bento-grid" style="margin-bottom:16px;">
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">PMOS SKILL GRADE</div>
+                <div class="sov-stat-big">{{ .JSON.Int "pmos.score" }} / 100</div>
+              </div>
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">MATURITY LEVEL</div>
+                <div class="sov-stat-big">{{ .JSON.String "pmos.maturity" }}</div>
+              </div>
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">GOODHART DIVERGENCE</div>
+                <div class="sov-stat-big">{{ .JSON.Float "pmos.goodhart_pct" }}%</div>
+              </div>
+              <div class="sov-bento-card">
+                <div class="sov-bento-kicker">90-DAY ADAPTER TTL</div>
+                <div class="sov-stat-big">{{ .JSON.String "pmos.adapter_expires_on" }}</div>
+              </div>
+            </div>
+            <div class="size-h6 color-subdue">ACTIVE COUNCIL VERDICT ({{ .JSON.String "updated_utc" }} &middot; {{ .JSON.String "council.route_used" }})</div>
+            <div class="size-h3" style="margin:8px 0;">[{{ .JSON.String "council.verdict" }}] {{ .JSON.String "council.headline" }}</div>
+            <p class="size-h5 color-base">{{ .JSON.String "council.inverted_moat" }}</p>
+    - size: small
+      widgets:
+        - type: html
+          title: 'Quick Interlinks'
+          source: |
+            <div class="sov-chips">
+              <a class="sov-chip" href="/00-foundry-command">00 Foundry Command</a>
+              <a class="sov-chip" href="/13-frontier-evals-&amp;-operators">13 Frontier Evals</a>
+              <a class="sov-chip" href="/14-infinite-agentic-&amp;-liquid">14 Infinite Agentic</a>
+              <a class="sov-chip" href="/demand-&amp;-pain-archaeology">Demand &amp; Pain</a>
+              <a class="sov-chip" href="/planetary-command">Planetary Command</a>
+            </div>

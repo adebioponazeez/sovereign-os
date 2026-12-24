@@ -1,4 +1,4 @@
-name: Tier 1 -- Real-Time Macro, Trade & Universal Meta-Inversion (30-Min Atomic)
+name: Tier 1 -- Real-Time Multi-Asset, Trade & Universal Meta-Inversion (30-Min Atomic)
 
 on:
   schedule:
@@ -21,7 +21,7 @@ jobs:
         with:
           fetch-depth: 0
       - id: pulse
-        name: Scan Brent, Dow, S&P, DXY, USD/NGN, Trade Rules & Polymarket
+        name: Scan Forex, Crypto, Commodities, Equities/Rates, Trade Rules & Polymarket
         run: |
           python3 -m py_compile engine/event_pulse.py engine/foundry_os.py engine/meta_inverter.py
           python3 engine/event_pulse.py
@@ -42,7 +42,7 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add data/ skills/ dossiers/ beads.jsonl recall.jsonl 2>/dev/null || true
           if ! git diff --staged --quiet; then
-            git commit -m "Atomic v25.3 pulse: universal 7-layer & meta-pattern inversion"
+            git commit -m "Atomic v26.1 pulse: multi-asset, 7-layer & meta-pattern inversion"
             git pull --rebase -X theirs --autostash origin main
             git push origin main
           fi

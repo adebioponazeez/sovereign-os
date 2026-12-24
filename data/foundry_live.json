@@ -32,37 +32,37 @@
                  "compute_ratio_cap":  "\u003c15% USD"
              },
     "macro_brief":  {
-                        "ticker_bar":  "BRENT Live | DOW Live | USD/NGN Live | GOLD Live",
-                        "eli5_story":  "Think of the global economy as four linked gears: Oil (Brent) is the fuel for every truck, factory, and generator. When oil climbs, making and shipping things gets pricier, central banks keep interest rates tighter, US stocks (Dow) react, and the US Dollar squeezes the Naira. Trigger Tier 1 once to populate live numbers.",
-                        "multiplier_chain":  "Oil \u0026 Energy Shock -\u003e Shipping/Power Inflation -\u003e Sticky US Rates \u0026 Strong Dollar -\u003e Naira Cost Pressure -\u003e Huge Spread for USD-Priced AI Systems",
+                        "ticker_bar":  "BRENT Live | GOLD Live | BTC Live | ETH Live | US10Y Live | EUR/USD Live | GBP/USD Live | USD/JPY Live | USD/NGN Live",
+                        "eli5_story":  "Global money moves like water through four pipes: Bond yields (US 10Y) set pressure, Commodities (Brent, Gold, Copper) price physical reality, Multipolar Forex (EUR, GBP, JPY, CNY, NGN, ZAR) shows who absorbs the squeeze, and Crypto (BTC, ETH, SOL, TAO) acts as the 24/7 liquidity thermometer.",
+                        "multiplier_chain":  "US 10Y \u0026 DXY Liquidity -\u003e Multipolar Forex Spread -\u003e Commodities \u0026 Crypto Repricing -\u003e Asymmetric Edge for USD/USDC Autonomous Exports",
                         "layers":  [
                                        {
                                            "layer":  "L1 // ELI5 REALITY",
-                                           "insight":  "Energy, Dollar liquidity, and trade rules move as one connected machine; never read a stock index or Naira quote in isolation."
+                                           "insight":  "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one liquidity pump."
                                        },
                                        {
                                            "layer":  "L2 // CROWD TRAP",
-                                           "insight":  "95% of observers react to yesterday\u0027s headline after repricing already occurred."
+                                           "insight":  "Retail traders watch one ticker (just BTC or just Naira) and get blindsided by US 10Y yields or Yen carry unwinds."
                                        },
                                        {
                                            "layer":  "L3 // 2ND-ORDER MULTIPLIER",
-                                           "insight":  "Higher energy/logistics friction raises physical costs while making zero-marginal-cost AI automation 3x more valuable to buyers."
+                                           "insight":  "When DXY and energy tighten together, physical operators lose margin while USD/USDC autonomous software expands margin."
                                        },
                                        {
                                            "layer":  "L4 // MUNGER INVERSION",
-                                           "insight":  "How this kills us: earning in Naira while paying USD API bills, or letting local power blips stall revenue loops."
+                                           "insight":  "Failure mode: holding unhedged local-currency risk while paying USD compute bills."
                                        },
                                        {
                                            "layer":  "L5 // INVERSION-OF-INVERSION",
-                                           "insight":  "Run serverless on GitHub Actions (), route 90% to free-tier models, and bill outcomes strictly in USD (\u003c15% compute cost)."
+                                           "insight":  "Price outcomes in USD/USDC rails and run  serverless CI + free-tier model routing (\u003c15% compute cap)."
                                        },
                                        {
                                            "layer":  "L6 // CROSS-SYSTEM TRANSFER",
-                                           "insight":  "The exact same resilience law governs home power buffering, tariff-aware trade, and split-brain AI execution."
+                                           "insight":  "Copper + Energy measure real AI grid demand; TAO/BTC measure risk liquidity; global FX measures purchasing power."
                                        },
                                        {
                                            "layer":  "L7 // 72-HOUR ACTION \u0026 KILL",
-                                           "insight":  "Ship 1 USD-priced workflow solving a bleeding-neck B2B cost this week; pivot if zero buyer proof in 14 days."
+                                           "insight":  "Align pricing to USD/USDC rails and ship 1 urgent B2B workflow this week; pivot if zero buyer pull in 14 days."
                                        }
                                    ]
                     }

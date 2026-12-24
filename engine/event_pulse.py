@@ -13,7 +13,7 @@ DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def fetch_json(url, timeout=18):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 SovereignPulse/26.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 SovereignPulse/26.1"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8", errors="ignore"))
 
@@ -51,12 +51,7 @@ def main():
 
     new_events = []
     macro_snap = state.get("macro", {}) if isinstance(state.get("macro"), dict) else {}
-    assets = {
-        "forex": [],
-        "crypto": [],
-        "commodities": [],
-        "equities_rates": [],
-    }
+    assets = {"forex": [], "crypto": [], "commodities": [], "equities_rates": []}
 
     # 1. Commodities & Energy (Brent, WTI, Gold, Silver, Copper, NatGas)
     commodities_cfg = [
@@ -88,7 +83,7 @@ def main():
         except Exception:
             pass
 
-    # 2. Global Equities, Volatility & Rates (Dow, S&P 500, Nasdaq 100, US 10Y Yield, VIX, DXY)
+    # 2. Global Equities, Volatility & Rates (Dow, S&P 500, Nasdaq 100, US 10Y, VIX, DXY)
     equities_cfg = [
         ("DOW", "^DJI", "Dow Jones", "", 1.2, "https://www.tradingview.com/symbols/DJ-DJI/"),
         ("SP500", "^GSPC", "S&P 500", "", 1.2, "https://www.tradingview.com/symbols/SPX/"),
@@ -118,7 +113,7 @@ def main():
         except Exception:
             pass
 
-    # 3. Multipolar Global & African Forex (USD vs NGN, EUR, GBP, JPY, CNY, CHF, ZAR, KES, GHS)
+    # 3. Multipolar Global & African Forex (9 pairs)
     try:
         fx = fetch_json("https://open.er-api.com/v6/latest/USD")["rates"]
         fx_pairs = [
@@ -154,7 +149,7 @@ def main():
     except Exception:
         pass
 
-    # 4. Crypto & AI-Token Complex (BTC, ETH, SOL, BNB, LINK, TAO)
+    # 4. Crypto & AI-Token Complex (6 assets)
     try:
         cg = fetch_json(
             "https://api.coingecko.com/api/v3/simple/price"
@@ -190,7 +185,7 @@ def main():
     except Exception:
         pass
 
-    # 5. Trade, Commerce & Energy Policy Rules (US Federal Register)
+    # 5. Trade, Commerce & Energy Policy Rules
     try:
         fr = fetch_json(
             "https://www.federalregister.gov/api/v1/documents.json?per_page=8"
@@ -212,7 +207,7 @@ def main():
     except Exception:
         pass
 
-    # 6. Polymarket Real-Money Regime Odds (>= 4.0% shift)
+    # 6. Polymarket Real-Money Regime Odds
     try:
         pm = fetch_json("https://gamma-api.polymarket.com/markets?active=true&closed=false&limit=10&order=volume24hr&ascending=false")
         for m in pm:
