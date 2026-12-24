@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24 08:45 UTC",
+  "updated_utc": "2026-12-24 09:04 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -7,40 +7,40 @@
     "probability": 0.72,
     "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
     "asset_slug": "sovereign-eval-gate",
-    "route_used": "gemini-legacy:gemini-4-hydrogen"
+    "route_used": "deterministic:fallback"
   },
   "macro_brief": {
-    "ticker_bar": "BRENT $87.85 | GOLD $3,669.6 | BTC $48,059.0 | ETH $1,566.82 | US10Y 5.028% | EUR 1.0678 | GBP 1.2753 | JPY 161.81 | NGN N1,398.92",
-    "eli5_story": "Imagine a giant seesaw! Tech stocks jumped super high as fear vanished, and factories grabbed copper while oil and gold rested. Because borrowing costs sit at five percent, the strong dollar pins down yen, yuan, and naira. Meanwhile, digital coins like Bitcoin and TAO sit quietly on the bench, waiting for leftover cash to spill into crypto.",
-    "multiplier_chain": "DPAS Mineral Scarcity + VIX Crush -> Copper & NDX Melt-Up + 5% US10Y -> Strong DXY Pins JPY/NGN/ZAR -> Lagging BTC/TAO Liquidity Vacuum",
+    "ticker_bar": "BRENT $88.1 | GOLD $3,669.9 | BTC $48,024.0 | ETH $1,565.31 | US10Y 5.028% | EUR 1.0678 | GBP 1.2753 | JPY 161.81 | NGN N1,398.92",
+    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.028%) set the pressure, Commodities (Brent $88.1, Gold $3,669.9, Copper) set physical costs, Multipolar Forex (EUR 1.0678, GBP 1.2753, JPY 161.81, NGN N1,398.92) shows which countries absorb the squeeze, and Crypto (BTC $48,024.0, ETH $1,565.31) acts as the 24/7 liquidity thermometer. Loudest signal: Will Variational launch a token by December 31, 2026? -> 35.6% (-4.0%)",
+    "multiplier_chain": "US 10Y & DXY Liquidity -> Forex Spread (EUR/GBP/JPY/CNY/NGN/ZAR) -> Commodities & Crypto Repricing -> Asymmetric Edge for USD/USDC Autonomous Exports",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "Tech stocks and copper rocketed as fear collapsed, while 5% bond yields held DXY strong against yen, euro, and emerging currencies; oil dipped and crypto stayed flat."
+        "insight": "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one global liquidity pump."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Chasing NDX +6% and S&P +5.8% assuming risk-free growth ignores 5.03% US10Y yields and stagnant BTC/ETH/SOL, signaling narrow industrial-AI melt-up rather than broad global liquidity expansion."
+        "insight": "Retail traders watch one chart (just BTC or just Naira) in isolation and get blindsided by US 10Y yield or Yen carry-trade unwinds."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "US critical-mineral DPAS orders spike copper +2.47%, pushing inflation expectations and 10Y yields above 5%; high dollar rates squeeze USD/JPY at 161.81 and starve high-beta crypto."
+        "insight": "When DXY and energy tighten together, physical operators face margin compression while global USD/USDC-billed autonomous software expands margins."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "Avoid assuming 15.62 VIX means safety or that TAO/LINK auto-follow Nasdaq; 5% Treasuries plus 106.33 DXY punish unhedged duration, weak EM FX like USD/NGN, and illiquid alts."
+        "insight": "Failure mode: holding unhedged single-currency risk or paying USD compute bills out of depreciating local revenue."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Yet high yields aren't killing equities\u2014capex-heavy AI and defense minerals thrive under 5% rates and falling NatGas/Brent, turning cheap energy and physical copper into Nasdaq's hidden fuel."
+        "insight": "Price software/agent outcomes in USD or x402 USDC rails, hedge operational burn via $0 serverless CI + free-tier routing (<15% compute cap)."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Pair physical bottlenecks (copper, compute, DPAS minerals) with USD cashflow while hedging USD/ZAR, GBP/USD, and USD/CNY exposure; treat dormant BTC/BNB/TAO as lagging liquidity barometers, not instant hedges."
+        "insight": "Copper + Energy tell you real AI data-center demand; TAO/BTC tell you global risk appetite; EUR/JPY/ZAR/NGN tell you cross-border purchasing power."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Audit treasury yield vs FX risk, lock copper/energy inputs, keep BTC/TAO flat until 10Y cools. Kill: US10Y >5.15% with VIX >18 or NDX reversing below 27,000."
+        "insight": "Action: Align pricing and treasury to USD/USDC rails and ship 1 high-urgency B2B workflow. Kill/pivot if zero buyer pull in 14 days."
       }
     ]
   },
@@ -114,42 +114,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$48,059",
+        "display": "$48,024",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,567",
+        "display": "$1,565",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$60.28",
+        "display": "$60.11",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$463.04",
+        "display": "$462.46",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.87",
+        "display": "$7.85",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$170.91",
+        "display": "$169.85",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -158,43 +158,43 @@
       {
         "code": "BRENT",
         "name": "Brent Crude",
-        "display": "$87.85",
-        "pct": -0.68,
+        "display": "$88.10",
+        "pct": -2.13,
         "url": "https://www.tradingview.com/symbols/TVC-UKOIL/"
       },
       {
         "code": "WTI",
         "name": "WTI Crude",
-        "display": "$80.91",
-        "pct": -0.42,
+        "display": "$81.04",
+        "pct": -0.26,
         "url": "https://www.tradingview.com/symbols/TVC-USOIL/"
       },
       {
         "code": "GOLD",
         "name": "Gold Futures",
-        "display": "$3,669.60",
-        "pct": -0.23,
+        "display": "$3,669.90",
+        "pct": -0.22,
         "url": "https://www.tradingview.com/symbols/TVC-GOLD/"
       },
       {
         "code": "SILVER",
         "name": "Silver",
-        "display": "$42.82",
-        "pct": 0.17,
+        "display": "$42.84",
+        "pct": 0.21,
         "url": "https://www.tradingview.com/symbols/TVC-SILVER/"
       },
       {
         "code": "COPPER",
         "name": "Copper (AI Grid)",
         "display": "$5.52",
-        "pct": 2.47,
+        "pct": 2.55,
         "url": "https://www.tradingview.com/symbols/COMEX-HG1!/"
       },
       {
         "code": "NATGAS",
         "name": "Natural Gas",
-        "display": "$3.13",
-        "pct": -1.54,
+        "display": "$3.09",
+        "pct": -13.55,
         "url": "https://www.tradingview.com/symbols/NYMEX-NG1!/"
       }
     ],
@@ -202,7 +202,7 @@
       {
         "code": "DOW",
         "name": "Dow Jones",
-        "display": "50,106.50",
+        "display": "50,106.46",
         "pct": 4.57,
         "url": "https://www.tradingview.com/symbols/DJ-DJI/"
       },
@@ -230,15 +230,15 @@
       {
         "code": "VIX",
         "name": "VIX Fear Index",
-        "display": "15.62",
-        "pct": -10.18,
+        "display": "15.61",
+        "pct": -10.24,
         "url": "https://www.tradingview.com/symbols/TVC-VIX/"
       },
       {
         "code": "DXY",
         "name": "US Dollar (DXY)",
-        "display": "106.33",
-        "pct": 0.04,
+        "display": "106.35",
+        "pct": 0.05,
         "url": "https://www.tradingview.com/symbols/TVC-DXY/"
       }
     ]

@@ -1,8 +1,8 @@
 {
   "version": "26.1",
-  "updated_utc": "2026-12-24 08:45 UTC",
-  "route_used": "deterministic:fallback",
-  "ticker_bar": "BRENT $87.85 | GOLD $3,669.6 | BTC $48,059.0 | US10Y 5.028% | EUR/USD 1.0678 | USD/NGN N1,398.92",
+  "updated_utc": "2026-12-24 09:07 UTC",
+  "route_used": "gemini-legacy:gemini-4-hydrogen",
+  "ticker_bar": "BRENT $88.1 | GOLD $3,669.9 | BTC $48,024.0 | US10Y 5.028% | EUR/USD 1.0678 | USD/NGN N1,398.92",
   "cross_domain_meta": {
     "headline": "Global Liquidity, Energy & FX Friction Multiplies Autonomous USD/USDC Software Leverage",
     "eli5": "When interest rates, fuel, power grids, and global currencies tighten at once, slow manual businesses lose margin. Small, cloud-hosted AI systems that run for pennies and settle in USD or USDC jump ahead like speedboats passing cargo ships.",
@@ -38,7 +38,7 @@
       "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
       "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
-      "eli5": "Bond yields (5.028%) set money pressure, Oil ($87.85) & Gold ($3,669.6) price physical reality, Global Forex (EUR 1.0678, NGN N1,398.92) distributes the squeeze, and Crypto (BTC $48,059.0) measures 24/7 risk appetite. Loudest trigger: [Commerce Department] Reef Fish Fishery of the Gulf of America; Amendment 58B",
+      "eli5": "Bond yields (5.028%) set money pressure, Oil ($88.1) & Gold ($3,669.9) price physical reality, Global Forex (EUR 1.0678, NGN N1,398.92) distributes the squeeze, and Crypto (BTC $48,024.0) measures 24/7 risk appetite. Loudest trigger: Will Variational launch a token by December 31, 2026? -> 35.6% (-4.0%)",
       "domino": [
         "US 10Y & DXY",
         "Multipolar Forex",
