@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25 04:40 UTC",
+  "updated_utc": "2026-12-25 13:03 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -7,40 +7,40 @@
     "probability": 0.72,
     "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
     "asset_slug": "sovereign-eval-gate",
-    "route_used": "gemini-legacy:gemini-4-hydrogen"
+    "route_used": "deterministic:fallback"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $88.22 | GOLD $3,646.7 | BTC $49,515.0 | ETH $1,569.01 | US10Y 5.028% | EUR 1.0704 | GBP 1.2782 | JPY 161.93 | NGN N1,395.7",
-    "eli5_story": "Cheap gas and oil give factory builders extra allowance! So stock markets jump while fear melts away. Meanwhile, the Dollar eases against global currencies from Euro and Pound to Yuan, Yen, Naira, and Rand, letting Gold, Silver, and Copper climb. Even while digital coins like Bitcoin, Ether, and TAO nap for the holidays, 5% bond rates quietly stand guard.",
-    "multiplier_chain": "Energy Deflation (NatGas/Brent/WTI) -> Equity Surge & VIX Crush -> DXY Softening (EUR/GBP/CNY/NGN/ZAR) -> Hard Metals & Crypto Catch-Up Bid",
+    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.028%) set the pressure, Commodities (Brent $88.22, Gold $3,646.7, Copper) set physical costs, Multipolar Forex (EUR 1.0704, GBP 1.2782, JPY 161.93, NGN N1,395.7) shows which countries absorb the squeeze, and Crypto (BTC $49,515.0, ETH $1,569.01) acts as the 24/7 liquidity thermometer. Loudest signal: USD/CHF (Swiss Franc) shifted to 0.86 (-1.15%)",
+    "multiplier_chain": "US 10Y & DXY Liquidity -> Forex Spread (EUR/GBP/JPY/CNY/NGN/ZAR) -> Commodities & Crypto Repricing -> Asymmetric Edge for USD/USDC Autonomous Exports",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "Crashing NatGas (-10.7%), Brent (-2.6%), and WTI (-1.2%) slash energy costs, fueling a +3% equity surge and VIX crush while flat BTC pauses near $50K."
+        "insight": "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one global liquidity pump."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Chasing Dow, S&P, and Nasdaq highs blindly while ignoring US10Y breaking 5.028% and USD/CHF plunging 1.15% as smart capital quietly buys Swiss Franc safety."
+        "insight": "Retail traders watch one chart (just BTC or just Naira) in isolation and get blindsided by US 10Y yield or Yen carry-trade unwinds."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "Energy deflation lifts Copper (+1.8%), Silver (+1.97%), and Gold, softening DXY so EUR, GBP, CNY, NGN, and ZAR strengthen while USD/JPY holds weak at 161.93."
+        "insight": "When DXY and energy tighten together, physical operators face margin compression while global USD/USDC-billed autonomous software expands margins."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "To blow up, leverage long stocks at VIX 14.8, ignore 5% yields, and market-buy illiquid holiday crypto (BTC, ETH, SOL, BNB, LINK, TAO) blindly."
+        "insight": "Failure mode: holding unhedged single-currency risk or paying USD compute bills out of depreciating local revenue."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Yet 5% bond yields needn't crash growth immediately; tumbling energy acts as an instant global tax cut sustaining metals, AI compute, and crypto odds."
+        "insight": "Price software/agent outcomes in USD or x402 USDC rails, hedge operational burn via $0 serverless CI + free-tier routing (<15% compute cap)."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Just like Variational token odds crashed (-49.4%) overnight, holiday thinness masks regime shifts; monitor Polymarket BTC odds and Copper/Gold ratios as early telemetry."
+        "insight": "Copper + Energy tell you real AI data-center demand; TAO/BTC tell you global risk appetite; EUR/JPY/ZAR/NGN tell you cross-border purchasing power."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Lock USD AI infrastructure pricing while energy drops; scale cautiously into TAO, LINK, and BTC dips. Kill thesis if US10Y tops 5.15% or VIX exceeds 18."
+        "insight": "Action: Align pricing and treasury to USD/USDC rails and ship 1 high-urgency B2B workflow. Kill/pivot if zero buyer pull in 14 days."
       }
     ]
   },
