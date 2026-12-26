@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 14:34 UTC",
+  "updated_utc": "2026-12-26 19:13 UTC",
   "shock_count": 1,
   "macro_snapshot": {
     "BRENT": {
@@ -87,27 +87,27 @@
       "pct": 0.0
     },
     "BTC": {
-      "price": 49339.0,
+      "price": 49394.0,
       "pct": 0.0
     },
     "ETH": {
-      "price": 1575.44,
+      "price": 1575.51,
       "pct": 0.0
     },
     "SOL": {
-      "price": 60.1,
+      "price": 60.14,
       "pct": 0.0
     },
     "BNB": {
-      "price": 465.53,
+      "price": 466.13,
       "pct": 0.0
     },
     "LINK": {
-      "price": 7.81,
+      "price": 7.82,
       "pct": 0.0
     },
     "TAO": {
-      "price": 177.8,
+      "price": 181.67,
       "pct": 0.0
     }
   },
@@ -181,42 +181,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$49,339",
+        "display": "$49,394",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,575",
+        "display": "$1,576",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$60.10",
+        "display": "$60.14",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$465.53",
+        "display": "$466.13",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.81",
+        "display": "$7.82",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$177.80",
+        "display": "$181.67",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -311,6 +311,12 @@
     ]
   },
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-26 19:13 UTC",
+      "title": "Will Liverpool FC win on 2026-12-26? -> 32.5% (-33.0%)",
+      "url": "https://polymarket.com/event/epl-hul-liv-2026-12-26-liv"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-26 14:34 UTC",

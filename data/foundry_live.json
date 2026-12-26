@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 18:37 UTC",
+  "updated_utc": "2026-12-26 19:13 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -7,40 +7,40 @@
     "probability": 0.72,
     "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
     "asset_slug": "sovereign-eval-gate",
-    "route_used": "gemini-interactions:gemini-4-hydrogen"
+    "route_used": "gemini-legacy:gemini-4-hydrogen"
   },
   "macro_brief": {
-    "ticker_bar": "BRENT $88.22 | GOLD $3,646.7 | BTC $49,339.0 | ETH $1,575.44 | US10Y 5.028% | EUR 1.07 | GBP 1.2789 | JPY 161.89 | NGN N1,395.4",
-    "eli5_story": "Think of money like water in four connected pools. When scary news fades, gas and oil prices drop, making factories happy so stock playgrounds jump up and fear shrinks. Higher interest rates make dollar tickets heavy, stretching yen and naira ropes, while shiny metals climb. Meanwhile, digital coins like Bitcoin and TAO sit quiet, waiting to catch the leftover splash.",
-    "multiplier_chain": "Fading Cuba War Odds -> Energy & VIX Collapse -> Equities & Metals Surge Over 5% 10Y -> Frozen Crypto & Stretched FX Reprice",
+    "ticker_bar": "BRENT $88.22 | GOLD $3,646.7 | BTC $49,394.0 | ETH $1,575.51 | US10Y 5.028% | EUR 1.07 | GBP 1.2789 | JPY 161.89 | NGN N1,395.4",
+    "eli5_story": "Cheaper oil and gas give factories cheap fuel, making stocks zoom and fear vanish while copper and gold shine! Even with US loan costs above 5%, the mighty dollar and world currencies from yen to naira sit calm. Meanwhile, digital tokens like Bitcoin and AI coin TAO take a quiet nap, waiting to see if this boom is real.",
+    "multiplier_chain": "Falling Energy & Cuba Odds -> VIX Crush & Stock Surge -> 5.03% 10Y Yield + Metal Rally -> Frozen Crypto & Stretched FX Carry",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "Energy drops (NatGas -10.7%, Brent -2.6%, WTI -1.2%) and VIX plunges (-12.8%) as war odds fade, fueling a Dow/S&P/Nasdaq boom while crypto sleeps flat."
+        "insight": "Energy plunged and war-odds faded, sparking a huge stock melt-up and VIX crash. Copper and gold rose together, while FX and crypto stayed frozen."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Chasing S&P (7,430) and Nasdaq (28,003) blindly while ignoring US 10Y breaching 5.03% and metals rising (Gold 3647, Copper 5.51), assuming cheap oil erases tight money."
+        "insight": "Chasing 7430 S&P highs assuming 14.8 VIX guarantees safety, ignoring US10Y breaking 5.03% and stalled crypto liquidity across BTC, ETH, SOL, and TAO."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "A 5.03% US10Y with DXY at 106.06 squeezes USD/JPY (161.89) and EM FX (USD/NGN 1395, USD/ZAR 17.73), draining global dollar liquidity away from speculative assets."
+        "insight": "Cheaper NatGas and Brent cut input costs, lifting Dow and Copper, but 5.03% yields plus 161.89 USD/JPY squeeze leveraged tech and emerging FX."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "Guarantee failure by ignoring that BTC (49.3k), ETH, SOL, BNB, LINK, and TAO printed zero gains during a +3% equity surge\u2014exposing severe institutional crypto-liquidity exhaustion."
+        "insight": "What breaks this rally? Energy snapping back on geopolitics or 5%+ yields draining cash from Dow/NDX into bonds, exposing flat BTC, LINK, and EM currencies."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Yet flat crypto alongside Silver (+2%), Copper (+1.8%), strong USD/CNY (6.69), and USD/CHF (0.86) signals non-dollar capital quietly accumulating real and decentralized compute assets."
+        "insight": "If 5.03% yields and $3646 Gold coexist with booming S&P and Copper, nominal growth is reflating\u2014forcing unhedged cash and flat crypto into late catch-up."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Cheap NatGas/oil lowers physical energy bottlenecks while 5% rates hike capital costs; AI founders must shift from equity-burn blitzscaling to high-margin, multi-currency cashflow engines."
+        "insight": "Apply energy-to-compute arbitrage: lock low power-cost contracts now while NatGas drops 10.7%, funding GPU/AI ops before 5% capital costs squeeze competitors."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Sweep EUR/GBP/CHF treasury buffers, hedge NGN/ZAR/JPY revenue, and track TAO/BTC catch-up divergence. Kill risk-on posture immediately if US10Y tops 5.20% or VIX reclaims 18."
+        "insight": "Overweight copper-linked industrials and lock USD/NGN, USD/ZAR payables; trim beta if US10Y tops 5.15% or VIX reclaims 18, killing complacency trades immediately."
       }
     ]
   },
@@ -114,42 +114,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$49,339",
+        "display": "$49,394",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,575",
+        "display": "$1,576",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$60.10",
+        "display": "$60.14",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$465.53",
+        "display": "$466.13",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.81",
+        "display": "$7.82",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$177.80",
+        "display": "$181.67",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
