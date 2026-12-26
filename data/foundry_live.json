@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 14:34 UTC",
+  "updated_utc": "2026-12-26 18:37 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -7,40 +7,40 @@
     "probability": 0.72,
     "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
     "asset_slug": "sovereign-eval-gate",
-    "route_used": "gemini-legacy:gemini-3.8-flash"
+    "route_used": "gemini-interactions:gemini-4-hydrogen"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $88.22 | GOLD $3,646.7 | BTC $49,339.0 | ETH $1,575.44 | US10Y 5.028% | EUR 1.07 | GBP 1.2789 | JPY 161.89 | NGN N1,395.4",
-    "eli5_story": "Imagine a four-way tug-of-war. Cheap fuel from plunging oil and gas lets stock-market machines party without fear. But the bank's piggy-bank interest rate stays frozen at 5%, starving crypto toys and foreign money of fresh cash, while heavy metals like copper and silver jump to feed hungry, real-world computer factories.",
-    "multiplier_chain": "Crashing Energy Input Costs -> S&P Equity Multiple Expansion -> Elevated 5% US10Y Yields Strangle Crypto Flow -> Capital Concentrates into Physical AI Hardware (Copper/Silver)",
+    "eli5_story": "Think of money like water in four connected pools. When scary news fades, gas and oil prices drop, making factories happy so stock playgrounds jump up and fear shrinks. Higher interest rates make dollar tickets heavy, stretching yen and naira ropes, while shiny metals climb. Meanwhile, digital coins like Bitcoin and TAO sit quiet, waiting to catch the leftover splash.",
+    "multiplier_chain": "Fading Cuba War Odds -> Energy & VIX Collapse -> Equities & Metals Surge Over 5% 10Y -> Frozen Crypto & Stretched FX Reprice",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "Cheap fuel supercharges corporate earnings today, even though 5% interest rates quietly drain liquidity from digital tokens and emerging market currencies."
+        "insight": "Energy drops (NatGas -10.7%, Brent -2.6%, WTI -1.2%) and VIX plunges (-12.8%) as war odds fade, fueling a Dow/S&P/Nasdaq boom while crypto sleeps flat."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Chasing the low-volatility equity rally while ignoring 5% benchmark yields; mistaking localized energy cost deflation for systemic central bank easing."
+        "insight": "Chasing S&P (7,430) and Nasdaq (28,003) blindly while ignoring US 10Y breaching 5.03% and metals rising (Gold 3647, Copper 5.51), assuming cheap oil erases tight money."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "Cratering natural gas drastically reduces datacenter operating overhead, directly channeling industrial balance sheets into copper and silver over speculative crypto assets."
+        "insight": "A 5.03% US10Y with DXY at 106.06 squeezes USD/JPY (161.89) and EM FX (USD/NGN 1395, USD/ZAR 17.73), draining global dollar liquidity away from speculative assets."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "To ruin your balance sheet, lock working capital into zero-yielding digital tokens while risk-free debt pays an uncontested five percent."
+        "insight": "Guarantee failure by ignoring that BTC (49.3k), ETH, SOL, BNB, LINK, and TAO printed zero gains during a +3% equity surge\u2014exposing severe institutional crypto-liquidity exhaustion."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Sustained high rates will eventually fracture sovereign debt rollover, forcing sudden emergency liquidity injections that will violently catapult gold and hard money."
+        "insight": "Yet flat crypto alongside Silver (+2%), Copper (+1.8%), strong USD/CNY (6.69), and USD/CHF (0.86) signals non-dollar capital quietly accumulating real and decentralized compute assets."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Mirror industrial grid strategies: redirect operational cash flow freed by dropping gas prices into physical compute infrastructure and hard metallic collateral."
+        "insight": "Cheap NatGas/oil lowers physical energy bottlenecks while 5% rates hike capital costs; AI founders must shift from equity-burn blitzscaling to high-margin, multi-currency cashflow engines."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Action: Allocate surplus capital to cash-yielding short Treasuries and copper producers. Kill: Terminate all leveraged crypto positions underperforming the 5% risk-free hurdle."
+        "insight": "Sweep EUR/GBP/CHF treasury buffers, hedge NGN/ZAR/JPY revenue, and track TAO/BTC catch-up divergence. Kill risk-on posture immediately if US10Y tops 5.20% or VIX reclaims 18."
       }
     ]
   },
