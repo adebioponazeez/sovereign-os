@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 07:34 UTC",
+  "updated_utc": "2026-12-26 14:34 UTC",
   "shock_count": 1,
   "macro_snapshot": {
     "BRENT": {
@@ -87,19 +87,19 @@
       "pct": 0.0
     },
     "BTC": {
-      "price": 49015.0,
+      "price": 49339.0,
       "pct": 0.0
     },
     "ETH": {
-      "price": 1559.16,
+      "price": 1575.44,
       "pct": 0.0
     },
     "SOL": {
-      "price": 59.75,
+      "price": 60.1,
       "pct": 0.0
     },
     "BNB": {
-      "price": 463.25,
+      "price": 465.53,
       "pct": 0.0
     },
     "LINK": {
@@ -107,7 +107,7 @@
       "pct": 0.0
     },
     "TAO": {
-      "price": 171.19,
+      "price": 177.8,
       "pct": 0.0
     }
   },
@@ -181,28 +181,28 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$49,015",
+        "display": "$49,339",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,559",
+        "display": "$1,575",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$59.75",
+        "display": "$60.10",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$463.25",
+        "display": "$465.53",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
@@ -216,7 +216,7 @@
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$171.19",
+        "display": "$177.80",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -311,6 +311,12 @@
     ]
   },
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-26 14:34 UTC",
+      "title": "Will the U.S. invade Cuba in 2026? -> 8.5% (-10.2%)",
+      "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026"
+    },
     {
       "type": "ODDS_SHOCK",
       "time": "2026-12-26 07:34 UTC",

@@ -25,7 +25,7 @@
     "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506": 87.5,
     "will-spider-man-die-in-avengers-doomsday-20260701214259199": 0.1,
     "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": 1.0,
-    "us-strike-on-cuba-by-december-31": 18.4,
+    "us-strike-on-cuba-by-december-31": 19.8,
     "cfb-wyom-tulane-2026-12-24": 92.5,
     "will-satoshi-move-any-bitcoin-in-2026": 0.9,
     "will-bitcoin-reach-50k-in-december-2026-from-december-10": 85.7,
@@ -40,11 +40,18 @@
     "will-ric-zemmour-win-the-2027-french-presidential-election": 0.1,
     "nba-okc-min-2026-12-25-spread-home-4pt5": 46.5,
     "nba-okc-min-2026-12-25-total-223pt5": 49.5,
-    "will-the-us-invade-cuba-in-2026": 18.7,
-    "epl-hul-liv-2026-12-26-liv": 64.5,
+    "will-the-us-invade-cuba-in-2026": 8.5,
+    "epl-hul-liv-2026-12-26-liv": 65.5,
     "will-china-invade-taiwan-before-2027": 0.2,
     "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249": 0.1,
-    "epl-hul-liv-2026-12-26-hul": 14.5
+    "epl-hul-liv-2026-12-26-hul": 14.5,
+    "epl-ast-lee-2026-12-26-ast": 100.0,
+    "epl-ast-lee-2026-12-26-total-3pt5": 0.1,
+    "epl-tot-bou-2026-12-26-total-2pt5": 56.5,
+    "dota2-rise1-frogli-2026-12-26": 100.0,
+    "epl-ast-lee-2026-12-26-total-2pt5": 0.1,
+    "epl-eve-sun-2026-12-26-eve": 53.5,
+    "will-john-mcentee-win-the-2028-us-presidential-election": 4.9
   },
   "rules": [
     "2026-26220",
@@ -60,12 +67,12 @@
     "2026-26297"
   ],
   "markets": {
-    "BTC": 49015.0,
-    "ETH": 1559.16,
-    "SOL": 59.75,
-    "BNB": 463.25,
+    "BTC": 49339.0,
+    "ETH": 1575.44,
+    "SOL": 60.1,
+    "BNB": 465.53,
     "LINK": 7.81,
-    "TAO": 171.19
+    "TAO": 177.8
   },
   "macro": {
     "BRENT": {
@@ -153,19 +160,19 @@
       "pct": 0.0
     },
     "BTC": {
-      "price": 49015.0,
+      "price": 49339.0,
       "pct": 0.0
     },
     "ETH": {
-      "price": 1559.16,
+      "price": 1575.44,
       "pct": 0.0
     },
     "SOL": {
-      "price": 59.75,
+      "price": 60.1,
       "pct": 0.0
     },
     "BNB": {
-      "price": 463.25,
+      "price": 465.53,
       "pct": 0.0
     },
     "LINK": {
@@ -173,7 +180,7 @@
       "pct": 0.0
     },
     "TAO": {
-      "price": 171.19,
+      "price": 177.8,
       "pct": 0.0
     }
   },
@@ -247,28 +254,28 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$49,015",
+        "display": "$49,339",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,559",
+        "display": "$1,575",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$59.75",
+        "display": "$60.10",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$463.25",
+        "display": "$465.53",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
@@ -282,7 +289,7 @@
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$171.19",
+        "display": "$177.80",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }

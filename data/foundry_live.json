@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 12:26 UTC",
+  "updated_utc": "2026-12-26 14:34 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -7,40 +7,40 @@
     "probability": 0.72,
     "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
     "asset_slug": "sovereign-eval-gate",
-    "route_used": "deterministic:fallback"
+    "route_used": "gemini-legacy:gemini-3.8-flash"
   },
   "macro_brief": {
-    "ticker_bar": "BRENT $88.22 | GOLD $3,646.7 | BTC $49,015.0 | ETH $1,559.16 | US10Y 5.028% | EUR 1.07 | GBP 1.2789 | JPY 161.89 | NGN N1,395.4",
-    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.028%) set the pressure, Commodities (Brent $88.22, Gold $3,646.7, Copper) set physical costs, Multipolar Forex (EUR 1.07, GBP 1.2789, JPY 161.89, NGN N1,395.4) shows which countries absorb the squeeze, and Crypto (BTC $49,015.0, ETH $1,559.16) acts as the 24/7 liquidity thermometer. Loudest signal: Will the U.S. invade Cuba in 2026? -> 18.7% (+13.0%)",
-    "multiplier_chain": "US 10Y & DXY Liquidity -> Forex Spread (EUR/GBP/JPY/CNY/NGN/ZAR) -> Commodities & Crypto Repricing -> Asymmetric Edge for USD/USDC Autonomous Exports",
+    "ticker_bar": "BRENT $88.22 | GOLD $3,646.7 | BTC $49,339.0 | ETH $1,575.44 | US10Y 5.028% | EUR 1.07 | GBP 1.2789 | JPY 161.89 | NGN N1,395.4",
+    "eli5_story": "Imagine a four-way tug-of-war. Cheap fuel from plunging oil and gas lets stock-market machines party without fear. But the bank's piggy-bank interest rate stays frozen at 5%, starving crypto toys and foreign money of fresh cash, while heavy metals like copper and silver jump to feed hungry, real-world computer factories.",
+    "multiplier_chain": "Crashing Energy Input Costs -> S&P Equity Multiple Expansion -> Elevated 5% US10Y Yields Strangle Crypto Flow -> Capital Concentrates into Physical AI Hardware (Copper/Silver)",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one global liquidity pump."
+        "insight": "Cheap fuel supercharges corporate earnings today, even though 5% interest rates quietly drain liquidity from digital tokens and emerging market currencies."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Retail traders watch one chart (just BTC or just Naira) in isolation and get blindsided by US 10Y yield or Yen carry-trade unwinds."
+        "insight": "Chasing the low-volatility equity rally while ignoring 5% benchmark yields; mistaking localized energy cost deflation for systemic central bank easing."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "When DXY and energy tighten together, physical operators face margin compression while global USD/USDC-billed autonomous software expands margins."
+        "insight": "Cratering natural gas drastically reduces datacenter operating overhead, directly channeling industrial balance sheets into copper and silver over speculative crypto assets."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "Failure mode: holding unhedged single-currency risk or paying USD compute bills out of depreciating local revenue."
+        "insight": "To ruin your balance sheet, lock working capital into zero-yielding digital tokens while risk-free debt pays an uncontested five percent."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Price software/agent outcomes in USD or x402 USDC rails, hedge operational burn via $0 serverless CI + free-tier routing (<15% compute cap)."
+        "insight": "Sustained high rates will eventually fracture sovereign debt rollover, forcing sudden emergency liquidity injections that will violently catapult gold and hard money."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Copper + Energy tell you real AI data-center demand; TAO/BTC tell you global risk appetite; EUR/JPY/ZAR/NGN tell you cross-border purchasing power."
+        "insight": "Mirror industrial grid strategies: redirect operational cash flow freed by dropping gas prices into physical compute infrastructure and hard metallic collateral."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Action: Align pricing and treasury to USD/USDC rails and ship 1 high-urgency B2B workflow. Kill/pivot if zero buyer pull in 14 days."
+        "insight": "Action: Allocate surplus capital to cash-yielding short Treasuries and copper producers. Kill: Terminate all leveraged crypto positions underperforming the 5% risk-free hurdle."
       }
     ]
   },
@@ -114,28 +114,28 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$49,015",
+        "display": "$49,339",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,559",
+        "display": "$1,575",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$59.75",
+        "display": "$60.10",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$463.25",
+        "display": "$465.53",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
@@ -149,7 +149,7 @@
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$171.19",
+        "display": "$177.80",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
