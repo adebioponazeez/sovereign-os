@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 04:36 UTC",
+  "updated_utc": "2026-12-26 07:34 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -10,8 +10,8 @@
     "route_used": "deterministic:fallback"
   },
   "macro_brief": {
-    "ticker_bar": "BRENT $88.22 | GOLD $3,646.7 | BTC $49,983.0 | ETH $1,591.17 | US10Y 5.028% | EUR 1.07 | GBP 1.2789 | JPY 161.89 | NGN N1,395.4",
-    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.028%) set the pressure, Commodities (Brent $88.22, Gold $3,646.7, Copper) set physical costs, Multipolar Forex (EUR 1.07, GBP 1.2789, JPY 161.89, NGN N1,395.4) shows which countries absorb the squeeze, and Crypto (BTC $49,983.0, ETH $1,591.17) acts as the 24/7 liquidity thermometer. Loudest signal: TAO (Bittensor (AI)) moved to $178.41 (24h +0.00%)",
+    "ticker_bar": "BRENT $88.22 | GOLD $3,646.7 | BTC $49,015.0 | ETH $1,559.16 | US10Y 5.028% | EUR 1.07 | GBP 1.2789 | JPY 161.89 | NGN N1,395.4",
+    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.028%) set the pressure, Commodities (Brent $88.22, Gold $3,646.7, Copper) set physical costs, Multipolar Forex (EUR 1.07, GBP 1.2789, JPY 161.89, NGN N1,395.4) shows which countries absorb the squeeze, and Crypto (BTC $49,015.0, ETH $1,559.16) acts as the 24/7 liquidity thermometer. Loudest signal: Will the U.S. invade Cuba in 2026? -> 18.7% (+13.0%)",
     "multiplier_chain": "US 10Y & DXY Liquidity -> Forex Spread (EUR/GBP/JPY/CNY/NGN/ZAR) -> Commodities & Crypto Repricing -> Asymmetric Edge for USD/USDC Autonomous Exports",
     "layers": [
       {
@@ -50,28 +50,28 @@
         "code": "USD/NGN",
         "name": "Nigeria Naira",
         "display": "1,395.40",
-        "pct": -0.02,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDNGN/"
       },
       {
         "code": "EUR/USD",
         "name": "Euro",
         "display": "1.0700",
-        "pct": -0.04,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/EURUSD/"
       },
       {
         "code": "GBP/USD",
         "name": "British Pound",
         "display": "1.2789",
-        "pct": 0.05,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/GBPUSD/"
       },
       {
         "code": "USD/JPY",
         "name": "Japanese Yen",
         "display": "161.89",
-        "pct": -0.02,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDJPY/"
       },
       {
@@ -92,21 +92,21 @@
         "code": "USD/ZAR",
         "name": "S. Africa Rand",
         "display": "17.73",
-        "pct": -0.06,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDZAR/"
       },
       {
         "code": "USD/KES",
         "name": "Kenya Shilling",
         "display": "129.99",
-        "pct": 0.02,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDKES/"
       },
       {
         "code": "USD/GHS",
         "name": "Ghana Cedi",
         "display": "12.06",
-        "pct": 0.08,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDGHS/"
       }
     ],
@@ -114,42 +114,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$49,983",
+        "display": "$49,015",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,591",
+        "display": "$1,559",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$61.38",
+        "display": "$59.75",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$467.73",
+        "display": "$463.25",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.97",
+        "display": "$7.81",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$178.41",
+        "display": "$171.19",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
