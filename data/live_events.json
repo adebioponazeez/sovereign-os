@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-25 01:59 UTC",
-  "shock_count": 3,
+  "updated_utc": "2026-12-26 01:26 UTC",
+  "shock_count": 2,
   "macro_snapshot": {
     "BRENT": {
       "price": 88.22,
@@ -44,70 +44,70 @@
     },
     "VIX": {
       "price": 14.82,
-      "pct": -14.78
+      "pct": -12.82
     },
     "DXY": {
       "price": 106.06,
       "pct": -0.09
     },
     "USDNGN": {
-      "price": 1395.7,
-      "pct": -0.23
+      "price": 1395.4,
+      "pct": -0.02
     },
     "EURUSD": {
-      "price": 1.0704,
-      "pct": 0.24
+      "price": 1.07,
+      "pct": -0.04
     },
     "GBPUSD": {
-      "price": 1.2782,
-      "pct": 0.23
+      "price": 1.2789,
+      "pct": 0.05
     },
     "USDJPY": {
-      "price": 161.93,
-      "pct": 0.07
+      "price": 161.89,
+      "pct": -0.02
     },
     "USDCNY": {
       "price": 6.69,
-      "pct": -0.3
+      "pct": 0.0
     },
     "USDCHF": {
       "price": 0.86,
-      "pct": -1.15
-    },
-    "USDZAR": {
-      "price": 17.74,
-      "pct": -0.28
-    },
-    "USDKES": {
-      "price": 129.96,
-      "pct": -0.17
-    },
-    "USDGHS": {
-      "price": 12.05,
       "pct": 0.0
     },
+    "USDZAR": {
+      "price": 17.73,
+      "pct": -0.06
+    },
+    "USDKES": {
+      "price": 129.99,
+      "pct": 0.02
+    },
+    "USDGHS": {
+      "price": 12.06,
+      "pct": 0.08
+    },
     "BTC": {
-      "price": 49515.0,
+      "price": 49983.0,
       "pct": 0.0
     },
     "ETH": {
-      "price": 1569.01,
+      "price": 1591.17,
       "pct": 0.0
     },
     "SOL": {
-      "price": 61.43,
+      "price": 61.38,
       "pct": 0.0
     },
     "BNB": {
-      "price": 464.55,
+      "price": 467.73,
       "pct": 0.0
     },
     "LINK": {
-      "price": 7.96,
+      "price": 7.97,
       "pct": 0.0
     },
     "TAO": {
-      "price": 168.25,
+      "price": 178.41,
       "pct": 0.0
     }
   },
@@ -116,64 +116,64 @@
       {
         "code": "USD/NGN",
         "name": "Nigeria Naira",
-        "display": "1,395.70",
-        "pct": -0.23,
+        "display": "1,395.40",
+        "pct": -0.02,
         "url": "https://www.tradingview.com/symbols/USDNGN/"
       },
       {
         "code": "EUR/USD",
         "name": "Euro",
-        "display": "1.0704",
-        "pct": 0.24,
+        "display": "1.0700",
+        "pct": -0.04,
         "url": "https://www.tradingview.com/symbols/EURUSD/"
       },
       {
         "code": "GBP/USD",
         "name": "British Pound",
-        "display": "1.2782",
-        "pct": 0.23,
+        "display": "1.2789",
+        "pct": 0.05,
         "url": "https://www.tradingview.com/symbols/GBPUSD/"
       },
       {
         "code": "USD/JPY",
         "name": "Japanese Yen",
-        "display": "161.93",
-        "pct": 0.07,
+        "display": "161.89",
+        "pct": -0.02,
         "url": "https://www.tradingview.com/symbols/USDJPY/"
       },
       {
         "code": "USD/CNY",
         "name": "Chinese Yuan",
         "display": "6.69",
-        "pct": -0.3,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDCNY/"
       },
       {
         "code": "USD/CHF",
         "name": "Swiss Franc",
         "display": "0.86",
-        "pct": -1.15,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDCHF/"
       },
       {
         "code": "USD/ZAR",
         "name": "S. Africa Rand",
-        "display": "17.74",
-        "pct": -0.28,
+        "display": "17.73",
+        "pct": -0.06,
         "url": "https://www.tradingview.com/symbols/USDZAR/"
       },
       {
         "code": "USD/KES",
         "name": "Kenya Shilling",
-        "display": "129.96",
-        "pct": -0.17,
+        "display": "129.99",
+        "pct": 0.02,
         "url": "https://www.tradingview.com/symbols/USDKES/"
       },
       {
         "code": "USD/GHS",
         "name": "Ghana Cedi",
-        "display": "12.05",
-        "pct": 0.0,
+        "display": "12.06",
+        "pct": 0.08,
         "url": "https://www.tradingview.com/symbols/USDGHS/"
       }
     ],
@@ -181,42 +181,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$49,515",
+        "display": "$49,983",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,569",
+        "display": "$1,591",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$61.43",
+        "display": "$61.38",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$464.55",
+        "display": "$467.73",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.96",
+        "display": "$7.97",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$168.25",
+        "display": "$178.41",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -298,7 +298,7 @@
         "code": "VIX",
         "name": "VIX Fear Index",
         "display": "14.82",
-        "pct": -14.78,
+        "pct": -12.82,
         "url": "https://www.tradingview.com/symbols/TVC-VIX/"
       },
       {
@@ -311,6 +311,18 @@
     ]
   },
   "events": [
+    {
+      "type": "CRYPTO_SHOCK",
+      "time": "2026-12-26 01:26 UTC",
+      "title": "TAO (Bittensor (AI)) moved to $178.41 (24h +0.00%)",
+      "url": "https://www.tradingview.com/symbols/TAOUSD/"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2026-12-26 01:26 UTC",
+      "title": "US strike on Cuba by December 31? -> 21.6% (+14.2%)",
+      "url": "https://polymarket.com/event/us-strike-on-cuba-by-december-31"
+    },
     {
       "type": "FOREX_MOVE",
       "time": "2026-12-25 01:59 UTC",
