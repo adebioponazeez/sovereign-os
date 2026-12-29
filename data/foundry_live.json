@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 09:05 UTC",
+  "updated_utc": "2026-12-29 16:55 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -10,8 +10,8 @@
     "route_used": "deterministic:fallback"
   },
   "macro_brief": {
-    "ticker_bar": "BRENT $88.72 | GOLD $3,633.6 | BTC $48,666.0 | ETH $1,560.47 | US10Y 5.036% | EUR 1.0679 | GBP 1.2774 | JPY 162.57 | NGN N1,396.69",
-    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.036%) set the pressure, Commodities (Brent $88.72, Gold $3,633.6, Copper) set physical costs, Multipolar Forex (EUR 1.0679, GBP 1.2774, JPY 162.57, NGN N1,396.69) shows which countries absorb the squeeze, and Crypto (BTC $48,666.0, ETH $1,560.47) acts as the 24/7 liquidity thermometer. Loudest signal: Israel military action against Lebanon on December 29? -> 32.5% (-20.0%)",
+    "ticker_bar": "BRENT $87.94 | GOLD $3,568.3 | BTC $48,193.0 | ETH $1,542.57 | US10Y 5.056% | EUR 1.0679 | GBP 1.2774 | JPY 162.57 | NGN N1,396.69",
+    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.056%) set the pressure, Commodities (Brent $87.94, Gold $3,568.3, Copper) set physical costs, Multipolar Forex (EUR 1.0679, GBP 1.2774, JPY 162.57, NGN N1,396.69) shows which countries absorb the squeeze, and Crypto (BTC $48,193.0, ETH $1,542.57) acts as the 24/7 liquidity thermometer. Loudest signal: Gold Futures moved to $3,568.30 (-1.39%)",
     "multiplier_chain": "US 10Y & DXY Liquidity -> Forex Spread (EUR/GBP/JPY/CNY/NGN/ZAR) -> Commodities & Crypto Repricing -> Asymmetric Edge for USD/USDC Autonomous Exports",
     "layers": [
       {
@@ -114,42 +114,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$48,666",
+        "display": "$48,193",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,560",
+        "display": "$1,543",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$59.86",
+        "display": "$59.62",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$462.22",
+        "display": "$458.09",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.64",
+        "display": "$7.49",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$177.05",
+        "display": "$175.85",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -158,43 +158,43 @@
       {
         "code": "BRENT",
         "name": "Brent Crude",
-        "display": "$88.72",
-        "pct": -2.13,
+        "display": "$87.94",
+        "pct": -2.99,
         "url": "https://www.tradingview.com/symbols/TVC-UKOIL/"
       },
       {
         "code": "WTI",
         "name": "WTI Crude",
-        "display": "$80.81",
-        "pct": -0.59,
+        "display": "$79.69",
+        "pct": -1.97,
         "url": "https://www.tradingview.com/symbols/TVC-USOIL/"
       },
       {
         "code": "GOLD",
         "name": "Gold Futures",
-        "display": "$3,633.60",
-        "pct": 0.41,
+        "display": "$3,568.30",
+        "pct": -1.39,
         "url": "https://www.tradingview.com/symbols/TVC-GOLD/"
       },
       {
         "code": "SILVER",
         "name": "Silver",
-        "display": "$43.05",
-        "pct": 3.84,
+        "display": "$41.60",
+        "pct": 0.34,
         "url": "https://www.tradingview.com/symbols/TVC-SILVER/"
       },
       {
         "code": "COPPER",
         "name": "Copper (AI Grid)",
-        "display": "$5.51",
-        "pct": 1.84,
+        "display": "$5.45",
+        "pct": 0.71,
         "url": "https://www.tradingview.com/symbols/COMEX-HG1!/"
       },
       {
         "code": "NATGAS",
         "name": "Natural Gas",
-        "display": "$2.76",
-        "pct": -22.18,
+        "display": "$2.78",
+        "pct": -21.65,
         "url": "https://www.tradingview.com/symbols/NYMEX-NG1!/"
       }
     ],
@@ -202,43 +202,43 @@
       {
         "code": "DOW",
         "name": "Dow Jones",
-        "display": "50,481.92",
-        "pct": 1.83,
+        "display": "50,425.65",
+        "pct": 1.26,
         "url": "https://www.tradingview.com/symbols/DJ-DJI/"
       },
       {
         "code": "SP500",
         "name": "S&P 500",
-        "display": "7,418.97",
-        "pct": 1.61,
+        "display": "7,397.31",
+        "pct": 0.66,
         "url": "https://www.tradingview.com/symbols/SPX/"
       },
       {
         "code": "NDX",
         "name": "Nasdaq 100",
-        "display": "27,924.63",
-        "pct": 0.35,
+        "display": "27,863.40",
+        "pct": -0.12,
         "url": "https://www.tradingview.com/symbols/NASDAQ-NDX/"
       },
       {
         "code": "US10Y",
         "name": "US 10Y Yield",
-        "display": "5.04%",
-        "pct": 0.52,
+        "display": "5.06%",
+        "pct": 0.9,
         "url": "https://www.tradingview.com/symbols/TVC-US10Y/"
       },
       {
         "code": "VIX",
         "name": "VIX Fear Index",
-        "display": "15.53",
-        "pct": -0.96,
+        "display": "15.66",
+        "pct": -0.13,
         "url": "https://www.tradingview.com/symbols/TVC-VIX/"
       },
       {
         "code": "DXY",
         "name": "US Dollar (DXY)",
-        "display": "106.34",
-        "pct": -0.03,
+        "display": "106.66",
+        "pct": 0.27,
         "url": "https://www.tradingview.com/symbols/TVC-DXY/"
       }
     ]
