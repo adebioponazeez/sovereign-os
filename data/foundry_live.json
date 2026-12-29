@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-29 08:56 UTC",
+  "updated_utc": "2026-12-29 09:05 UTC",
   "council": {
-    "verdict": "APPROVE",
-    "headline": "Exploit catastrophic natural gas liquidation via convex USDC-settled deferred call spreads.",
-    "inverted_moat": "Convert spot storage saturation and roll-yield bleed into perpetual carry moats by systematically capturing distressed margin cascades while synthetically hedging via upstream producer credit defaults.",
-    "probability": 0.76,
-    "kill_criteria": "Henry Hub front-month prints below $2.35 or prompt-month contango steepens past twelve percent before weekly settlement.",
-    "asset_slug": "natgas-prompt-rebound",
-    "route_used": "gemini-legacy:gemini-3.8-flash"
+    "verdict": "LIVE",
+    "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
+    "inverted_moat": "Unified 10-Chair Council, Global Forex/Crypto/Commodity/Rates synthesis, Two-Product Supervision, and Dec 2026 router armed.",
+    "probability": 0.72,
+    "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
+    "asset_slug": "sovereign-eval-gate",
+    "route_used": "deterministic:fallback"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $88.72 | GOLD $3,633.6 | BTC $48,666.0 | ETH $1,560.47 | US10Y 5.036% | EUR 1.0679 | GBP 1.2774 | JPY 162.57 | NGN N1,396.69",
