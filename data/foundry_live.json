@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28 17:59 UTC",
+  "updated_utc": "2026-12-29 00:26 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -252,12 +252,22 @@
   },
   "calibration": {
     "brier_score": "Pending 30d",
-    "open_bets": 5,
+    "open_bets": 6,
     "total_skills": 0,
     "spawned_assets": 0
   },
   "recent_skills": [],
   "active_bets": [
+    {
+      "date": "2026-12-29",
+      "due_date": "2027-01-28",
+      "slug": "sovereign-eval-gate",
+      "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
+      "probability": 0.72,
+      "verdict": "LIVE",
+      "status": "OPEN",
+      "outcome": null
+    },
     {
       "date": "2026-12-28",
       "due_date": "2027-01-27",
