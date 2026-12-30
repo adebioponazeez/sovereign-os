@@ -61,6 +61,16 @@
       "verdict": "LIVE",
       "status": "OPEN",
       "outcome": null
+    },
+    {
+      "date": "2026-12-30",
+      "due_date": "2027-01-29",
+      "slug": "energy-basis-usdc-hedge",
+      "headline": "USDC-settled energy basis oracle capturing 21% NatGas crash under 5% compute",
+      "probability": 0.74,
+      "verdict": "APPROVE",
+      "status": "OPEN",
+      "outcome": null
     }
   ]
 }
