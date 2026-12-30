@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-30 03:10 UTC",
+  "updated_utc": "2026-12-30 04:56 UTC",
   "council": {
-    "verdict": "APPROVE",
-    "headline": "USDC-settled energy basis oracle capturing 21% NatGas crash under 5% compute",
-    "inverted_moat": "Primary failure\u2014sudden geopolitical escalation spiking NatGas and Brent\u2014inverts into an automated regime-flip escrow routing spreads into USD/CHF and US10Y carry hedges, converting energy-shock drawdowns into recurring USDC hedging fees.",
-    "probability": 0.74,
-    "kill_criteria": "Kill if NatGas rebounds above $3.40, Brent clears $92, or compute-to-revenue exceeds 12% over 14 days.",
-    "asset_slug": "energy-basis-usdc-hedge",
-    "route_used": "gemini-legacy:gemini-4-hydrogen"
+    "verdict": "LIVE",
+    "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
+    "inverted_moat": "Unified 10-Chair Council, Global Forex/Crypto/Commodity/Rates synthesis, Two-Product Supervision, and Dec 2026 router armed.",
+    "probability": 0.72,
+    "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
+    "asset_slug": "sovereign-eval-gate",
+    "route_used": "deterministic:fallback"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $86.71 | GOLD $3,563.9 | BTC $48,206.0 | ETH $1,545.68 | US10Y 5.064% | EUR 1.0651 | GBP 1.276 | JPY 162.68 | NGN N1,393.19",
