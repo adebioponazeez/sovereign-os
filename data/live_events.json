@@ -1,30 +1,30 @@
 {
-  "updated_utc": "2026-12-30 03:10 UTC",
+  "updated_utc": "2026-12-30 11:00 UTC",
   "shock_count": 1,
   "macro_snapshot": {
     "BRENT": {
-      "price": 86.71,
-      "pct": -4.35
+      "price": 85.49,
+      "pct": -5.69
     },
     "WTI": {
-      "price": 78.6,
-      "pct": -3.31
+      "price": 77.32,
+      "pct": -4.88
     },
     "GOLD": {
-      "price": 3563.9,
-      "pct": -1.51
+      "price": 3556.9,
+      "pct": -1.71
     },
     "SILVER": {
-      "price": 41.47,
-      "pct": 0.01
+      "price": 41.17,
+      "pct": -0.69
     },
     "COPPER": {
-      "price": 5.466,
-      "pct": 1.02
+      "price": 5.5075,
+      "pct": 1.78
     },
     "NATGAS": {
-      "price": 2.797,
-      "pct": -21.06
+      "price": 2.735,
+      "pct": -22.81
     },
     "DOW": {
       "price": 50455.94,
@@ -43,71 +43,71 @@
       "pct": 1.06
     },
     "VIX": {
-      "price": 15.55,
-      "pct": -0.83
+      "price": 15.7,
+      "pct": 5.94
     },
     "DXY": {
-      "price": 106.78,
-      "pct": 0.38
+      "price": 106.91,
+      "pct": 0.5
     },
     "USDNGN": {
       "price": 1393.19,
-      "pct": -0.25
+      "pct": 0.0
     },
     "EURUSD": {
       "price": 1.0651,
-      "pct": -0.26
+      "pct": 0.0
     },
     "GBPUSD": {
       "price": 1.276,
-      "pct": -0.11
+      "pct": 0.0
     },
     "USDJPY": {
       "price": 162.68,
-      "pct": 0.07
+      "pct": 0.0
     },
     "USDCNY": {
       "price": 6.68,
-      "pct": -0.15
+      "pct": 0.0
     },
     "USDCHF": {
       "price": 0.87,
-      "pct": 1.16
+      "pct": 0.0
     },
     "USDZAR": {
       "price": 17.88,
-      "pct": 0.22
+      "pct": 0.0
     },
     "USDKES": {
       "price": 130.09,
-      "pct": -0.04
+      "pct": 0.0
     },
     "USDGHS": {
       "price": 12.06,
       "pct": 0.0
     },
     "BTC": {
-      "price": 48206.0,
+      "price": 48780.0,
       "pct": 0.0
     },
     "ETH": {
-      "price": 1545.68,
+      "price": 1578.72,
       "pct": 0.0
     },
     "SOL": {
-      "price": 59.46,
+      "price": 60.42,
       "pct": 0.0
     },
     "BNB": {
-      "price": 456.27,
+      "price": 461.28,
       "pct": 0.0
     },
     "LINK": {
-      "price": 7.41,
+      "price": 7.55,
       "pct": 0.0
     },
     "TAO": {
-      "price": 181.57,
+      "price": 157.79,
       "pct": 0.0
     }
   },
@@ -117,56 +117,56 @@
         "code": "USD/NGN",
         "name": "Nigeria Naira",
         "display": "1,393.19",
-        "pct": -0.25,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDNGN/"
       },
       {
         "code": "EUR/USD",
         "name": "Euro",
         "display": "1.0651",
-        "pct": -0.26,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/EURUSD/"
       },
       {
         "code": "GBP/USD",
         "name": "British Pound",
         "display": "1.2760",
-        "pct": -0.11,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/GBPUSD/"
       },
       {
         "code": "USD/JPY",
         "name": "Japanese Yen",
         "display": "162.68",
-        "pct": 0.07,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDJPY/"
       },
       {
         "code": "USD/CNY",
         "name": "Chinese Yuan",
         "display": "6.68",
-        "pct": -0.15,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDCNY/"
       },
       {
         "code": "USD/CHF",
         "name": "Swiss Franc",
         "display": "0.87",
-        "pct": 1.16,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDCHF/"
       },
       {
         "code": "USD/ZAR",
         "name": "S. Africa Rand",
         "display": "17.88",
-        "pct": 0.22,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDZAR/"
       },
       {
         "code": "USD/KES",
         "name": "Kenya Shilling",
         "display": "130.09",
-        "pct": -0.04,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDKES/"
       },
       {
@@ -181,42 +181,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$48,206",
+        "display": "$48,780",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,546",
+        "display": "$1,579",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$59.46",
+        "display": "$60.42",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$456.27",
+        "display": "$461.28",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.41",
+        "display": "$7.55",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$181.57",
+        "display": "$157.79",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -225,43 +225,43 @@
       {
         "code": "BRENT",
         "name": "Brent Crude",
-        "display": "$86.71",
-        "pct": -4.35,
+        "display": "$85.49",
+        "pct": -5.69,
         "url": "https://www.tradingview.com/symbols/TVC-UKOIL/"
       },
       {
         "code": "WTI",
         "name": "WTI Crude",
-        "display": "$78.60",
-        "pct": -3.31,
+        "display": "$77.32",
+        "pct": -4.88,
         "url": "https://www.tradingview.com/symbols/TVC-USOIL/"
       },
       {
         "code": "GOLD",
         "name": "Gold Futures",
-        "display": "$3,563.90",
-        "pct": -1.51,
+        "display": "$3,556.90",
+        "pct": -1.71,
         "url": "https://www.tradingview.com/symbols/TVC-GOLD/"
       },
       {
         "code": "SILVER",
         "name": "Silver",
-        "display": "$41.47",
-        "pct": 0.01,
+        "display": "$41.17",
+        "pct": -0.69,
         "url": "https://www.tradingview.com/symbols/TVC-SILVER/"
       },
       {
         "code": "COPPER",
         "name": "Copper (AI Grid)",
-        "display": "$5.47",
-        "pct": 1.02,
+        "display": "$5.51",
+        "pct": 1.78,
         "url": "https://www.tradingview.com/symbols/COMEX-HG1!/"
       },
       {
         "code": "NATGAS",
         "name": "Natural Gas",
-        "display": "$2.80",
-        "pct": -21.06,
+        "display": "$2.73",
+        "pct": -22.81,
         "url": "https://www.tradingview.com/symbols/NYMEX-NG1!/"
       }
     ],
@@ -297,20 +297,26 @@
       {
         "code": "VIX",
         "name": "VIX Fear Index",
-        "display": "15.55",
-        "pct": -0.83,
+        "display": "15.70",
+        "pct": 5.94,
         "url": "https://www.tradingview.com/symbols/TVC-VIX/"
       },
       {
         "code": "DXY",
         "name": "US Dollar (DXY)",
-        "display": "106.78",
-        "pct": 0.38,
+        "display": "106.91",
+        "pct": 0.5,
         "url": "https://www.tradingview.com/symbols/TVC-DXY/"
       }
     ]
   },
   "events": [
+    {
+      "type": "CRYPTO_SHOCK",
+      "time": "2026-12-30 11:00 UTC",
+      "title": "TAO (Bittensor (AI)) moved to $157.79 (24h +0.00%)",
+      "url": "https://www.tradingview.com/symbols/TAOUSD/"
+    },
     {
       "type": "FOREX_MOVE",
       "time": "2026-12-30 03:10 UTC",
@@ -484,12 +490,6 @@
       "time": "2026-12-24 08:26 UTC",
       "title": "[Commerce Department] Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Sea Ice Road a",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26056/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-sea"
-    },
-    {
-      "type": "TRADE_POLICY",
-      "time": "2026-12-24 08:26 UTC",
-      "title": "[Commerce Department] Reef Fish Fishery in the Gulf of America; 2027 Recreational Private Angling Component Closure for Red Snapper ",
-      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26053/reef-fish-fishery-in-the-gulf-of-america-2027-recreational-private-angling-component-closure-for-red"
     }
   ]
 }
