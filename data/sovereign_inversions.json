@@ -1,11 +1,11 @@
 {
   "version": "26.1",
-  "updated_utc": "2026-12-30 13:43 UTC",
-  "route_used": "gemini-legacy:gemini-4-hydrogen",
+  "updated_utc": "2026-12-30 20:36 UTC",
+  "route_used": "deterministic:fallback",
   "ticker_bar": "BRENT $85.49 | GOLD $3,556.9 | BTC $48,780.0 | US10Y 5.064% | EUR/USD 1.0651 | USD/NGN N1,393.19",
   "cross_domain_meta": {
-    "headline": "Peace Odds Crush Energy and Gold While Yields Above Five Percent Lift Cyclicals",
-    "eli5": "When scary fight worries shrink, people stop hoarding gas and shiny gold. They take their coins to buy building metals and steady factory shops instead, even though borrowing money got a little pricier.",
+    "headline": "Global Liquidity, Energy & FX Friction Multiplies Autonomous USD/USDC Software Leverage",
+    "eli5": "When interest rates, fuel, power grids, and global currencies tighten at once, slow manual businesses lose margin. Small, cloud-hosted AI systems that run for pennies and settle in USD or USDC jump ahead like speedboats passing cargo ships.",
     "collisions": [
       {
         "id": "c1",
@@ -38,7 +38,7 @@
       "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
       "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
-      "eli5": "Falling Lebanon conflict odds drained war premiums from natural gas, oil, and gold. With the 10-year yield topping 5% and the dollar strengthening, tech cooled while copper and the Dow rallied. Crypto stayed flat as capital rotated from safety hedges into physical growth.",
+      "eli5": "Bond yields (5.064%) set money pressure, Oil ($85.49) & Gold ($3,556.9) price physical reality, Global Forex (EUR 1.0651, NGN N1,393.19) distributes the squeeze, and Crypto (BTC $48,780.0) measures 24/7 risk appetite. Loudest trigger: TAO (Bittensor (AI)) moved to $157.79 (24h +0.00%)",
       "domino": [
         "US 10Y & DXY",
         "Multipolar Forex",
@@ -72,7 +72,7 @@
         },
         {
           "layer": "L7 // 72H MOVE & KILL",
-          "insight": "Hold USDC in 5% yields, convert only 72h Naira expenses at 1393 before falling oil pressures FX, and pause crypto."
+          "insight": "Ship 1 USD/USDC-billed B2B workflow solving a compliance/ops cost this week; kill if zero buyer proof in 14 days."
         }
       ]
     },
