@@ -13,7 +13,7 @@
   "pm": {
     "boxing-jake-paul-vs-cedric-doumbe": 74.5,
     "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31": 100.0,
-    "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507": 0.7,
+    "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507": 1.1,
     "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959": 4.3,
     "will-chris-van-hollen-win-the-2028-us-presidential-election": 0.5,
     "will-variational-launch-a-token-by-december-31-2026-577-621": 0.1,
@@ -22,12 +22,12 @@
     "itf-chaudh1-bednar1-2026-12-24": 0.1,
     "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026": 99.4,
     "dota2-legion1-yes-2026-12-24": 100.0,
-    "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506": 87.5,
+    "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506": 89.5,
     "will-spider-man-die-in-avengers-doomsday-20260701214259199": 0.1,
     "will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237": 1.0,
     "us-strike-on-cuba-by-december-31": 10.7,
     "cfb-wyom-tulane-2026-12-24": 92.5,
-    "will-satoshi-move-any-bitcoin-in-2026": 0.9,
+    "will-satoshi-move-any-bitcoin-in-2026": 0.2,
     "will-bitcoin-reach-50k-in-december-2026-from-december-10": 85.7,
     "cfb-sdst-unlv-2026-12-24": 28.5,
     "nfl-hou-phi-2026-12-25": 84.5,
@@ -40,7 +40,7 @@
     "will-ric-zemmour-win-the-2027-french-presidential-election": 0.1,
     "nba-okc-min-2026-12-25-spread-home-4pt5": 46.5,
     "nba-okc-min-2026-12-25-total-223pt5": 49.5,
-    "will-the-us-invade-cuba-in-2026": 1.1,
+    "will-the-us-invade-cuba-in-2026": 0.4,
     "epl-hul-liv-2026-12-26-liv": 32.5,
     "will-china-invade-taiwan-before-2027": 0.1,
     "will-the-us-confirm-that-aliens-exist-before-2027-789-924-249": 0.1,
@@ -58,7 +58,7 @@
     "cfb-vir-nw-2026-12-26": 41.5,
     "dota2-kalmy-yes-2026-12-26": 75.5,
     "dota2-kalmy-yes-2026-12-26-game2": 0.1,
-    "putin-out-before-2027-346": 0.2,
+    "putin-out-before-2027-346": 0.1,
     "israel-x-iran-ceasefire-continues-through-december-28": 97.5,
     "will-avengers-doomsday-be-the-top-grossing-movie-of-2026": 0.4,
     "will-andrew-yang-win-the-2028-democratic-presidential-nomination": 0.1,
@@ -85,7 +85,7 @@
     "will-phil-murphy-win-the-2028-democratic-presidential-nomination-611": 0.1,
     "will-stephen-miller-win-the-2028-republican-presidential-nomination": 0.2,
     "epl-hul-lee-2026-12-29-lee": 52.5,
-    "will-the-us-invade-iran-before-2027": 0.2,
+    "will-the-us-invade-iran-before-2027": 0.4,
     "cricbbl-hhu-mst-2026-12-29": 0.1,
     "epl-eve-mac-2026-12-29-mac": 60.5,
     "cfb-okst-clmsn-2026-12-29": 100.0,
@@ -97,7 +97,7 @@
     "nba-phi-sac-2026-12-29-spread-away-10pt5": 51.5,
     "cricbbl-psc-sth-2026-12-30": 2.1,
     "bknbl-bri-ade-2026-12-30": 0.1,
-    "us-x-iran-effective-ceasefire-continues-through-december-31-20261130": 7.1,
+    "us-x-iran-effective-ceasefire-continues-through-december-31-20261130": 11.2,
     "xi-jinping-out-before-2027": 0.1,
     "will-no-fed-rate-cuts-happen-in-2026": 99.9,
     "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503": 0.4,
@@ -114,80 +114,82 @@
     "2026-26046",
     "2026-26346",
     "2026-26338",
-    "2026-26297"
+    "2026-26297",
+    "2026-26659",
+    "2026-26656"
   ],
   "markets": {
-    "BTC": 51012.0,
-    "ETH": 1642.52,
-    "SOL": 61.11,
-    "BNB": 474.75,
-    "LINK": 7.77,
-    "TAO": 154.48
+    "BTC": 50668.0,
+    "ETH": 1633.33,
+    "SOL": 61.4,
+    "BNB": 470.26,
+    "LINK": 7.64,
+    "TAO": 157.33
   },
   "macro": {
     "BRENT": {
-      "price": 87.54,
-      "pct": -2.9
+      "price": 88.99,
+      "pct": -1.29
     },
     "WTI": {
-      "price": 79.39,
-      "pct": -0.63
+      "price": 80.39,
+      "pct": 0.63
     },
     "GOLD": {
-      "price": 3576.1,
-      "pct": -0.75
+      "price": 3583.6,
+      "pct": -0.54
     },
     "SILVER": {
-      "price": 42.16,
-      "pct": 1.46
+      "price": 42.81,
+      "pct": 3.04
     },
     "COPPER": {
-      "price": 6.313,
-      "pct": 17.02
+      "price": 6.0045,
+      "pct": 11.3
     },
     "NATGAS": {
-      "price": 2.751,
-      "pct": -7.9
+      "price": 2.625,
+      "pct": -12.12
     },
     "DOW": {
-      "price": 49962.51,
-      "pct": 0.36
+      "price": 49688.23,
+      "pct": -0.83
     },
     "SP500": {
-      "price": 7331.44,
-      "pct": 0.18
+      "price": 7297.38,
+      "pct": -1.1
     },
     "NDX": {
-      "price": 27555.18,
-      "pct": 0.1
+      "price": 27407.28,
+      "pct": -1.64
     },
     "US10Y": {
-      "price": 5.056,
-      "pct": 0.56
+      "price": 5.175,
+      "pct": 2.92
     },
     "VIX": {
-      "price": 16.82,
-      "pct": 13.5
+      "price": 17.98,
+      "pct": 16.53
     },
     "DXY": {
-      "price": 107.04,
-      "pct": 0.6
+      "price": 107.2,
+      "pct": 0.75
     },
     "USDNGN": {
       "price": 1387.99,
-      "pct": -0.37
+      "pct": 0.0
     },
     "EURUSD": {
       "price": 1.0603,
-      "pct": -0.45
+      "pct": 0.0
     },
     "GBPUSD": {
       "price": 1.2709,
-      "pct": -0.4
+      "pct": 0.0
     },
     "USDJPY": {
       "price": 162.46,
-      "pct": -0.14
+      "pct": 0.0
     },
     "USDCNY": {
       "price": 6.68,
@@ -199,38 +201,38 @@
     },
     "USDZAR": {
       "price": 17.95,
-      "pct": 0.39
+      "pct": 0.0
     },
     "USDKES": {
       "price": 129.92,
-      "pct": -0.13
+      "pct": 0.0
     },
     "USDGHS": {
       "price": 11.96,
-      "pct": -0.83
+      "pct": 0.0
     },
     "BTC": {
-      "price": 51012.0,
+      "price": 50668.0,
       "pct": 0.0
     },
     "ETH": {
-      "price": 1642.52,
+      "price": 1633.33,
       "pct": 0.0
     },
     "SOL": {
-      "price": 61.11,
+      "price": 61.4,
       "pct": 0.0
     },
     "BNB": {
-      "price": 474.75,
+      "price": 470.26,
       "pct": 0.0
     },
     "LINK": {
-      "price": 7.77,
+      "price": 7.64,
       "pct": 0.0
     },
     "TAO": {
-      "price": 154.48,
+      "price": 157.33,
       "pct": 0.0
     }
   },
@@ -240,28 +242,28 @@
         "code": "USD/NGN",
         "name": "Nigeria Naira",
         "display": "1,387.99",
-        "pct": -0.37,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDNGN/"
       },
       {
         "code": "EUR/USD",
         "name": "Euro",
         "display": "1.0603",
-        "pct": -0.45,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/EURUSD/"
       },
       {
         "code": "GBP/USD",
         "name": "British Pound",
         "display": "1.2709",
-        "pct": -0.4,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/GBPUSD/"
       },
       {
         "code": "USD/JPY",
         "name": "Japanese Yen",
         "display": "162.46",
-        "pct": -0.14,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDJPY/"
       },
       {
@@ -282,21 +284,21 @@
         "code": "USD/ZAR",
         "name": "S. Africa Rand",
         "display": "17.95",
-        "pct": 0.39,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDZAR/"
       },
       {
         "code": "USD/KES",
         "name": "Kenya Shilling",
         "display": "129.92",
-        "pct": -0.13,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDKES/"
       },
       {
         "code": "USD/GHS",
         "name": "Ghana Cedi",
         "display": "11.96",
-        "pct": -0.83,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDGHS/"
       }
     ],
@@ -304,42 +306,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$51,012",
+        "display": "$50,668",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,643",
+        "display": "$1,633",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$61.11",
+        "display": "$61.40",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$474.75",
+        "display": "$470.26",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.77",
+        "display": "$7.64",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$154.48",
+        "display": "$157.33",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -348,43 +350,43 @@
       {
         "code": "BRENT",
         "name": "Brent Crude",
-        "display": "$87.54",
-        "pct": -2.9,
+        "display": "$88.99",
+        "pct": -1.29,
         "url": "https://www.tradingview.com/symbols/TVC-UKOIL/"
       },
       {
         "code": "WTI",
         "name": "WTI Crude",
-        "display": "$79.39",
-        "pct": -0.63,
+        "display": "$80.39",
+        "pct": 0.63,
         "url": "https://www.tradingview.com/symbols/TVC-USOIL/"
       },
       {
         "code": "GOLD",
         "name": "Gold Futures",
-        "display": "$3,576.10",
-        "pct": -0.75,
+        "display": "$3,583.60",
+        "pct": -0.54,
         "url": "https://www.tradingview.com/symbols/TVC-GOLD/"
       },
       {
         "code": "SILVER",
         "name": "Silver",
-        "display": "$42.16",
-        "pct": 1.46,
+        "display": "$42.81",
+        "pct": 3.04,
         "url": "https://www.tradingview.com/symbols/TVC-SILVER/"
       },
       {
         "code": "COPPER",
         "name": "Copper (AI Grid)",
-        "display": "$6.31",
-        "pct": 17.02,
+        "display": "$6.00",
+        "pct": 11.3,
         "url": "https://www.tradingview.com/symbols/COMEX-HG1!/"
       },
       {
         "code": "NATGAS",
         "name": "Natural Gas",
-        "display": "$2.75",
-        "pct": -7.9,
+        "display": "$2.62",
+        "pct": -12.12,
         "url": "https://www.tradingview.com/symbols/NYMEX-NG1!/"
       }
     ],
@@ -392,43 +394,43 @@
       {
         "code": "DOW",
         "name": "Dow Jones",
-        "display": "49,962.51",
-        "pct": 0.36,
+        "display": "49,688.23",
+        "pct": -0.83,
         "url": "https://www.tradingview.com/symbols/DJ-DJI/"
       },
       {
         "code": "SP500",
         "name": "S&P 500",
-        "display": "7,331.44",
-        "pct": 0.18,
+        "display": "7,297.38",
+        "pct": -1.1,
         "url": "https://www.tradingview.com/symbols/SPX/"
       },
       {
         "code": "NDX",
         "name": "Nasdaq 100",
-        "display": "27,555.18",
-        "pct": 0.1,
+        "display": "27,407.28",
+        "pct": -1.64,
         "url": "https://www.tradingview.com/symbols/NASDAQ-NDX/"
       },
       {
         "code": "US10Y",
         "name": "US 10Y Yield",
-        "display": "5.06%",
-        "pct": 0.56,
+        "display": "5.17%",
+        "pct": 2.92,
         "url": "https://www.tradingview.com/symbols/TVC-US10Y/"
       },
       {
         "code": "VIX",
         "name": "VIX Fear Index",
-        "display": "16.82",
-        "pct": 13.5,
+        "display": "17.98",
+        "pct": 16.53,
         "url": "https://www.tradingview.com/symbols/TVC-VIX/"
       },
       {
         "code": "DXY",
         "name": "US Dollar (DXY)",
-        "display": "107.04",
-        "pct": 0.6,
+        "display": "107.20",
+        "pct": 0.75,
         "url": "https://www.tradingview.com/symbols/TVC-DXY/"
       }
     ]

@@ -1,11 +1,11 @@
 {
   "version": "26.1",
-  "updated_utc": "2026-12-31 11:56 UTC",
-  "route_used": "gemini-interactions:gemini-4-hydrogen",
-  "ticker_bar": "BRENT $87.54 | GOLD $3,576.1 | BTC $51,012.0 | US10Y 5.056% | EUR/USD 1.0603 | USD/NGN N1,387.99",
+  "updated_utc": "2026-12-31 15:08 UTC",
+  "route_used": "gemini-legacy:gemini-4-hydrogen",
+  "ticker_bar": "BRENT $88.99 | GOLD $3,583.6 | BTC $50,668.0 | US10Y 5.175% | EUR/USD 1.0603 | USD/NGN N1,387.99",
   "cross_domain_meta": {
-    "headline": "AI Grid Copper Spikes 17% as Oil Slides, Yields Hit 5%, Crypto Freezes",
-    "eli5": "Everyone is buying shiny red wires to build giant robot brains, making wire prices jump way up! Meanwhile, car fuel gets cheaper, and people keep digital coins tucked quietly in their pockets because regular bank piggy banks pay high rewards.",
+    "headline": "AI Grid Copper Surges 11% While Rising Yields and Volatility Hammer Tech Stocks",
+    "eli5": "Imagine everyone wants to build giant robot brains, so the shiny red wire needed to power them gets super expensive! Meanwhile, borrowing money got pricier, making grown-ups nervous about tech toys, so they hold onto strong dollar bills while heating gas gets much cheaper.",
     "collisions": [
       {
         "id": "c1",
@@ -38,7 +38,7 @@
       "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
       "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
-      "eli5": "The dollar flexes at 107 as 10-year US yields pass 5%, pushing market fear up 13.5%. While oil, gas, and crypto stall, copper explodes 17% on AI grid buildout and stocks hold firm, showing capital rotating from fossil fuels into physical compute infrastructure.",
+      "eli5": "US 10-year yields climbed above 5.17% and DXY hit 107.2, pushing VIX up 16.5% and dragging Nasdaq down 1.64%. Simultaneously, AI grid demand drove copper up 11.3% to $6.00 even as natural gas plunged 12.1%. Crypto held flat at $50.6k BTC and USDNGN stayed at 1388.",
       "domino": [
         "US 10Y & DXY",
         "Multipolar Forex",
@@ -72,7 +72,7 @@
         },
         {
           "layer": "L7 // 72H MOVE & KILL",
-          "insight": "Hold treasury in USDC earning 5% yields, convert minimal Naira payroll at 1,388, and pause crypto buys while VIX climbs."
+          "insight": "Keep 70% treasury in USD/USDC earning 5% T-bill yields; delay Naira conversions at 1388 and hedge hardware/grid costs before copper inflation spreads."
         }
       ]
     },
