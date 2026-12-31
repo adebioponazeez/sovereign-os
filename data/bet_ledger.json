@@ -71,6 +71,16 @@
       "verdict": "APPROVE",
       "status": "OPEN",
       "outcome": null
+    },
+    {
+      "date": "2026-12-31",
+      "due_date": "2027-01-30",
+      "slug": "copper-energy-usdc-escrow",
+      "headline": "USDC Industrial Margin Escrow Arbitraging Copper Rally Against Energy Crash",
+      "probability": 0.71,
+      "verdict": "APPROVE",
+      "status": "OPEN",
+      "outcome": null
     }
   ]
 }

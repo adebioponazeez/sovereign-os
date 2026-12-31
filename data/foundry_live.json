@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-30 20:33 UTC",
+  "updated_utc": "2026-12-31 02:08 UTC",
   "council": {
-    "verdict": "LIVE",
-    "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
-    "inverted_moat": "Unified 10-Chair Council, Global Forex/Crypto/Commodity/Rates synthesis, Two-Product Supervision, and Dec 2026 router armed.",
-    "probability": 0.72,
-    "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
-    "asset_slug": "sovereign-eval-gate",
-    "route_used": "deterministic:fallback"
+    "verdict": "APPROVE",
+    "headline": "USDC Industrial Margin Escrow Arbitraging Copper Rally Against Energy Crash",
+    "inverted_moat": "Stream Polymarket de-escalation odds with live Brent-Copper deltas to dynamically re-margin USDC collateral tiers, turning headline whipsaws into automated fee-capture while deterministic pricing keeps compute under 4%.",
+    "probability": 0.71,
+    "kill_criteria": "Kill if Brent rebounds above $92, Lebanon strike odds exceed 60%, or compute exceeds 12% of USDC spread revenue.",
+    "asset_slug": "copper-energy-usdc-escrow",
+    "route_used": "gemini-interactions:gemini-4-hydrogen"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $85.49 | GOLD $3,556.9 | BTC $48,780.0 | ETH $1,578.72 | US10Y 5.064% | EUR 1.0651 | GBP 1.276 | JPY 162.68 | NGN N1,393.19",
@@ -252,12 +252,22 @@
   },
   "calibration": {
     "brier_score": "Pending 30d",
-    "open_bets": 7,
+    "open_bets": 8,
     "total_skills": 0,
     "spawned_assets": 0
   },
   "recent_skills": [],
   "active_bets": [
+    {
+      "date": "2026-12-31",
+      "due_date": "2027-01-30",
+      "slug": "copper-energy-usdc-escrow",
+      "headline": "USDC Industrial Margin Escrow Arbitraging Copper Rally Against Energy Crash",
+      "probability": 0.71,
+      "verdict": "APPROVE",
+      "status": "OPEN",
+      "outcome": null
+    },
     {
       "date": "2026-12-30",
       "due_date": "2027-01-29",
@@ -301,16 +311,6 @@
     {
       "date": "2026-12-26",
       "due_date": "2027-01-25",
-      "slug": "sovereign-eval-gate",
-      "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
-      "probability": 0.72,
-      "verdict": "LIVE",
-      "status": "OPEN",
-      "outcome": null
-    },
-    {
-      "date": "2026-12-25",
-      "due_date": "2027-01-24",
       "slug": "sovereign-eval-gate",
       "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
       "probability": 0.72,
