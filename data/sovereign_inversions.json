@@ -1,11 +1,11 @@
 {
   "version": "26.1",
-  "updated_utc": "2026-12-31 15:08 UTC",
-  "route_used": "gemini-legacy:gemini-4-hydrogen",
+  "updated_utc": "2026-12-31 19:34 UTC",
+  "route_used": "deterministic:fallback",
   "ticker_bar": "BRENT $88.99 | GOLD $3,583.6 | BTC $50,668.0 | US10Y 5.175% | EUR/USD 1.0603 | USD/NGN N1,387.99",
   "cross_domain_meta": {
-    "headline": "AI Grid Copper Surges 11% While Rising Yields and Volatility Hammer Tech Stocks",
-    "eli5": "Imagine everyone wants to build giant robot brains, so the shiny red wire needed to power them gets super expensive! Meanwhile, borrowing money got pricier, making grown-ups nervous about tech toys, so they hold onto strong dollar bills while heating gas gets much cheaper.",
+    "headline": "Global Liquidity, Energy & FX Friction Multiplies Autonomous USD/USDC Software Leverage",
+    "eli5": "When interest rates, fuel, power grids, and global currencies tighten at once, slow manual businesses lose margin. Small, cloud-hosted AI systems that run for pennies and settle in USD or USDC jump ahead like speedboats passing cargo ships.",
     "collisions": [
       {
         "id": "c1",
@@ -38,7 +38,7 @@
       "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
       "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
-      "eli5": "US 10-year yields climbed above 5.17% and DXY hit 107.2, pushing VIX up 16.5% and dragging Nasdaq down 1.64%. Simultaneously, AI grid demand drove copper up 11.3% to $6.00 even as natural gas plunged 12.1%. Crypto held flat at $50.6k BTC and USDNGN stayed at 1388.",
+      "eli5": "Bond yields (5.175%) set money pressure, Oil ($88.99) & Gold ($3,583.6) price physical reality, Global Forex (EUR 1.0603, NGN N1,387.99) distributes the squeeze, and Crypto (BTC $50,668.0) measures 24/7 risk appetite. Loudest trigger: Copper (AI Grid) moved to $6.00 (+11.30%)",
       "domino": [
         "US 10Y & DXY",
         "Multipolar Forex",
@@ -72,7 +72,7 @@
         },
         {
           "layer": "L7 // 72H MOVE & KILL",
-          "insight": "Keep 70% treasury in USD/USDC earning 5% T-bill yields; delay Naira conversions at 1388 and hedge hardware/grid costs before copper inflation spreads."
+          "insight": "Ship 1 USD/USDC-billed B2B workflow solving a compliance/ops cost this week; kill if zero buyer proof in 14 days."
         }
       ]
     },

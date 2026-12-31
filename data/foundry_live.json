@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-31 15:05 UTC",
+  "updated_utc": "2026-12-31 19:31 UTC",
   "council": {
-    "verdict": "APPROVE",
-    "headline": "USDC AI Grid Copper Spread Synthetics Capturing Power Divergence Under Low Compute",
-    "inverted_moat": "Physical delivery default risks invert into automated USDC margin liquidations and programmatic scrap collateral claims, transforming counterparty insolvency into an anti-fragile surplus liquidity pool.",
-    "probability": 0.78,
-    "kill_criteria": "Copper spot breaches below 5.20 USD or synthetic settlement compute costs exceed 15 percent of spread capture.",
-    "asset_slug": "copper-grid-synthetic-usdc",
-    "route_used": "gemini-interactions:gemini-3.8-flash"
+    "verdict": "LIVE",
+    "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
+    "inverted_moat": "Unified 10-Chair Council, Global Forex/Crypto/Commodity/Rates synthesis, Two-Product Supervision, and Dec 2026 router armed.",
+    "probability": 0.72,
+    "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
+    "asset_slug": "sovereign-eval-gate",
+    "route_used": "deterministic:fallback"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $88.99 | GOLD $3,583.6 | BTC $50,668.0 | ETH $1,633.33 | US10Y 5.175% | EUR 1.0603 | GBP 1.2709 | JPY 162.46 | NGN N1,387.99",
