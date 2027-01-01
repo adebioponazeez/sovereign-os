@@ -1,46 +1,46 @@
 {
-  "updated_utc": "2027-01-01 17:56 UTC",
+  "updated_utc": "2027-01-01 22:59 UTC",
   "council": {
-    "verdict": "LIVE",
-    "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
-    "inverted_moat": "Unified 10-Chair Council, Global Forex/Crypto/Commodity/Rates synthesis, Two-Product Supervision, and Dec 2026 router armed.",
-    "probability": 0.72,
-    "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
-    "asset_slug": "sovereign-eval-gate",
-    "route_used": "gemini-legacy:gemini-3.8-flash"
+    "verdict": "APPROVE",
+    "headline": "USDC Grid Copper Capex Hedge Capturing Tech Rate Shock Under 4% Compute",
+    "inverted_moat": "Reversal risk if 5.2% yields crush copper demand inverts into an automated 5.2% Treasury-backed USDC yield floor and VIX-triggered spread fee, monetizing liquidity shocks with lightweight deterministic pricing under 4% compute.",
+    "probability": 0.73,
+    "kill_criteria": "Kill if Copper drops below $5.40, US10Y falls under 4.70%, or deterministic compute overhead exceeds 10% of gross spread.",
+    "asset_slug": "copper-rate-dispersion-usdc",
+    "route_used": "gemini-interactions:gemini-4-hydrogen"
   },
   "macro_brief": {
-    "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $49,168.0 | ETH $1,587.49 | US10Y 5.2% | EUR 1.0572 | GBP 1.2695 | JPY 162.74 | NGN N1,388.94",
-    "eli5_story": "Imagine money is water. America built an enormous straw with 5.2% interest, sucking cash away from stocks and crypto into the US dollar. At the same time, everyone desperately needs copper wire to plug in AI computers, driving metal prices wild while higher fuel and loan costs make running factories and tech companies much more expensive.",
-    "multiplier_chain": "Copper & Power Bottlenecks -> US 10Y Yield Surges to 5.2% -> DXY Spikes & Liquidity Drains -> Tech Multiples & Crypto Compress",
+    "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $47,542.0 | ETH $1,561.22 | US10Y 5.2% | EUR 1.0572 | GBP 1.2695 | JPY 162.74 | NGN N1,388.94",
+    "eli5_story": "Imagine Uncle Sam's piggy bank pays huge 5.2% interest! Everyone trades Euros, Yen, Pounds, Yuan, Rand, and Naira for strong Dollars. Expensive money scares tech stocks like Nasdaq and freezes digital coins like Bitcoin and TAO. Meanwhile, AI robots need tons of Copper wires, and war worries keep Oil pricey even while Gold and Gas rest.",
+    "multiplier_chain": "US10Y 5.2% & DXY 107.45 -> NDX -2.16%, VIX +14.65% & Crypto pinned (BTC $47.5k/TAO $143) -> Global FX squeeze (JPY 162.7/NGN 1389) -> AI-Grid Copper +11.7% & Oil $90 bid",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "High 5.2% bond yields act like a giant vacuum, pulling capital into USD while copper spikes signal frantic physical AI infrastructure buildout choking off paper assets."
+        "insight": "5.2% US10Y and 107.45 DXY drain liquidity from Nasdaq (-2.16%) and pin BTC/ETH/SOL/TAO flat, while AI-grid Copper (+11.7%) and $90 Brent absorb physical capital."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Retail buys tech dips and crypto hoping for easy rate cuts, ignoring that soaring physical input costs and sticky bond yields crush software margins and liquidity."
+        "insight": "Traders assume NatGas (-9.7%) and Gold (-0.39%) signal deflation, ignoring $6.03 Copper, $42.54 Silver, $80.64 WTI, and 0.4% Iran ceasefire odds fueling stagflation."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "Surging copper forces higher CapEx for data centers, boosting sovereign yields, which lifts DXY, accelerating foreign currency devaluation and triggering forced liquidations across global tech."
+        "insight": "5.2% yields push USD/JPY to 162.74 and strain EUR/GBP/CNY/ZAR/NGN, tightening global dollar liquidity and starving speculative crypto rails (ETH, SOL, BNB, LINK) of fresh bids."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "To guarantee bankruptcy, lock up working capital in unhedged compute commitments while funding long-duration AI software with floating-rate debt as sovereign yields blow through 5.2%."
+        "insight": "If AI compute demand falters, Copper ($6.03) and Silver ($42.54) crash into 5.2% rates, dragging Dow/S&P lower and breaking stagnant BTC ($47.5k) and TAO ($143)."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Do not hoard unallocated cash; instead, monetize energy spread efficiency and secure long-term physical hardware contracts before industrial re-shoring drives hardware replacement costs vertical."
+        "insight": "What if crashing NatGas (-9.7%) slashes AI datacenter power costs faster than Copper rises, letting TAO, LINK, and NDX decouple once VIX (17.69) peaks?"
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Apply distributed computing load-balancing to corporate treasury: dynamically route operating cash between high-yield T-bills, copper-hedged hardware leases, and automated localized FX settlement."
+        "insight": "Treat AI infrastructure like hard commodities: hedge 5.2% rate duration and FX risk (NGN/ZAR/JPY) by billing globally in USD while locking energy/compute bottlenecks early."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Hedge Q3 compute power costs immediately via fixed-rate contracts. Kill all unhedged, long-duration R&D experiments that do not generate positive cash flow within 90 days."
+        "insight": "Hold USD T-bills; trim high-multiple NDX beta; accumulate TAO/LINK only if VIX spikes >22. Kill thesis if US10Y breaks <4.8% or Copper closes <$5.50."
       }
     ]
   },
@@ -50,28 +50,28 @@
         "code": "USD/NGN",
         "name": "Nigeria Naira",
         "display": "1,388.94",
-        "pct": 0.07,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDNGN/"
       },
       {
         "code": "EUR/USD",
         "name": "Euro",
         "display": "1.0572",
-        "pct": -0.29,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/EURUSD/"
       },
       {
         "code": "GBP/USD",
         "name": "British Pound",
         "display": "1.2695",
-        "pct": -0.11,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/GBPUSD/"
       },
       {
         "code": "USD/JPY",
         "name": "Japanese Yen",
         "display": "162.74",
-        "pct": 0.17,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDJPY/"
       },
       {
@@ -92,21 +92,21 @@
         "code": "USD/ZAR",
         "name": "S. Africa Rand",
         "display": "18.02",
-        "pct": 0.39,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDZAR/"
       },
       {
         "code": "USD/KES",
         "name": "Kenya Shilling",
         "display": "130.08",
-        "pct": 0.12,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDKES/"
       },
       {
         "code": "USD/GHS",
         "name": "Ghana Cedi",
         "display": "12.02",
-        "pct": 0.5,
+        "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/USDGHS/"
       }
     ],
@@ -114,42 +114,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$49,168",
+        "display": "$47,542",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,587",
+        "display": "$1,561",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$59.55",
+        "display": "$58.90",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$462.04",
+        "display": "$450.82",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.36",
+        "display": "$7.23",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$154.28",
+        "display": "$143.54",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }

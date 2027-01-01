@@ -1,11 +1,11 @@
 {
   "version": "26.1",
-  "updated_utc": "2027-01-01 17:58 UTC",
-  "route_used": "gemini-interactions:gemini-3.8-flash",
-  "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $49,168.0 | US10Y 5.2% | EUR/USD 1.0572 | USD/NGN N1,388.94",
+  "updated_utc": "2027-01-01 23:00 UTC",
+  "route_used": "gemini-legacy:gemini-4-hydrogen",
+  "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $47,542.0 | US10Y 5.2% | EUR/USD 1.0572 | USD/NGN N1,388.94",
   "cross_domain_meta": {
-    "headline": "Yield spikes and AI copper demand drain liquidity, punishing tech while hard infrastructure rallies.",
-    "eli5": "Big electric wires need copper, so builders bought it all up. But lending money got way more expensive, making everyone scared to buy fancy computer stocks, so they ran back to safe cash.",
+    "headline": "Copper surges past $6 as 5.2% yields and Iran tensions rattle tech stocks.",
+    "eli5": "People are worried about fighting far away and expensive borrowing, so they sold shiny tech toys. Meanwhile, everyone urgently wants red metal wires to build giant smart computers, making those wires super pricey while digital coins stay quiet.",
     "collisions": [
       {
         "id": "c1",
@@ -38,7 +38,7 @@
       "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
       "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
-      "eli5": "Surging 10-year US Treasury yields hit 5.2% alongside an energy-geopolitical shock, sparking a flight to the US Dollar and a sharp equity sell-off. Natural gas plunged, but copper spiked over 11% as physical hardware demands outpaced cooling risk appetite across tech equities and digital assets.",
+      "eli5": "Rising US 10-year yields (5.2%) and a stronger dollar (DXY 107.45) are pulling Nasdaq down (-2.16%) as US-Iran ceasefire odds fade. Meanwhile, physical AI grid demand sent copper surging 11.7% above $6, Brent stays near $90, VIX jumped 14.65%, and Bitcoin holds steady at $47,542.",
       "domino": [
         "US 10Y & DXY",
         "Multipolar Forex",
@@ -72,7 +72,7 @@
         },
         {
           "layer": "L7 // 72H MOVE & KILL",
-          "insight": "Sweep local liquidity into short-duration T-bills and USDC, hedge NGN runway, and avoid unhedged tech equity exposure."
+          "insight": "Keep 85% treasury in USD/USDC yield, convert only 72h Lagos opex to Naira near 1389, and hold off buying volatile crypto."
         }
       ]
     },
