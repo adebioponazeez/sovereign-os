@@ -1,46 +1,46 @@
 {
-  "updated_utc": "2027-01-01 22:59 UTC",
+  "updated_utc": "2027-01-01 23:17 UTC",
   "council": {
     "verdict": "APPROVE",
-    "headline": "USDC Grid Copper Capex Hedge Capturing Tech Rate Shock Under 4% Compute",
-    "inverted_moat": "Reversal risk if 5.2% yields crush copper demand inverts into an automated 5.2% Treasury-backed USDC yield floor and VIX-triggered spread fee, monetizing liquidity shocks with lightweight deterministic pricing under 4% compute.",
+    "headline": "USDC Treasury-Yield Freight Escrow Arbitraging 5.2% Rates and Ceasefire Collapse",
+    "inverted_moat": "Oracle lag and margin freezes during VIX or Brent spikes trigger deterministic pre-funded 5.2% T-bill collateral sweeps under 2% compute, converting volatility shocks and widening spreads directly into guaranteed sovereign yield.",
     "probability": 0.73,
-    "kill_criteria": "Kill if Copper drops below $5.40, US10Y falls under 4.70%, or deterministic compute overhead exceeds 10% of gross spread.",
-    "asset_slug": "copper-rate-dispersion-usdc",
+    "kill_criteria": "Kill if US10Y drops below 4.2%, VIX falls under 13, or Iran ceasefire odds rebound above 40%.",
+    "asset_slug": "rate-vol-usdc-freight-escrow",
     "route_used": "gemini-interactions:gemini-4-hydrogen"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $47,542.0 | ETH $1,561.22 | US10Y 5.2% | EUR 1.0572 | GBP 1.2695 | JPY 162.74 | NGN N1,388.94",
-    "eli5_story": "Imagine Uncle Sam's piggy bank pays huge 5.2% interest! Everyone trades Euros, Yen, Pounds, Yuan, Rand, and Naira for strong Dollars. Expensive money scares tech stocks like Nasdaq and freezes digital coins like Bitcoin and TAO. Meanwhile, AI robots need tons of Copper wires, and war worries keep Oil pricey even while Gold and Gas rest.",
-    "multiplier_chain": "US10Y 5.2% & DXY 107.45 -> NDX -2.16%, VIX +14.65% & Crypto pinned (BTC $47.5k/TAO $143) -> Global FX squeeze (JPY 162.7/NGN 1389) -> AI-Grid Copper +11.7% & Oil $90 bid",
+    "eli5_story": "Imagine a giant seesaw. When Copper and Oil get pricey because factories and wars need them, borrowing money (US 10Y) gets expensive too! A heavy, strong Dollar (DXY) pulls down Euro, Yen, and emerging coins, while scary VIX waves push tech stocks (Nasdaq) down. Meanwhile, digital coins like Bitcoin and TAO freeze in place, waiting to see who wins the tug-of-war.",
+    "multiplier_chain": "Copper & Brent Inflation Shock -> US 10Y Hits 5.20% & DXY Surges 107.45 -> Nasdaq Drops 2.16% & VIX Spikes 14.65% -> Crypto (BTC/TAO) & EM FX Liquidity Freeze",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "5.2% US10Y and 107.45 DXY drain liquidity from Nasdaq (-2.16%) and pin BTC/ETH/SOL/TAO flat, while AI-grid Copper (+11.7%) and $90 Brent absorb physical capital."
+        "insight": "Expensive Copper (+11.7%) and Oil ($90+) push US 10Y rates to 5.2%, lifting the Dollar (107.45), bruising Nasdaq (-2.16%), and freezing BTC, ETH, SOL, and TAO."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Traders assume NatGas (-9.7%) and Gold (-0.39%) signal deflation, ignoring $6.03 Copper, $42.54 Silver, $80.64 WTI, and 0.4% Iran ceasefire odds fueling stagflation."
+        "insight": "Founders chase AI software multiples while ignoring Copper's +11.7% grid squeeze and NatGas's -9.71% collapse, assuming 5.2% yields won't crush Nasdaq, EUR/USD, and GBP/USD liquidity."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "5.2% yields push USD/JPY to 162.74 and strain EUR/GBP/CNY/ZAR/NGN, tightening global dollar liquidity and starving speculative crypto rails (ETH, SOL, BNB, LINK) of fresh bids."
+        "insight": "US 10Y at 5.2% and USD/JPY at 162.74 force carry unwinds, draining global risk appetite from Dow/S&P into Dollar cash while starving BNB, LINK, and emerging FX."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "If AI compute demand falters, Copper ($6.03) and Silver ($42.54) crash into 5.2% rates, dragging Dow/S&P lower and breaking stagnant BTC ($47.5k) and TAO ($143)."
+        "insight": "Don't ask what pumps AI valuations; ask what kills them: $6 Copper hardware bottlenecks, 5.2% cost of capital, and Iran ceasefire failure pushing Brent past $90."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "What if crashing NatGas (-9.7%) slashes AI datacenter power costs faster than Copper rises, letting TAO, LINK, and NDX decouple once VIX (17.69) peaks?"
+        "insight": "Yet collapsing NatGas (-9.71%) lowers baseload compute power costs, while USD/CNY strength (6.68) and resilient Silver (+2.38%) signal non-US industrial capex surviving the US rate shock."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Treat AI infrastructure like hard commodities: hedge 5.2% rate duration and FX risk (NGN/ZAR/JPY) by billing globally in USD while locking energy/compute bottlenecks early."
+        "insight": "Hardware constraints beat software promises: physical grid metals (Copper/Silver) reprice AI compute like TAO, while Dollar spikes transmit instant margin pressure to USD/NGN and USD/ZAR SaaS pricing."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Hold USD T-bills; trim high-multiple NDX beta; accumulate TAO/LINK only if VIX spikes >22. Kill thesis if US10Y breaks <4.8% or Copper closes <$5.50."
+        "insight": "Lock USD/NatGas-linked compute contracts and hold Gold/USD cash buffers; kill unhedged EM FX exposure (NGN/ZAR) and levered crypto longs if US 10Y holds >5.25% or VIX >20."
       }
     ]
   },
