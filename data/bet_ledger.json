@@ -81,6 +81,16 @@
       "verdict": "APPROVE",
       "status": "OPEN",
       "outcome": null
+    },
+    {
+      "date": "2027-01-01",
+      "due_date": "2027-01-31",
+      "slug": "sovereign-eval-gate",
+      "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
+      "probability": 0.72,
+      "verdict": "LIVE",
+      "status": "OPEN",
+      "outcome": null
     }
   ]
 }
