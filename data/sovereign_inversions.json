@@ -1,11 +1,11 @@
 {
   "version": "26.1",
-  "updated_utc": "2027-01-01 09:21 UTC",
-  "route_used": "gemini-legacy:gemini-3.8-flash",
+  "updated_utc": "2027-01-01 17:58 UTC",
+  "route_used": "gemini-interactions:gemini-3.8-flash",
   "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $49,168.0 | US10Y 5.2% | EUR/USD 1.0572 | USD/NGN N1,388.94",
   "cross_domain_meta": {
-    "headline": "Copper shocks and surging yields crush tech equities while dollar dominance reasserts control.",
-    "eli5": "Imagine everyone suddenly wants shiny orange copper bricks to build robots, making them super expensive. Meanwhile, the playground bank made borrowing lunch money much harder, so kids stopped trading video games and tucked their dollar cash safely into their backpacks.",
+    "headline": "Yield spikes and AI copper demand drain liquidity, punishing tech while hard infrastructure rallies.",
+    "eli5": "Big electric wires need copper, so builders bought it all up. But lending money got way more expensive, making everyone scared to buy fancy computer stocks, so they ran back to safe cash.",
     "collisions": [
       {
         "id": "c1",
@@ -38,7 +38,7 @@
       "title": "Global Multi-Asset & Policy Domino Engine",
       "href": "/00-foundry-command",
       "meta_pattern": "Rates (US10Y), Multipolar FX (EUR/GBP/JPY/CNY/NGN/ZAR), Commodities, and Crypto act as one coupled liquidity engine.",
-      "eli5": "US ten-year yields spiked to 5.2% and the dollar index surged, triggering steep equity sell-offs. Simultaneously, copper jumped over 11%, signaling persistent physical infrastructure bottlenecks despite rising geopolitical risks. Capital is rapidly rotating out of high-multiple growth equities and into risk-off dollar yields and critical industrial commodities.",
+      "eli5": "Surging 10-year US Treasury yields hit 5.2% alongside an energy-geopolitical shock, sparking a flight to the US Dollar and a sharp equity sell-off. Natural gas plunged, but copper spiked over 11% as physical hardware demands outpaced cooling risk appetite across tech equities and digital assets.",
       "domino": [
         "US 10Y & DXY",
         "Multipolar Forex",
@@ -72,7 +72,7 @@
         },
         {
           "layer": "L7 // 72H MOVE & KILL",
-          "insight": "Sweep non-operating USDC into 5%+ tokenized T-bills, hedge 60-day Naira operational runway, and freeze unhedged offshore hardware expenditures."
+          "insight": "Sweep local liquidity into short-duration T-bills and USDC, hedge NGN runway, and avoid unhedged tech equity exposure."
         }
       ]
     },

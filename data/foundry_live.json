@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01 09:18 UTC",
+  "updated_utc": "2027-01-01 17:56 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -7,40 +7,40 @@
     "probability": 0.72,
     "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
     "asset_slug": "sovereign-eval-gate",
-    "route_used": "deterministic:fallback"
+    "route_used": "gemini-legacy:gemini-3.8-flash"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $49,168.0 | ETH $1,587.49 | US10Y 5.2% | EUR 1.0572 | GBP 1.2695 | JPY 162.74 | NGN N1,388.94",
-    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.2%) set the pressure, Commodities (Brent $90.26, Gold $3,588.9, Copper) set physical costs, Multipolar Forex (EUR 1.0572, GBP 1.2695, JPY 162.74, NGN N1,388.94) shows which countries absorb the squeeze, and Crypto (BTC $49,168.0, ETH $1,587.49) acts as the 24/7 liquidity thermometer. Loudest signal: USC vs. Ole Miss -> 0.1% (-58.4%)",
-    "multiplier_chain": "US 10Y & DXY Liquidity -> Forex Spread (EUR/GBP/JPY/CNY/NGN/ZAR) -> Commodities & Crypto Repricing -> Asymmetric Edge for USD/USDC Autonomous Exports",
+    "eli5_story": "Imagine money is water. America built an enormous straw with 5.2% interest, sucking cash away from stocks and crypto into the US dollar. At the same time, everyone desperately needs copper wire to plug in AI computers, driving metal prices wild while higher fuel and loan costs make running factories and tech companies much more expensive.",
+    "multiplier_chain": "Copper & Power Bottlenecks -> US 10Y Yield Surges to 5.2% -> DXY Spikes & Liquidity Drains -> Tech Multiples & Crypto Compress",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one global liquidity pump."
+        "insight": "High 5.2% bond yields act like a giant vacuum, pulling capital into USD while copper spikes signal frantic physical AI infrastructure buildout choking off paper assets."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Retail traders watch one chart (just BTC or just Naira) in isolation and get blindsided by US 10Y yield or Yen carry-trade unwinds."
+        "insight": "Retail buys tech dips and crypto hoping for easy rate cuts, ignoring that soaring physical input costs and sticky bond yields crush software margins and liquidity."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "When DXY and energy tighten together, physical operators face margin compression while global USD/USDC-billed autonomous software expands margins."
+        "insight": "Surging copper forces higher CapEx for data centers, boosting sovereign yields, which lifts DXY, accelerating foreign currency devaluation and triggering forced liquidations across global tech."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "Failure mode: holding unhedged single-currency risk or paying USD compute bills out of depreciating local revenue."
+        "insight": "To guarantee bankruptcy, lock up working capital in unhedged compute commitments while funding long-duration AI software with floating-rate debt as sovereign yields blow through 5.2%."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Price software/agent outcomes in USD or x402 USDC rails, hedge operational burn via $0 serverless CI + free-tier routing (<15% compute cap)."
+        "insight": "Do not hoard unallocated cash; instead, monetize energy spread efficiency and secure long-term physical hardware contracts before industrial re-shoring drives hardware replacement costs vertical."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Copper + Energy tell you real AI data-center demand; TAO/BTC tell you global risk appetite; EUR/JPY/ZAR/NGN tell you cross-border purchasing power."
+        "insight": "Apply distributed computing load-balancing to corporate treasury: dynamically route operating cash between high-yield T-bills, copper-hedged hardware leases, and automated localized FX settlement."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Action: Align pricing and treasury to USD/USDC rails and ship 1 high-urgency B2B workflow. Kill/pivot if zero buyer pull in 14 days."
+        "insight": "Hedge Q3 compute power costs immediately via fixed-rate contracts. Kill all unhedged, long-duration R&D experiments that do not generate positive cash flow within 90 days."
       }
     ]
   },
