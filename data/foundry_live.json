@@ -1,46 +1,46 @@
 {
-  "updated_utc": "2027-01-01 23:17 UTC",
+  "updated_utc": "2027-01-02 03:12 UTC",
   "council": {
     "verdict": "APPROVE",
-    "headline": "USDC Treasury-Yield Freight Escrow Arbitraging 5.2% Rates and Ceasefire Collapse",
-    "inverted_moat": "Oracle lag and margin freezes during VIX or Brent spikes trigger deterministic pre-funded 5.2% T-bill collateral sweeps under 2% compute, converting volatility shocks and widening spreads directly into guaranteed sovereign yield.",
-    "probability": 0.73,
-    "kill_criteria": "Kill if US10Y drops below 4.2%, VIX falls under 13, or Iran ceasefire odds rebound above 40%.",
-    "asset_slug": "rate-vol-usdc-freight-escrow",
-    "route_used": "gemini-interactions:gemini-4-hydrogen"
+    "headline": "Autonomous USDC Hegemon Collar Hedging Iran Leadership Shock Against Mideast Crude Volatility",
+    "inverted_moat": "Polymarket resolution delays and oracle lag are inverted into an automated LP rebalancing fee, capturing premium yields while hedging physical crude basis imbalances.",
+    "probability": 0.76,
+    "kill_criteria": "Iran transition probability drops below 40% or Brent-WTI spread compresses under $4/bbl before contract maturity.",
+    "asset_slug": "iran-transition-crude-collar",
+    "route_used": "gemini-legacy:gemini-3.8-flash"
   },
   "macro_brief": {
-    "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $47,542.0 | ETH $1,561.22 | US10Y 5.2% | EUR 1.0572 | GBP 1.2695 | JPY 162.74 | NGN N1,388.94",
-    "eli5_story": "Imagine a giant seesaw. When Copper and Oil get pricey because factories and wars need them, borrowing money (US 10Y) gets expensive too! A heavy, strong Dollar (DXY) pulls down Euro, Yen, and emerging coins, while scary VIX waves push tech stocks (Nasdaq) down. Meanwhile, digital coins like Bitcoin and TAO freeze in place, waiting to see who wins the tug-of-war.",
-    "multiplier_chain": "Copper & Brent Inflation Shock -> US 10Y Hits 5.20% & DXY Surges 107.45 -> Nasdaq Drops 2.16% & VIX Spikes 14.65% -> Crypto (BTC/TAO) & EM FX Liquidity Freeze",
+    "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $47,294.0 | ETH $1,546.15 | US10Y 5.2% | EUR 1.0561 | GBP 1.2689 | JPY 162.81 | NGN N1,388.62",
+    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.2%) set the pressure, Commodities (Brent $90.26, Gold $3,588.9, Copper) set physical costs, Multipolar Forex (EUR 1.0561, GBP 1.2689, JPY 162.81, NGN N1,388.62) shows which countries absorb the squeeze, and Crypto (BTC $47,294.0, ETH $1,546.15) acts as the 24/7 liquidity thermometer. Loudest signal: Israel x Iran ceasefire continues through January 1, 2027? -> 97.4% (+4.6%)",
+    "multiplier_chain": "US 10Y & DXY Liquidity -> Forex Spread (EUR/GBP/JPY/CNY/NGN/ZAR) -> Commodities & Crypto Repricing -> Asymmetric Edge for USD/USDC Autonomous Exports",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "Expensive Copper (+11.7%) and Oil ($90+) push US 10Y rates to 5.2%, lifting the Dollar (107.45), bruising Nasdaq (-2.16%), and freezing BTC, ETH, SOL, and TAO."
+        "insight": "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one global liquidity pump."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Founders chase AI software multiples while ignoring Copper's +11.7% grid squeeze and NatGas's -9.71% collapse, assuming 5.2% yields won't crush Nasdaq, EUR/USD, and GBP/USD liquidity."
+        "insight": "Retail traders watch one chart (just BTC or just Naira) in isolation and get blindsided by US 10Y yield or Yen carry-trade unwinds."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "US 10Y at 5.2% and USD/JPY at 162.74 force carry unwinds, draining global risk appetite from Dow/S&P into Dollar cash while starving BNB, LINK, and emerging FX."
+        "insight": "When DXY and energy tighten together, physical operators face margin compression while global USD/USDC-billed autonomous software expands margins."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "Don't ask what pumps AI valuations; ask what kills them: $6 Copper hardware bottlenecks, 5.2% cost of capital, and Iran ceasefire failure pushing Brent past $90."
+        "insight": "Failure mode: holding unhedged single-currency risk or paying USD compute bills out of depreciating local revenue."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Yet collapsing NatGas (-9.71%) lowers baseload compute power costs, while USD/CNY strength (6.68) and resilient Silver (+2.38%) signal non-US industrial capex surviving the US rate shock."
+        "insight": "Price software/agent outcomes in USD or x402 USDC rails, hedge operational burn via $0 serverless CI + free-tier routing (<15% compute cap)."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Hardware constraints beat software promises: physical grid metals (Copper/Silver) reprice AI compute like TAO, while Dollar spikes transmit instant margin pressure to USD/NGN and USD/ZAR SaaS pricing."
+        "insight": "Copper + Energy tell you real AI data-center demand; TAO/BTC tell you global risk appetite; EUR/JPY/ZAR/NGN tell you cross-border purchasing power."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Lock USD/NatGas-linked compute contracts and hold Gold/USD cash buffers; kill unhedged EM FX exposure (NGN/ZAR) and levered crypto longs if US 10Y holds >5.25% or VIX >20."
+        "insight": "Action: Align pricing and treasury to USD/USDC rails and ship 1 high-urgency B2B workflow. Kill/pivot if zero buyer pull in 14 days."
       }
     ]
   },
@@ -49,29 +49,29 @@
       {
         "code": "USD/NGN",
         "name": "Nigeria Naira",
-        "display": "1,388.94",
-        "pct": 0.0,
+        "display": "1,388.62",
+        "pct": -0.02,
         "url": "https://www.tradingview.com/symbols/USDNGN/"
       },
       {
         "code": "EUR/USD",
         "name": "Euro",
-        "display": "1.0572",
-        "pct": 0.0,
+        "display": "1.0561",
+        "pct": -0.1,
         "url": "https://www.tradingview.com/symbols/EURUSD/"
       },
       {
         "code": "GBP/USD",
         "name": "British Pound",
-        "display": "1.2695",
-        "pct": 0.0,
+        "display": "1.2689",
+        "pct": -0.05,
         "url": "https://www.tradingview.com/symbols/GBPUSD/"
       },
       {
         "code": "USD/JPY",
         "name": "Japanese Yen",
-        "display": "162.74",
-        "pct": 0.0,
+        "display": "162.81",
+        "pct": 0.04,
         "url": "https://www.tradingview.com/symbols/USDJPY/"
       },
       {
@@ -98,15 +98,15 @@
       {
         "code": "USD/KES",
         "name": "Kenya Shilling",
-        "display": "130.08",
-        "pct": 0.0,
+        "display": "130.07",
+        "pct": -0.01,
         "url": "https://www.tradingview.com/symbols/USDKES/"
       },
       {
         "code": "USD/GHS",
         "name": "Ghana Cedi",
-        "display": "12.02",
-        "pct": 0.0,
+        "display": "12.04",
+        "pct": 0.17,
         "url": "https://www.tradingview.com/symbols/USDGHS/"
       }
     ],
@@ -114,42 +114,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$47,542",
+        "display": "$47,294",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,561",
+        "display": "$1,546",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$58.90",
+        "display": "$58.00",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$450.82",
+        "display": "$449.00",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.23",
+        "display": "$7.20",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$143.54",
+        "display": "$147.97",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -252,12 +252,22 @@
   },
   "calibration": {
     "brier_score": "Pending 30d",
-    "open_bets": 9,
+    "open_bets": 10,
     "total_skills": 0,
     "spawned_assets": 0
   },
   "recent_skills": [],
   "active_bets": [
+    {
+      "date": "2027-01-02",
+      "due_date": "2027-02-01",
+      "slug": "iran-transition-crude-collar",
+      "headline": "Autonomous USDC Hegemon Collar Hedging Iran Leadership Shock Against Mideast Crude Volatility",
+      "probability": 0.76,
+      "verdict": "APPROVE",
+      "status": "OPEN",
+      "outcome": null
+    },
     {
       "date": "2027-01-01",
       "due_date": "2027-01-31",
@@ -301,16 +311,6 @@
     {
       "date": "2026-12-28",
       "due_date": "2027-01-27",
-      "slug": "sovereign-eval-gate",
-      "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
-      "probability": 0.72,
-      "verdict": "LIVE",
-      "status": "OPEN",
-      "outcome": null
-    },
-    {
-      "date": "2026-12-27",
-      "due_date": "2027-01-26",
       "slug": "sovereign-eval-gate",
       "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
       "probability": 0.72,

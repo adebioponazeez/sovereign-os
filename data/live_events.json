@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01 22:59 UTC",
+  "updated_utc": "2027-01-02 03:12 UTC",
   "shock_count": 2,
   "macro_snapshot": {
     "BRENT": {
@@ -51,20 +51,20 @@
       "pct": 0.98
     },
     "USDNGN": {
-      "price": 1388.94,
-      "pct": 0.0
+      "price": 1388.62,
+      "pct": -0.02
     },
     "EURUSD": {
-      "price": 1.0572,
-      "pct": 0.0
+      "price": 1.0561,
+      "pct": -0.1
     },
     "GBPUSD": {
-      "price": 1.2695,
-      "pct": 0.0
+      "price": 1.2689,
+      "pct": -0.05
     },
     "USDJPY": {
-      "price": 162.74,
-      "pct": 0.0
+      "price": 162.81,
+      "pct": 0.04
     },
     "USDCNY": {
       "price": 6.68,
@@ -79,35 +79,35 @@
       "pct": 0.0
     },
     "USDKES": {
-      "price": 130.08,
-      "pct": 0.0
+      "price": 130.07,
+      "pct": -0.01
     },
     "USDGHS": {
-      "price": 12.02,
-      "pct": 0.0
+      "price": 12.04,
+      "pct": 0.17
     },
     "BTC": {
-      "price": 47542.0,
+      "price": 47294.0,
       "pct": 0.0
     },
     "ETH": {
-      "price": 1561.22,
+      "price": 1546.15,
       "pct": 0.0
     },
     "SOL": {
-      "price": 58.9,
+      "price": 58.0,
       "pct": 0.0
     },
     "BNB": {
-      "price": 450.82,
+      "price": 449.0,
       "pct": 0.0
     },
     "LINK": {
-      "price": 7.23,
+      "price": 7.2,
       "pct": 0.0
     },
     "TAO": {
-      "price": 143.54,
+      "price": 147.97,
       "pct": 0.0
     }
   },
@@ -116,29 +116,29 @@
       {
         "code": "USD/NGN",
         "name": "Nigeria Naira",
-        "display": "1,388.94",
-        "pct": 0.0,
+        "display": "1,388.62",
+        "pct": -0.02,
         "url": "https://www.tradingview.com/symbols/USDNGN/"
       },
       {
         "code": "EUR/USD",
         "name": "Euro",
-        "display": "1.0572",
-        "pct": 0.0,
+        "display": "1.0561",
+        "pct": -0.1,
         "url": "https://www.tradingview.com/symbols/EURUSD/"
       },
       {
         "code": "GBP/USD",
         "name": "British Pound",
-        "display": "1.2695",
-        "pct": 0.0,
+        "display": "1.2689",
+        "pct": -0.05,
         "url": "https://www.tradingview.com/symbols/GBPUSD/"
       },
       {
         "code": "USD/JPY",
         "name": "Japanese Yen",
-        "display": "162.74",
-        "pct": 0.0,
+        "display": "162.81",
+        "pct": 0.04,
         "url": "https://www.tradingview.com/symbols/USDJPY/"
       },
       {
@@ -165,15 +165,15 @@
       {
         "code": "USD/KES",
         "name": "Kenya Shilling",
-        "display": "130.08",
-        "pct": 0.0,
+        "display": "130.07",
+        "pct": -0.01,
         "url": "https://www.tradingview.com/symbols/USDKES/"
       },
       {
         "code": "USD/GHS",
         "name": "Ghana Cedi",
-        "display": "12.02",
-        "pct": 0.0,
+        "display": "12.04",
+        "pct": 0.17,
         "url": "https://www.tradingview.com/symbols/USDGHS/"
       }
     ],
@@ -181,42 +181,42 @@
       {
         "code": "BTC",
         "name": "Bitcoin",
-        "display": "$47,542",
+        "display": "$47,294",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BTCUSD/"
       },
       {
         "code": "ETH",
         "name": "Ethereum",
-        "display": "$1,561",
+        "display": "$1,546",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/ETHUSD/"
       },
       {
         "code": "SOL",
         "name": "Solana",
-        "display": "$58.90",
+        "display": "$58.00",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/SOLUSD/"
       },
       {
         "code": "BNB",
         "name": "BNB",
-        "display": "$450.82",
+        "display": "$449.00",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/BNBUSD/"
       },
       {
         "code": "LINK",
         "name": "Chainlink",
-        "display": "$7.23",
+        "display": "$7.20",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/LINKUSD/"
       },
       {
         "code": "TAO",
         "name": "Bittensor (AI)",
-        "display": "$143.54",
+        "display": "$147.97",
         "pct": 0.0,
         "url": "https://www.tradingview.com/symbols/TAOUSD/"
       }
@@ -311,6 +311,18 @@
     ]
   },
   "events": [
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2027-01-02 03:12 UTC",
+      "title": "Israel x Iran ceasefire continues through January 1, 2027? -> 97.4% (+4.6%)",
+      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-january-1-2027"
+    },
+    {
+      "type": "ODDS_SHOCK",
+      "time": "2027-01-02 03:12 UTC",
+      "title": "Iran leadership change by January 31, 2027? -> 70.4% (+34.5%)",
+      "url": "https://polymarket.com/event/iran-leadership-change-by-january-31-2027"
+    },
     {
       "type": "CRYPTO_SHOCK",
       "time": "2027-01-01 22:59 UTC",
@@ -478,18 +490,6 @@
       "time": "2026-12-26 01:26 UTC",
       "title": "US strike on Cuba by December 31? -> 21.6% (+14.2%)",
       "url": "https://polymarket.com/event/us-strike-on-cuba-by-december-31"
-    },
-    {
-      "type": "FOREX_MOVE",
-      "time": "2026-12-25 01:59 UTC",
-      "title": "USD/CHF (Swiss Franc) shifted to 0.86 (-1.15%)",
-      "url": "https://www.tradingview.com/symbols/USDCHF/"
-    },
-    {
-      "type": "ODDS_SHOCK",
-      "time": "2026-12-25 01:59 UTC",
-      "title": "Will Variational launch a token by December 31, 2026? -> 0.1% (-49.4%)",
-      "url": "https://polymarket.com/event/will-variational-launch-a-token-by-december-31-2026-577-621"
     }
   ]
 }

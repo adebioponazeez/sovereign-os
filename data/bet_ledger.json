@@ -91,6 +91,16 @@
       "verdict": "LIVE",
       "status": "OPEN",
       "outcome": null
+    },
+    {
+      "date": "2027-01-02",
+      "due_date": "2027-02-01",
+      "slug": "iran-transition-crude-collar",
+      "headline": "Autonomous USDC Hegemon Collar Hedging Iran Leadership Shock Against Mideast Crude Volatility",
+      "probability": 0.76,
+      "verdict": "APPROVE",
+      "status": "OPEN",
+      "outcome": null
     }
   ]
 }
