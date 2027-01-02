@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-02 10:39 UTC",
+  "updated_utc": "2027-01-02 13:00 UTC",
   "council": {
     "verdict": "LIVE",
     "headline": "Foundry, PMOS & Multi-Asset 7-Layer Inversion Engine active across 13 verticals.",
@@ -7,40 +7,40 @@
     "probability": 0.72,
     "kill_criteria": "Freeze meta-tooling if 14 days pass with zero external USD buyer proof or >15% Goodhart divergence.",
     "asset_slug": "sovereign-eval-gate",
-    "route_used": "gemini-legacy:gemini-4-hydrogen"
+    "route_used": "deterministic:fallback"
   },
   "macro_brief": {
     "ticker_bar": "BRENT $90.26 | GOLD $3,588.9 | BTC $47,125.0 | ETH $1,525.54 | US10Y 5.2% | EUR 1.0561 | GBP 1.2689 | JPY 162.81 | NGN N1,388.62",
-    "eli5_story": "When copper and oil jump in price, borrowing money gets expensive. The giant US dollar grows stronger, squeezing euros, pounds, yen, yuan, rand, and naira. Expensive loans scare Dow, S&P, and Nasdaq buyers, making the fear meter spike, while gold dips and Bitcoin, Ethereum, Solana, and TAO freeze waiting for spare cash.",
-    "multiplier_chain": "Copper (+11.7%) & Brent ($90.26) -> US10Y (5.2%) & VIX (17.69) -> DXY (107.45) Squeezes Global FX & Drops NDX (-2.16%) -> Crypto (BTC/ETH/SOL/TAO) Freezes",
+    "eli5_story": "Global money moves like water connected by four pipes: Interest rates (US 10Y 5.2%) set the pressure, Commodities (Brent $90.26, Gold $3,588.9, Copper) set physical costs, Multipolar Forex (EUR 1.0561, GBP 1.2689, JPY 162.81, NGN N1,388.62) shows which countries absorb the squeeze, and Crypto (BTC $47,125.0, ETH $1,525.54) acts as the 24/7 liquidity thermometer. Loudest signal: Iran leadership change by January 31, 2027? -> 57.0% (-13.4%)",
+    "multiplier_chain": "US 10Y & DXY Liquidity -> Forex Spread (EUR/GBP/JPY/CNY/NGN/ZAR) -> Commodities & Crypto Repricing -> Asymmetric Edge for USD/USDC Autonomous Exports",
     "layers": [
       {
         "layer": "L1 // ELI5 REALITY",
-        "insight": "Reflationary copper (+11.7%) and silver (+2.38%) push US10Y to 5.2%, lifting DXY (107.45), bruising Dow/S&P/Nasdaq, pressuring EUR/GBP/JPY/CNY/NGN/ZAR, and stalling BTC, ETH, BNB, LINK, and TAO."
+        "insight": "Bond yields, DXY, global FX (EUR/GBP/JPY/CNY/NGN/ZAR), commodities, and crypto (BTC/ETH/SOL/TAO) are gauges on one global liquidity pump."
       },
       {
         "layer": "L2 // CROWD TRAP",
-        "insight": "Crowds assume 97.4% Iran ceasefire odds guarantee cheap capital, ignoring 57% regime-change volatility keeping WTI ($80.64) and Brent ($90.26) sticky while Gold ($3,588) pauses."
+        "insight": "Retail traders watch one chart (just BTC or just Naira) in isolation and get blindsided by US 10Y yield or Yen carry-trade unwinds."
       },
       {
         "layer": "L3 // 2ND-ORDER MULTIPLIER",
-        "insight": "Rising 5.2% yields and 107.45 DXY punish yen (162.81) and EM carry (ZAR 18.02, NGN 1388.62), starving risk capital across Nasdaq (-2.16%), SOL, and LINK."
+        "insight": "When DXY and energy tighten together, physical operators face margin compression while global USD/USDC-billed autonomous software expands margins."
       },
       {
         "layer": "L4 // MUNGER INVERSION",
-        "insight": "With AI-driven copper surging (+11.7%) and NatGas collapsing (-9.71%), founders fail by burning cash on long-duration equity multiples instead of monetizing against 5.2% risk-free rates."
+        "insight": "Failure mode: holding unhedged single-currency risk or paying USD compute bills out of depreciating local revenue."
       },
       {
         "layer": "L5 // INVERSION-OF-INVERSION",
-        "insight": "Yet 5.2% yields crushing equities and freezing BTC ($47.1k) force dollar-starved sovereigns (CNY 6.68, JPY 162.81) toward eventual liquidity injections, supercharging scarce crypto and metals."
+        "insight": "Price software/agent outcomes in USD or x402 USDC rails, hedge operational burn via $0 serverless CI + free-tier routing (<15% compute cap)."
       },
       {
         "layer": "L6 // CROSS-SYSTEM TRANSFER",
-        "insight": "Price global AI products in USD, hedge compute energy via cheap NatGas (-9.71%), and treat TAO/ETH/BNB stagnation as sovereign currency-debasement insurance rather than dead beta."
+        "insight": "Copper + Energy tell you real AI data-center demand; TAO/BTC tell you global risk appetite; EUR/JPY/ZAR/NGN tell you cross-border purchasing power."
       },
       {
         "layer": "L7 // 72-HOUR ACTION & KILL",
-        "insight": "Sweep idle cash into 5.2% US Treasuries, accumulate BTC/TAO slowly during VIX (17.69) spikes. Kill thesis if US10Y falls under 4.8% or Copper breaks $5.40."
+        "insight": "Action: Align pricing and treasury to USD/USDC rails and ship 1 high-urgency B2B workflow. Kill/pivot if zero buyer pull in 14 days."
       }
     ]
   },
